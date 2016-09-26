@@ -12,7 +12,7 @@ TEAM A. Isengrad Models
 TEAM B. Minas Tirith Models
 
 | Name          | user           | rol  |
-| ------------- |:-------------:| -----:|
+| ------------- |:-------------:| :-----:|
 | Cola Saborit Alex| coltronruso| Designer|
 | Conesa Parras Natalia    | NataliaConesa|   Designer |
 | Palaso Cera Artur | apalasce7     |    Designer |
@@ -22,15 +22,19 @@ TEAM B. Minas Tirith Models
 TEAM C Game Logic, Game Design and Map Design
 
 | Name          | user           | rol  |
-| ------------- |:-------------:| -----:|
+| ------------- |:-------------:| :-----:|
 | García Villa David| deceiver91| Designer|
 | Espinoza Lopez Juan Luis    | jespinlo10|   Programmer |
-| Guzman i Espadas Albert |   AlbertGuzman |Programmer|
+| Guzman i Espadas Albert |  AlbertGuzman |Programmer|
+| Herrero Sanz Pablo |  Pherresa |Programmer|
+| Ragel Fernandez Michael | mragelfe7 | Programmer|
 
 TEAM D  User Xperience
 
 | Name          | user           | rol  |
-| ------------- |:-------------:| -----:|
+| ------------- |:-------------:| :-----:|
 | Garriga Ferrer Júlia| juliiaa28| Designer|
 | Morales Carrasco Alicia| amoraca16|   Programmer |
 | Perez Quintana Marc | ¿¿?     |    Programmer |
+| Soriano Juan Luis | jsoriaso7 |    Programmer |
+| Torné Alonso Raúl |  racu10 | Programmer|
