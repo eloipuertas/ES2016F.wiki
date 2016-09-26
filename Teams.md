@@ -28,6 +28,7 @@
 | Guzman i Espadas Albert |  AlbertGuzman |Programmer|
 | Herrero Sanz Pablo |  Pherresa |Programmer|
 | Ragel Fernandez Michael | mragelfe7 | Programmer|
+| Zamora Antonio | Zamora2| Programmer |
 
 **TEAM D  User Xperience**
 
@@ -38,3 +39,4 @@
 | Perez Quintana Marc | ¿¿?     |    Programmer |
 | Soriano Juan Luis | jsoriaso7 |    Programmer |
 | Torné Alonso Raúl |  racu10 | Programmer|
+
