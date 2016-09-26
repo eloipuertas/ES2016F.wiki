@@ -7,7 +7,7 @@ Two teams:
 
 ***
 
-[Project Teams](Teams)
+* [Project Teams](Teams)
 * [VideoGame webpage](http://eloipuertas.github.io/ES2016F)
 
 * [Project Github site](https://github.com/eloipuertas/ES2016F)
