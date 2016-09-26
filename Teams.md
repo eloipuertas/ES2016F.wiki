@@ -1,7 +1,7 @@
 TEAM A. Isengrad Models
 
 | Name          | user           | rol  |
-| ------------- |:-------------:| -----:|
+| ------------- |:-------------:| :-----:|
 | Batllori Pallarès Sònia| sbatllpa9| Designer|
 | Casillas Sunyé Marc    | marccasillas|   Designer |
 | Laiz Treceño Pablo | laizpablo     |    Designer |
