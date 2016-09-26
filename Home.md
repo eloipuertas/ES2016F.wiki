@@ -41,7 +41,6 @@ Guides
 =======
 
 * [Git - Guia ràpida (Consola/Bash)](Git---Guia-ràpida-(Consola-i-Bash))
-* [Guia ràpida - Adaptar textures als standards (Plantilles Photoshop)](Adaptar-textures-als-standards-amb-plantilles-(Photoshop))
 
 Best practices
 =============
