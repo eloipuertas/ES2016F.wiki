@@ -1,4 +1,5 @@
 TEAM A. Isengrad Models
+
 | Name          | user           | rol  |
 | ------------- |:-------------:| -----:|
 | Batllori Pallarès Sònia| sbatllpa9| Designer|
@@ -9,6 +10,7 @@ TEAM A. Isengrad Models
 
 
 TEAM B. Minas Tirith Models
+
 | Name          | user           | rol  |
 | ------------- |:-------------:| -----:|
 | Cola Saborit Alex| coltronruso| Designer|
@@ -18,6 +20,7 @@ TEAM B. Minas Tirith Models
 
 
 TEAM C Game Logic, Game Design and Map Design
+
 | Name          | user           | rol  |
 | ------------- |:-------------:| -----:|
 | García Villa David| deceiver91| Designer|
@@ -25,6 +28,7 @@ TEAM C Game Logic, Game Design and Map Design
 | Guzman i Espadas Albert |   AlbertGuzman |Programmer|
 
 TEAM D  User Xperience
+
 | Name          | user           | rol  |
 | ------------- |:-------------:| -----:|
 | Garriga Ferrer Júlia| juliiaa28| Designer|
