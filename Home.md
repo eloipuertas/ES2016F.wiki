@@ -26,7 +26,6 @@ Two teams:
 
 * [Sprint Backlog 5](Sprint_Backlog_5)
 
-* [Sprint Backlog 6](Sprint-Backlog-6)
 
 
 Documentation
