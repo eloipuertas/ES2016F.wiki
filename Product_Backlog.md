@@ -7,6 +7,8 @@ Product Backlog
 * As a player I want a Tower for defense it.
 * As a player I want a HUD display to see my team status
 * As a Game Designer I want to have different resources for create new unites.
-* As a Game Designer I want several levels of different difficult
+* As a Game Designer I want several maps of different difficulty
 * As a Game Designer I want several units of different skills
- 
+* As a player I want to play against other player in local play
+* As a player I want to play against other player in a lan.
+* As a Game Designer I want to have several paths to go through the player tower.
