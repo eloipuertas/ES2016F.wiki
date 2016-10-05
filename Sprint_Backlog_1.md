@@ -24,3 +24,4 @@ Scrumm Master : Raul Torne
 
 2.5 As a designer I need to create the design of the menu to choose the options.
 
+[issue 3](https://github.com/eloipuertas/ES2016F/issues/4) Design main menu (6h) @racu10
