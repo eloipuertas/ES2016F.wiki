@@ -17,27 +17,27 @@ Product Backlog
 
 
 TEAM D
-1.1. As a player I want to select which unit I want to place in the world. (5 tipes of units)
+* 1.1. As a player I want to select which unit I want to place in the world. (5 tipes of units)
 
-1.2. As a player I want to know how much costs every unit and how much power in order to know if I'm interested in to put it.
+* 1.2. As a player I want to know how much costs every unit and how much power in order to know if I'm interested in to put it.
 
-1.3. As a player I want to know where I can place each unit. (When clicked).
-1.4. As a player I want to see clearly which units are avalaible (depending on money) -> colour or b/n
-1.5. As a player I want to sell/upgrade my placed units.
-1.6. As a player I want to know the enemies life. (and maybe my units life, see 12)
+* 1.3. As a player I want to know where I can place each unit. (When clicked).
+* 1.4. As a player I want to see clearly which units are avalaible (depending on money) -> colour or b/n
+* 1.5. As a player I want to sell/upgrade my placed units.
+* 1.6. As a player I want to know the enemies life. (and maybe my units life, see 12)
 EXTRA:
-1.7. As a programmer, I want to limit units attacks (ammunition).
-1.8. If 1.7 is True, as a Player I want to charge my unit ammunition.
+* 1.7. As a programmer, I want to limit units attacks (ammunition).
+* 1.8. If 1.7 is True, as a Player I want to charge my unit ammunition.
 
-2.1. As a player I want to decide Game option (Arcade, Adventure).
-2.2 As a player I want to decide which teams I can choose.
-2.3 As a player I want to load a saved game.
-2.4 As a player I want to exit/back in each screen.
+* 2.1. As a player I want to decide Game option (Arcade, Adventure).
+* 2.2 As a player I want to decide which teams I can choose.
+* 2.3 As a player I want to load a saved game.
+* 2.4 As a player I want to exit/back in each screen.
 
-5.1 As a player, I want to know my amount.
-5.2 As a player, I want to know my Tower life.
-5.3 As a player, I want to play/pause/speed-up game.
-5.4 As a player, I want to see a counter clock.
-5.5 As a player, I want to know how many ennemies will attack me (in this wave).
+* 5.1 As a player, I want to know my amount.
+* 5.2 As a player, I want to know my Tower life.
+* 5.3 As a player, I want to play/pause/speed-up game.
+* 5.4 As a player, I want to see a counter clock.
+* 5.5 As a player, I want to know how many ennemies will attack me (in this wave).
 
-12.1. As a programmer, I want to give enemy possibility to attack defense units.
+* 12.1. As a programmer, I want to give enemy possibility to attack defense units.
