@@ -12,8 +12,7 @@ Product Backlog
 9. As a player I want to play against other player in local play
 10. As a player I want to play against other player in a lan.
 11. As a Game Designer I want to have several paths to go through the player tower.
-12. 
-
+12. As a programmer I want to create harder levels (for example, enemy units attack player units)
 
 
 
@@ -24,7 +23,10 @@ TEAM D
 1.3. As a player I want to know where I can place each unit. (When clicked).
 1.4. As a player I want to see clearly which units are avalaible (depending on money) -> colour or b/n
 1.5. As a player I want to sell/upgrade my placed units.
- 
+1.6. As a player I want to know the enemies life. (and maybe my units life, see 12)
+EXTRA:
+1.7. As a programmer, I want to limit units attacks (ammunition).
+1.8. If 1.7 is True, as a Player I want to charge my unit ammunition.
 
 2.1. As a player I want to decide Game option (Arcade, Adventure).
 2.2 As a player I want to decide which teams I can choose.
@@ -32,7 +34,9 @@ TEAM D
 2.4 As a player I want to exit/back in each screen.
 
 5.1 As a player, I want to know my amount.
-5.2 As a player, I want to know how much lives I have (Tower live).
+5.2 As a player, I want to know my Tower life.
 5.3 As a player, I want to play/pause/speed-up game.
 5.4 As a player, I want to see a counter clock.
 5.5 As a player, I want to know how many ennemies will attack me (in this wave).
+
+12.1. As a programmer, I want to give enemy possibility to attack defense units.
