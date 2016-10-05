@@ -14,6 +14,6 @@ Scrumm Master :
 
 Scrumm Master : Raul Torne
 
-#issue 2 2.1. As a player I want to decide Game option (Arcade, Adventure).
+2.1. As a player I want to decide Game option (Arcade, Adventure).
 
-#issue 3 2.2 As a player I want to decide which teams I can choose.
+2.2 As a player I want to decide which teams I can choose.
