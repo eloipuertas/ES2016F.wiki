@@ -17,9 +17,9 @@ Product Backlog
 
 
 TEAM D
-
-1.1. As a player I want to select which unit I want to place in the world. (5 tipes of units)
-1.2. As a player I want to know how much costs every unit and how much power in order to know if I'm interested in to put it.
+1. 
+1. 1. As a player I want to select which unit I want to place in the world. (5 tipes of units)
+1. 2. As a player I want to know how much costs every unit and how much power in order to know if I'm interested in to put it.
 1.3. As a player I want to know where I can place each unit. (When clicked).
 1.4. As a player I want to see clearly which units are avalaible (depending on money) -> colour or b/n
 1.5. As a player I want to sell/upgrade my placed units.
