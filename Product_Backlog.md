@@ -14,7 +14,7 @@ Product Backlog
 11. As a Game Designer I want to have several paths to go through the player tower.
 12. As a programmer I want to create harder levels (for example, enemy units attack player units)
 
-
+================
 
 TEAM D
 * 1.1. As a player I want to select which unit I want to place in the world. (5 tipes of units)
@@ -39,3 +39,25 @@ EXTRA:
 * 5.5 As a player, I want to know how many ennemies will attack me (in this wave).
 
 * 12.1. As a programmer, I want to give enemy possibility to attack defense units.
+
+================
+
+TEAM C
+* 1.1 As a programmer I want to define Unities position so I know the space of an object it needs. 
+* 1.2 As a programmer I want a JSON compatibility so our project has consistency for all of us.
+* 3.1 As a designer I want a Texture so that I can see the terrain game. 
+* 3.2 As a programmer I want a path logic so that I can know what location is free to add an object or not. 
+* 3.3 As a programmer I need a path design so I figure out the way where the player will take to finish the game.  
+* 3.4 As a designer/programmer I need to create Matrix Tiles so I can locate every part of our map (terrain).
+* 3.5 As a designer/programmer I want a working DEMO in this sprint, so our teacher will be mercifulness in our laboratory mark.
+* 3.6 As a programmer I want Characters logic so my team will have a clear idea of what the project should be.
+
+
+================
+
+TEAM A
+
+
+================
+
+TEAM B
