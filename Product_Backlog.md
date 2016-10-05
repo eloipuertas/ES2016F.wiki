@@ -31,6 +31,7 @@ EXTRA:
 * 2.2 As a player I want to decide which teams I can choose.
 * 2.3 As a player I want to load a saved game.
 * 2.4 As a player I want to exit/back in each screen.
+* 2.5 As a designer I need to create the design of the menu to choose the options.
 
 * 5.1 As a player, I want to know my amount.
 * 5.2 As a player, I want to know my Tower life.
