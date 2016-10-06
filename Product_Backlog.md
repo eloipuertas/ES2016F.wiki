@@ -62,3 +62,27 @@ TEAM A
 ================
 
 TEAM B
+
+_GENERAL:_
+* 0.1. As a designer, I want a guide to integrate in unity attack units, so I want to have the same rules with other designers. [High priority]
+* 0.2. As a designer, I want a guide to integrate in unity defense units, so I want to have the same rules with other designers. [High priority]
+
+_DEFENSE:_ 
+* 4.1. As a designer, I want a model of the main tower (Minas Tirith), so I want to have a tower to defend. [High priority]  
+* 4.2. As a designer, I want the animation of the main tower (Minas Tirith), so I want to see how the tower is destroyed. [Medium priority]
+* 3.1. As a designer, I want a model of a ship with the Army of the Dead, so I want to have characters who defend. [Medium priority]
+* 3.2. As a designer, I want the animation of the ship with the Army of the Dead, so I want the character can move. [Medium priority]
+* 3.3. As a designer, I want a model of a mountain with riders of Rohan, so I want to have characters who defend. [Medium priority]
+* 3.4. As a designer, I want the animation of the mountain with riders of Rohan, so I want the character can move. [Medium priority]
+* 3.5. As a designer, I want a model of a capapult, so I want to have characters who defend. [High priority]
+* 3.6. As a designer, I want the animation of the catapult, so I want the character can move. [Medium priority]
+
+_ATTACK:_ 
+* 3.7. As a designer, I want a model of orcs, so I want to have characters who attack. [High priority]
+* 3.8. As a designer, I want the animation of the orcs, so I want the character can move. [Medium priority]
+* 3.9. As a designer, I want a model of a nashgul, so I want to have characters who attack. [Medium priority]
+* 3.10. As a designer, I want the animation of the nashgul, so I want the character can move. [Medium priority]
+* 3.11. As a designer, I want a model of elephants, so I want to have characters who attack. [Medium priority]
+* 3.12. As a designer, I want the animation of the elephants, so I want the character can move. [Medium priority]
+* 3.13. As a designer, I want a model of an battering ram, so I want to have characters who attack. [Medium priority]
+* 3.14. As a designer, I want the animation of the battering ram, so I want the character can move. [Medium priority]
