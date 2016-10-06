@@ -33,3 +33,7 @@ Scrumm Master : Raul Torne
 2.5 As a designer I need to create the design of the menu to choose the options.
 
 [issue 4](https://github.com/eloipuertas/ES2016F/issues/4) Design main menu (5h) @juliiaa28
+
+5.0 As a designer, I want to create a HUD display.
+
+[issue 8](https://github.com/eloipuertas/ES2016F/issues/9) Design main menu (3h) @juliiaa28
