@@ -44,8 +44,8 @@ Scrumm Master : Raul Torne
 
 1.3. As a player I want to know where I can place each unit. (When clicked). 
 
-[issue 10](https://github.com/eloipuertas/ES2016F/issues/10) Show map places available (2h)
+[issue 10](https://github.com/eloipuertas/ES2016F/issues/10) Show map places available (2h) @jsoriaso7
 
 1.6. As a player I want to know the enemies life.
 
-[issue 11](https://github.com/eloipuertas/ES2016F/issues/11) Show enemies life (4h) (Maybe also make them move)
+[issue 11](https://github.com/eloipuertas/ES2016F/issues/11) Show enemies life (4h) (Maybe also make them move) @jsoriaso7
