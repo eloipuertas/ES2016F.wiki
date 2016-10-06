@@ -36,4 +36,4 @@ Scrumm Master : Raul Torne
 
 5.0 As a designer, I want to create a HUD display.
 
-[issue 8](https://github.com/eloipuertas/ES2016F/issues/9) Design main menu (3h) @juliiaa28
+[issue 8](https://github.com/eloipuertas/ES2016F/issues/9) Create HUD display (3h) @juliiaa28
