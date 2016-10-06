@@ -37,3 +37,5 @@ Scrumm Master : Raul Torne
 5.0 As a designer, I want to create a HUD display. [HIGH PRIORITY]
 
 [issue 8](https://github.com/eloipuertas/ES2016F/issues/9) Create HUD display (3h) @juliiaa28
+
+. As a player I want to select which unit I want to place in the world. (5 tipes of units)
