@@ -124,21 +124,43 @@ _GENERAL:_
 * 0.2. As a designer, I want a guide to integrate in unity defense units, so I want to have the same rules with other designers. [High priority]
 
 _DEFENSE:_ 
-* 4.1. As a designer, I want a model of the main tower (Minas Tirith), so I want to have a tower to defend. [High priority]  
-* 4.2. As a designer, I want the animation of the main tower (Minas Tirith), so I want to see how the tower is destroyed. [Medium priority]
-* 3.1. As a designer, I want a model of a ship with the Army of the Dead, so I want to have characters who defend. [Medium priority]
-* 3.2. As a designer, I want the animation of the ship with the Army of the Dead, so I want the character can move. [Medium priority]
-* 3.3. As a designer, I want a model of a mountain with riders of Rohan, so I want to have characters who defend. [Medium priority]
-* 3.4. As a designer, I want the animation of the mountain with riders of Rohan, so I want the character can move. [Medium priority]
-* 3.5. As a designer, I want a model of a catapult, so I want to have characters who defend. [High priority]
-* 3.6. As a designer, I want the animation of the catapult, so I want the character can move. [Medium priority]
+* 4.1. As a designer, I want a model of the main tower (Minas Tirith), so I want to have a tower to defend. [High priority]
+* 4.2. As a designer, I want the texture of the main tower (Minas Tirith), so I want an attractive design. [Medium priority]
+* 4.3. As a designer, I want the animation of the main tower (Minas Tirith), so I want to see how the tower is destroyed. [Low priority]
+###Defensor 1: Ship with Army of the Dead
+* 3.1. As a designer, I want a model of a ship, so the ghosts could wait to attack.  [High priority]
+* 3.2. As a designer, I want the texture of the ship, so I want an attractive design. [Medium priority]
+* 3.3. As a designer, I want the animation of the ship, so I want to see how the ship is destroyed. [Low priority]
+* 3.4. As a designer, I want a model of a ghost, so I want to have characters who defend. [High priority]
+* 3.5. As a designer, I want the texture of the ghost, so I want an attractive design. [Medium priority]
+* 3.6. As a designer, I want the animation of the ghost, so I want the character can move. [Low priority]
+###Defensor 2: Barracks with riders of Rohan
+* 3.7. As a designer, I want a model of barracks, so I want to have the riders of Rohan could wait to attack . [High priority]
+* 3.8. As a designer, I want the texture of the barracks, so I want an attractive design. [Medium priority]
+* 3.9. As a designer, I want the animation of the barracks, so I want to see how the barracks are destroyed. [Low priority]
+* 3.10. As a designer, I want a model of a rider of Rohan, so I want to have characters who defend. [High priority]
+* 3.11. As a designer, I want the texture of the rider of Rohan, so I want an attractive design. [Medium priority]
+* 3.12. As a designer, I want the animation of the riders of Rohan, so I want the characters can move. [Low priority]
+###Defensor 3: Catapult
+* 3.13. As a designer, I want a model of a catapult, so I want to have a static defense. [High priority]
+* 3.14. As a designer, I want the texture of the catapult, so I want an attractive design. [Medium priority]
+* 3.15. As a designer, I want the animation of the catapult, so I want it to be able to throw rocks.  [Low priority]
 
 _ATTACK:_ 
-* 3.7. As a designer, I want a model of orcs, so I want to have characters who attack. [High priority]
-* 3.8. As a designer, I want the animation of the orcs, so I want the character can move. [Medium priority]
-* 3.9. As a designer, I want a model of a nashgul, so I want to have characters who attack. [Medium priority]
-* 3.10. As a designer, I want the animation of the nashgul, so I want the character can move. [Medium priority]
-* 3.11. As a designer, I want a model of elephants, so I want to have characters who attack. [Medium priority]
-* 3.12. As a designer, I want the animation of the elephants, so I want the character can move. [Medium priority]
-* 3.13. As a designer, I want a model of an battering ram, so I want to have characters who attack. [Medium priority]
-* 3.14. As a designer, I want the animation of the battering ram, so I want the character can move. [Medium priority]
+###Attacker 1: Orc
+* 3.16. As a designer, I want a model of orcs, so I want to have characters who attack. [High priority]
+* 3.17. As a designer, I want the texture of the orcs, so I want an attractive design. [Medium priority]
+* 3.18. As a designer, I want the animation of the orcs, so I want the character can move. [Medium priority]
+###Attacker 2: Nashgul
+* 3.19. As a designer, I want a model of a nashgul, so I want to have characters who attack. [Medium priority]
+* 3.20. As a designer, I want the texture of the nashgul, so I want an attractive design. [Medium priority]
+* 3.21. As a designer, I want the animation of the nashgul, so I want the character can move. [Medium priority]
+###Attacker 3: Elephant
+* 3.22. As a designer, I want a model of elephants, so I want to have characters who attack. [Medium priority]
+* 3.23. As a designer, I want the texture of the elephants, so I want an attractive design. [Medium priority]
+* 3.24. As a designer, I want the animation of the elephants, so I want the character can move. [Medium priority]
+###Attacker 4: Battering Ram
+* 3.25. As a designer, I want a model of a battering ram, so I want to have characters who attack. [Medium priority]
+* 3.26. As a designer, I want the texture of the battering ram, so I want an attractive design. [Medium priority]
+* 3.27. As a designer, I want the animation of the battering ram, so I want the character can move. [Medium priority]
+
