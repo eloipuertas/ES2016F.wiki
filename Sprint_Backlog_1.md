@@ -41,3 +41,9 @@ Scrumm Master : Raul Torne
 [issue 5](https://github.com/eloipuertas/ES2016F/issues/5)  1.1. As a player I want to select which unit I want to place in the world. (5 tipes of units) (3h) @amoraca16
 
 [issue 6](https://github.com/eloipuertas/ES2016F/issues/6)  As a player, I want to know my amount and Tower life (2h) @amoraca16
+
+1.3. As a player I want to know where I can place each unit. (When clicked). 
+[issue 10](https://github.com/eloipuertas/ES2016F/issues/10)
+
+1.6. As a player I want to know the enemies life.
+[issue 11](https://github.com/eloipuertas/ES2016F/issues/11) 
