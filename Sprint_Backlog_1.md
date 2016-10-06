@@ -1,6 +1,14 @@
 **TEAM A**
 
-Scrumm Master :
+Scrumm Master : Sònia Batllori
+
+4.1 As a graphic designer, I want a model of the main tower (Isengard), to have a tower to defend. [High Priority]
+
+[issue 7](https://github.com/eloipuertas/ES2016F/issues/7) Basic model of the main tower (8h) @laizpablo
+
+4.2 AS a graphic designer, I want an animation for the main tower (Isengard), to show that the tower is beeing destroyed. [Medium Priority]
+
+[issue 8](https://github.com/eloipuertas/ES2016F/issues/8) Basic animation for the tower defense beeing destroyed (8h) @laizpablo
 
 **TEAM B**
 
