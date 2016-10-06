@@ -39,3 +39,5 @@ Scrumm Master : Raul Torne
 [issue 8](https://github.com/eloipuertas/ES2016F/issues/9) Create HUD display (3h) @juliiaa28
 
 [issue 5](https://github.com/eloipuertas/ES2016F/issues/5)  1.1. As a player I want to select which unit I want to place in the world. (5 tipes of units) (3h) @amoraca16
+
+[issue 6](https://github.com/eloipuertas/ES2016F/issues/6)  As a player, I want to know my amount and Tower life (2h) @amoraca16
