@@ -16,7 +16,7 @@ Product Backlog
 
 ================
 
-TEAM D
+**TEAM D**
 * 1.1. As a player I want to select which unit I want to place in the world. (5 tipes of units)
 * 1.2. As a player I want to know how much costs every unit and how much power in order to know if I'm interested in to put it.
 * 1.3. As a player I want to know where I can place each unit. (When clicked).
@@ -43,7 +43,7 @@ EXTRA:
 
 ================
 
-TEAM C
+**TEAM C**
 * 1.1 As a programmer I want to define Unities position so I know the space of an object it needs. 
 * 1.2 As a programmer I want a JSON compatibility so our project has consistency for all of us.
 * 3.1 As a designer I want a Texture so that I can see the terrain game. 
@@ -56,12 +56,12 @@ TEAM C
 
 ================
 
-TEAM A
+**TEAM A**
 
 
 ================
 
-TEAM B
+**TEAM B**
 
 _GENERAL:_
 * 0.1. As a designer, I want a guide to integrate in unity attack units, so I want to have the same rules with other designers. [High priority]
