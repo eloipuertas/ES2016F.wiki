@@ -74,7 +74,7 @@ _DEFENSE:_
 * 3.2. As a designer, I want the animation of the ship with the Army of the Dead, so I want the character can move. [Medium priority]
 * 3.3. As a designer, I want a model of a mountain with riders of Rohan, so I want to have characters who defend. [Medium priority]
 * 3.4. As a designer, I want the animation of the mountain with riders of Rohan, so I want the character can move. [Medium priority]
-* 3.5. As a designer, I want a model of a capapult, so I want to have characters who defend. [High priority]
+* 3.5. As a designer, I want a model of a catapult, so I want to have characters who defend. [High priority]
 * 3.6. As a designer, I want the animation of the catapult, so I want the character can move. [Medium priority]
 
 _ATTACK:_ 
