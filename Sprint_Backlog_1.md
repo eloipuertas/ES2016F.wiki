@@ -43,7 +43,9 @@ Scrumm Master : Raul Torne
 [issue 6](https://github.com/eloipuertas/ES2016F/issues/6)  As a player, I want to know my amount and Tower life (2h) @amoraca16
 
 1.3. As a player I want to know where I can place each unit. (When clicked). 
-[issue 10](https://github.com/eloipuertas/ES2016F/issues/10)
+
+[issue 10](https://github.com/eloipuertas/ES2016F/issues/10) Show map places available (2h)
 
 1.6. As a player I want to know the enemies life.
-[issue 11](https://github.com/eloipuertas/ES2016F/issues/11) 
+
+[issue 11](https://github.com/eloipuertas/ES2016F/issues/11) Show enemies life (4h) (Maybe also make them move)
