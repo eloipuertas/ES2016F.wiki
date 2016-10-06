@@ -63,16 +63,17 @@ _GENERAL:_
 * 0.2. As a designer, I want a guide to integrate in unity defense units, so I want to have the same rules with other designers. [High priority]
 
 _DEFENSE:_
-- Main defense: main tower that supports the enemy attacks.
+
+Main defense: main tower that supports the enemy attacks.
 * 4.1 As a graphic designer, I want a model of the main tower (Isengard), to have a tower to defend. [High Priority]
 * 4.2 AS a graphic designer, I want an animation for the main tower (Isengard), to show that the tower is beeing destroyed. [Medium Priority]
--Defensor 1: orc warrior who is strong, has a sword and a barricade, to defend the main tower.
+Defensor 1: orc warrior who is strong, has a sword and a barricade, to defend the main tower.
 * 3.3 As a graphic designer, I want the model of an orc warrior, to have characters who defend. [High priority]
 * 3.4 As a graphic designer, I want an animation for the orc warrior, to give movement to the character. [Medium priority]
 * 3.5 As a graphic designer, I want a model of a sword for the orc warrior, to complement the character. [Low priority]
 * 3.6 As a graphic designer, I want a model of a barricade for the orc warrior, to complement de defense. [Low priority]
 * 3.7 As a graphic designer, I want an animation for the barricade of the orc warrior, to show how the defense is beeing destroyed. [Low priority]
--Defensor 2: orc archer who is agile, has a bow with arrows and a tower he shoots from, to defend the main tower.
+Defensor 2: orc archer who is agile, has a bow with arrows and a tower he shoots from, to defend the main tower.
 * 3.8 As a graphic designer, I want the model of an orc archer, to have characters who defend. [High priority]
 * 3.9 As a graphic designer, I want an animation for the orc archer, to give movement to the character. [Medium priority]
 * 3.10 As a graphic designer, I want a model of a bow for the orc archer, to complement the character. [Low priority]
@@ -80,27 +81,29 @@ _DEFENSE:_
 * 3.12 As a graphic designer, I want an animation for the arrow, to show the thrown movement. [Medium priority]
 * 3.13 As a graphic designer, I want a model of a tower for the orc archer, to complement de defense. [Low priority]
 * 3.14 As a graphic designer, I want an animation for the tower of the orc archer, to show how the defense is beeing destroyed. [Low priority]
--Defensor 3: a mercenary human with a long sword and armature, to defend the main tower.
+Defensor 3: a mercenary human with a long sword and armature, to defend the main tower.
 * 3.15 As a graphic designer, I want the model of a mercenary human with armature, to have characters who defend. [Medium priority]
 * 3.16 As a graphic designer, I want an animation for the mercenary human, to give movement to the character. [Medium priority]
 * 3.17 As a graphic designer, I want a model of a long sword for the mercenary human, to complement the character. [Low priority]
+
 _ATTACK:_
--Attacker 1: ent who is high and slow and throws stones, to destroy the enemy and the main tower.
+
+Attacker 1: ent who is high and slow and throws stones, to destroy the enemy and the main tower.
 * 3.18 As a graphic designer, I want the model of a high ent, to have characters who attack. [High priority]
 * 3.19 As a graphic designer, I want an animation for the high ent, to give movement to the character. [Medium priority]
 * 3.20 As a graphic designer, I want a model of a stone for the high ent, to complement the character. [Low priority]
 * 3.21 As a graphic designer, I want an animation for the stone of the high ent, to show the thrown movement. [Low priority]
--Attacker 2: elf who is agile and has a sword, to destroy the enemy and the main tower.
+Attacker 2: elf who is agile and has a sword, to destroy the enemy and the main tower.
 * 3.22 As a graphic designer, I want the model of an elf, to have characters who attack. [High priority]
 * 3.23 As a graphic designer, I want an animation for the elf, to give movement to the character. [Medium priority]
 * 3.24 As a graphic designer, I want a model of a sword for the elf, to complement the character. [Low priority]
 * 3.25 As a graphic designer, I want a texture for the sword of the elf, to have realistic arms. [Low priority]
--Attacker 3: hobbit who is tiny and throws stones, to destroy the enemy and the main tower.
+Attacker 3: hobbit who is tiny and throws stones, to destroy the enemy and the main tower.
 * 3.26 As a graphic designer, I want the model of a tiny hobbit, to have characters who attack. [Medium priority]
 * 3.27 As a graphic designer, I want an animation for the tiny hobbit, to give movement to the character. [Medium priority]
 * 3.28 As a graphic designer, I want a model of a stone for the tiny hobbit, to complement the character. [Low priority]
 * 3.29 As a graphic designer, I want an animation for the stone of the tiny hobbit, to show the thrown movement. [Low priority]
--Attacker 4: huorn who is small and fast and throws stones, to destroy the enemy and the main tower.
+Attacker 4: huorn who is small and fast and throws stones, to destroy the enemy and the main tower.
 * 3.30 As a graphic designer, I want the model of a small huorn, to have characters who attack. [Medium priority]
 * 3.31 As a graphic designer, I want an animation for the small huorn, to give movement to the character. [Medium priority]
 * 3.32 As a graphic designer, I want a model of a stone for the small huorn, to complement the character. [Low priority]
