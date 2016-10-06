@@ -30,10 +30,10 @@ Scrumm Master : Raul Torne
 
 [issue 3](https://github.com/eloipuertas/ES2016F/issues/3) Poner la opción de los 2 equipos (1h) @racu10
 
-2.5 As a designer I need to create the design of the menu to choose the options.
+2.5 As a designer I need to create the design of the menu to choose the options. [HIGH PRIORITY]
 
 [issue 4](https://github.com/eloipuertas/ES2016F/issues/4) Design main menu (5h) @juliiaa28
 
-5.0 As a designer, I want to create a HUD display.
+5.0 As a designer, I want to create a HUD display. [HIGH PRIORITY]
 
 [issue 8](https://github.com/eloipuertas/ES2016F/issues/9) Create HUD display (3h) @juliiaa28
