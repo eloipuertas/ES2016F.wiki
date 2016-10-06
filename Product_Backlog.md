@@ -33,7 +33,7 @@ EXTRA:
 * 2.4 As a player I want to exit/back in each screen.
 * 2.5 As a designer I need to create the design of the menu to choose the options.
 
-* 5.0 As a designer, I want to create a basic HUD.
+* 5.0 As a designer, I want to create a HUD display.
 * 5.1 As a player, I want to know my amount.
 * 5.2 As a player, I want to know my Tower life.
 * 5.3 As a player, I want to play/pause/speed-up game.
