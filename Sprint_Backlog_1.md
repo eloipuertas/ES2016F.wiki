@@ -29,7 +29,7 @@ Scrumm Master : Michael Ragel
 
 7.6 As a programmer I want to define characters logic so my team will have a clear idea of how the project should work. [High Priority]
 
-[issue 22](https://github.com/eloipuertas/ES2016F/issues/22) Create/define the logic class of the characters (human & mordor)
+[issue 22](https://github.com/eloipuertas/ES2016F/issues/22) Create/define the logic class of the characters (human & mordor) @michaelragel
 
 
 **TEAM D**
