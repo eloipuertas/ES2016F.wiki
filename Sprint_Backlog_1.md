@@ -18,6 +18,10 @@ Scrumm Master : Artur Palasó
 
 Scrumm Master : Michael Ragel
 
+7.1 As a designer I want to make some levels and maps. [High Priority]
+
+[issue 17](https://github.com/eloipuertas/ES2016F/issues/17) Create fist map (6h) @deceiver91
+
 **TEAM D**
 
 Scrumm Master : Raul Torne
