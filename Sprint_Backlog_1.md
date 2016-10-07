@@ -30,7 +30,7 @@ Scrumm Master : Michael Ragel
 
 7.3 As a designer/programmer I need to create Matrix Tiles so I can locate every part of our map (terrain). [High Priority]
 
-[issue 18](https://github.com/eloipuertas/ES2016F/issues/18) Create fist map (2h) @deceiver91
+[issue 18](https://github.com/eloipuertas/ES2016F/issues/18) Create Tiles (2h) @deceiver91
 
 
 7.6 As a programmer I want to define characters logic so my team will have a clear idea of how the project should work. [High Priority]
