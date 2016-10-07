@@ -145,11 +145,11 @@ Defensor 2: Barracks with riders of Rohan
 * 3.11. As a designer, I want the texturization of the rider of Rohan, so I want an attractive design. [Medium priority]
 * 3.12. As a designer, I want a set of animations of the riders of Rohan, so I want the characters can move. [Low priority]
 
-Defensor 3: Catapult
-* 3.13. As a designer, I want a model of a catapult, so I want to have a static defense. [High priority]
-* 3.14. As a designer, I want the texturization of the catapult, so I want an attractive design. [Medium priority]
-* 3.15. As a designer, I want an animation of the catapult, so I want it to be able to throw rocks.  [Low priority]
-* 3.16. As a designer, I want a set of animations of the catapult, so I want to see how the catapult is damaged.  [Low priority]
+Defensor 3: Trebuchet (Catapult)
+* 3.13. As a designer, I want a model of a trebuchet, so I want to have a static defense. [High priority]
+* 3.14. As a designer, I want the texturization of the trebuchet, so I want an attractive design. [Medium priority]
+* 3.15. As a designer, I want an animation of the trebuchet, so I want it to be able to throw rocks.  [Low priority]
+* 3.16. As a designer, I want a set of animations of the trebuchet, so I want to see how the trebuchet is damaged.  [Low priority]
 
 _ATTACK:_ 
 
