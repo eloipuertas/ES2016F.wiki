@@ -22,6 +22,10 @@ Scrumm Master : Michael Ragel
 
 [issue 17](https://github.com/eloipuertas/ES2016F/issues/17) Create fist map (6h) @deceiver91
 
+7.3 As a designer/programmer I need to create Matrix Tiles so I can locate every part of our map (terrain). [High Priority]
+
+[issue 18](https://github.com/eloipuertas/ES2016F/issues/18) Create fist map (2h) @deceiver91
+
 **TEAM D**
 
 Scrumm Master : Raul Torne
