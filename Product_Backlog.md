@@ -15,6 +15,10 @@ Product Backlog
 12. As a programmer I want to create harder levels (for example, enemy units attack player units)
 
 ================
+# PROGRAMMERS & DESIGNERS
+_GENERAL:_
+* 0.1 As a programmer and designer I want to save project with  JSON extension
+
 ### PROGRAMMERS 
 
 **TEAM D**
@@ -46,22 +50,22 @@ EXTRA:
 ================
 
 **TEAM C**
-* 1.1 As a programmer I want to define unities position so I know the space of an object it needs. 
-* 2.1 As a programmer I want to choose the team.
-* 4.1 As a programmer/designer I want to choose the tower and place it.
-* 7.1 As a designer I want to make some levels and maps.
-* 7.2 As a designer I want a texture so that I can see the terrain game.
-* 7.3 As a designer/programmer I need to create Matrix Tiles so I can locate every part of our map (terrain).
-* 7.4 As a designer I want to place ships in the maps. 
-* 7.5 As a programmer I want a path logic so that I can know what location is available to add an object or not.
-* 7.6 As a programmer I want to define characters logic so my team will have a clear idea of how the project should work.
-* 9.1 As a programmer I want to play Multiplayer Mode (Local)
-* 10.1 As a programmer I want to play Multiplayer Mode (LAN)
-* 12.1 As a programmer I want to set initial resources
-* 12.2 As a programmer I want to set lives for units and towers
-* 12.3 As a programmer I want enemies units to attack the towers
-* 12.4 As a programmer I want to increase the number of unities (towers, characters, etc) when the level of the game is more difficult. 
-* 12.5 As a programmer/designer I need define the game AI.
+* 1.1 As a programmer I want to define unities position so I know the space of an object it needs. [High Priority]
+* 2.1 As a programmer I want to choose the team. [Low Priority] 
+* 4.1 As a programmer/designer I want to choose the tower and place it. [Medium Priority] 
+* 7.1 As a designer I want to make some levels and maps. [High Priority]
+* 7.2 As a designer I want a texture so that I can see the terrain game. [Medium Priority]
+* 7.3 As a designer/programmer I need to create Matrix Tiles so I can locate every part of our map (terrain). [High Priority]
+* 7.4 As a designer I want to place ships in the maps. [Low Priority] 
+* 7.5 As a programmer I want a path logic so that I can know what location is available to add an object or not. [High Priority]
+* 7.6 As a programmer I want to define characters logic so my team will have a clear idea of how the project should work. [High Priority]
+* 9.1 As a programmer I want to play Multiplayer Mode (Local) [Low Priority] 
+* 10.1 As a programmer I want to play Multiplayer Mode (Lan) [Low Priority] 
+* 12.1 As a programmer I want to set initial resources  [Medium Priority] 
+* 12.2 As a programmer I want to set lives for units and towers [Medium Priority] 
+* 12.3 As a programmer I want enemies units to attack the towers [Low Priority] 
+* 12.4 As a programmer I want to increase the number of unities (towers, characters, etc) when the level of the game is more difficult. [Low Priority] 
+* 12.5 As a programmer/designer I need define the game AI. [High Priority] 
 
 ================
 
