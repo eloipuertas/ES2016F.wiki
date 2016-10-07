@@ -26,12 +26,13 @@ Scrumm Master : Michael Ragel
 
 7.1 As a designer I want to make some levels and maps. [High Priority]
 
-[issue 17](https://github.com/eloipuertas/ES2016F/issues/17) Create fist map (6h) @deceiver91
+[issue 17](https://github.com/eloipuertas/ES2016F/issues/17) Create first map (6h) @deceiver91
 
 7.3 As a designer/programmer I need to create Matrix Tiles so I can locate every part of our map (terrain). [High Priority]
 
-[issue 18](https://github.com/eloipuertas/ES2016F/issues/18) Create Tiles (2h) @deceiver91
+[issue 18](https://github.com/eloipuertas/ES2016F/issues/18) Mapping map to tiles (2h) @deceiver91
 
+[issue 23](https://github.com/eloipuertas/ES2016F/issues/23) Create Tile class (1h) @Pherresa
 
 7.6 As a programmer I want to define characters logic so my team will have a clear idea of how the project should work. [High Priority]
 
@@ -40,7 +41,8 @@ Scrumm Master : Michael Ragel
 
 [issue 22](https://github.com/eloipuertas/ES2016F/issues/22) Create/define the logic class of the characters (human & mordor) @michaelragel
 
-
+12.5 As a programmer/designer I need define the game AI. [High Priority]
+[issue 24](https://github.com/eloipuertas/ES2016F/issues/24) Create first version of dummy AI (8h) @Pherresa
 
 
 
