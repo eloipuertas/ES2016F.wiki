@@ -10,9 +10,15 @@ Scrumm Master : Sònia Batllori
 
 [issue 8](https://github.com/eloipuertas/ES2016F/issues/8) Basic animation for the tower defense beeing destroyed (8h) @laizpablo
 
+================
+
 **TEAM B**
 
 Scrumm Master : Artur Palasó
+
+
+
+================
 
 **TEAM C**
 
@@ -38,6 +44,7 @@ Scrumm Master : Michael Ragel
 
 
 
+================
 
 
 **TEAM D**
