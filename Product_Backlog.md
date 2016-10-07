@@ -15,6 +15,7 @@ Product Backlog
 12. As a programmer I want to create harder levels (for example, enemy units attack player units)
 
 ================
+### PROGRAMMERS 
 
 **TEAM D**
 * 1.1. As a player I want to select which unit I want to place in the world. (5 tipes of units)
@@ -57,11 +58,14 @@ EXTRA:
 
 ================
 
-**TEAM A**
+### DESIGNERS
 
 _GENERAL:_
 * 0.1. As a designer, I want a guide to integrate in unity attack units, so I want to have the same rules with other designers. [High priority]
 * 0.2. As a designer, I want a guide to integrate in unity defense units, so I want to have the same rules with other designers. [High priority]
+* 0.3. As a designer, I want a set of textures, so I want to use the same textures that the others designers.
+
+**TEAM A**
 
 _DEFENSE:_
 
@@ -119,10 +123,6 @@ Attacker 4: huorn who is small and fast and throws stones, to destroy the enemy 
 ================
 
 **TEAM B**
-
-_GENERAL:_
-* 0.1. As a designer, I want a guide to integrate in unity attack units, so I want to have the same rules with other designers. [High priority]
-* 0.2. As a designer, I want a guide to integrate in unity defense units, so I want to have the same rules with other designers. [High priority]
 
 _DEFENSE:_ 
 * 4.1. As a designer, I want a model of the main tower (Minas Tirith), so I want to have a tower to defend. [High priority]
