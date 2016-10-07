@@ -26,6 +26,12 @@ Scrumm Master : Michael Ragel
 
 [issue 18](https://github.com/eloipuertas/ES2016F/issues/18) Create fist map (2h) @deceiver91
 
+
+7.6 As a programmer I want to define characters logic so my team will have a clear idea of how the project should work. [High Priority]
+
+[issue 22](https://github.com/eloipuertas/ES2016F/issues/22) Create/define the logic class of the characters (human & mordor)
+
+
 **TEAM D**
 
 Scrumm Master : Raul Torne
