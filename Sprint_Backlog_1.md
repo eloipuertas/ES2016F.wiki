@@ -12,7 +12,7 @@ Scrumm Master : Sònia Batllori
 
 **TEAM B**
 
-Scrumm Master :
+Scrumm Master : Artur Palasó
 
 **TEAM C**
 
