@@ -16,7 +16,7 @@ Scrumm Master : Artur Palasó
 
 **TEAM C**
 
-Scrumm Master :
+Scrumm Master : Michael Ragel
 
 **TEAM D**
 
