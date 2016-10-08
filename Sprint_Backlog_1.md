@@ -10,6 +10,14 @@ Scrumm Master : Sònia Batllori
 
 [issue 8](https://github.com/eloipuertas/ES2016F/issues/8) Basic animation for the tower defense beeing destroyed (8h) @laizpablo
 
+3.8 As a graphic designer, I want the model of an orc archer, to have characters who defend. [High priority]
+
+[issue 26](https://github.com/eloipuertas/ES2016F/issues/26) Basic model character orc archer (8h) @sbatllpa9
+
+3.9 As a graphic designer, I want an animation for the orc archer, to give movement to the character. [Medium priority]
+
+[issue 27](https://github.com/eloipuertas/ES2016F/issues/27) Basic model character orc archer (8h) @sbatllpa9
+
 ================
 
 **TEAM B**
