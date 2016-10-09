@@ -306,8 +306,27 @@ Attacker 2: Nashgul
 
 Attacker 3: Elephant
 * 3.23. As a designer, I want a model of elephants, so I want to have characters who attack. [High priority]
+
+> _Acceptance Criteria:_
+* _Elephants are larger than a human figure or an orc._
+* _They have a howdah in their backs. (Howdah: carriage which is positioned on the back of an elephant)_
+* _They have fangs with skewers._
+
 * 3.24. As a designer, I want the texturization of the elephants, so I want an attractive design. [Medium priority]
+
+> _Acceptance Criteria:_
+* _The elephant is gray._
+* _The howdah has red rags._
+* _The fangs are white and the skewers are made of steel._
+
 * 3.25. As a designer, I want a set of animations of the elephants, so I want the character can move. [Low priority]
+
+> _Acceptance Criteria:_
+* _There is an animation of the elephant falling in the game map._
+* _There is an IDLE animation._
+* _There is an animation of the elephant moving forward._
+* _There is an animation of the elephant attacking with its fangs._
+* _There is an animation of the elephant collapsing to the ground._
 
 Attacker 4: Battering Ram
 * 3.26. As a designer, I want a model of a battering ram, so I want to have characters who attack. [High priority]
