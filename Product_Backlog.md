@@ -207,10 +207,40 @@ Defensor 2: Barracks with riders of Rohan
 * _They have a container where the horses eat. In the container there are horses food._
 
 * 3.8. As a designer, I want the texturization of the barracks, so I want an attractive design. [Medium priority]
+
+> _Acceptance Criteria:_
+* _The barracks are made of wood._
+* _The container are made of steel._
+* _The horses food are made with grass._
+
 * 3.9. As a designer, I want a set of animations of the barracks, so I want to see how the barracks are damaged. [Low priority]
+
+> _Acceptance Criteria:_
+* _There is an animation of the barracks falling in the game map._ 
+* _There is an IDLE animation._
+* _When the barracks have several damages, there will come out flames._
+
 * 3.10. As a designer, I want a model of a rider of Rohan, so I want to have characters who defend. [High priority]
+
+> _Acceptance Criteria:_
+* _There is a model for the rider and the horse._
+* _The horse has a saddle._
+* _The rider mounts the horse._
+* _The rider has a helmet and a large sword._
+
 * 3.11. As a designer, I want the texturization of the rider of Rohan, so I want an attractive design. [Medium priority]
+
+> _Acceptance Criteria:_
+* _The horse is brown and it’s saddle is red._
+* _The helmet and the sword are made of steel._
+
 * 3.12. As a designer, I want a set of animations of the riders of Rohan, so I want the characters can move. [Low priority]
+
+> _Acceptance Criteria:_
+* _There is an animation of the rider and the horse falling in the game map._ 
+* _There is an animation of the horse staying and the rider brandish his sword. (IDLE animation)._
+* _There is an animation of the horse moving forward (with the rider mounting it)._
+* _There is an animation of the rider and the horse collapsing to the ground._
 
 Defensor 3: Trebuchet (Catapult)
 * 3.13. As a designer, I want a model of a trebuchet, so I want to have a static defense. [High priority]
