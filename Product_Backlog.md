@@ -73,11 +73,22 @@ EXTRA:
 
 _GENERAL:_
 * 0.1. As a designer, I want a guide to integrate in unity attack units, so I want to have the same rules with other designers. [High priority]
-> > Acceptance Criteria:
-> > > All designers have to be agree.
-> > > It must follow a logical and coherent order.
+
+> _Acceptance Criteria:_
+* _All designers have to be agree._
+* _It must follow a logical and coherent order._
+
 * 0.2. As a designer, I want a guide to integrate in unity defense units, so I want to have the same rules with other designers. [High priority]
+
+> _Acceptance Criteria:_
+* _All designers have to be agree._
+* _It must follow a logical and coherent order._
+
 * 0.3. As a designer, I want a set of textures, so I want to use the same textures that the others designers.
+
+> _Acceptance Criteria:_
+* _Must to be all the textures for all designers._
+* _Each texture has to be consistent with game design._
 
 **TEAM A**
 
@@ -145,11 +156,46 @@ _DEFENSE:_
 
 Defensor 1: Ship with Army of the Dead
 * 3.1. As a designer, I want a model of a ship, so the ghosts could wait to attack.  [High priority]
+
+> _Acceptance Criteria:_
+* _The sailboat have three sails._
+* _The sailboat have some elements to decorate the base._
+
 * 3.2. As a designer, I want the texturization of the ship, so I want an attractive design. [Medium priority]
+
+> _Acceptance Criteria:_
+* _The base of the sailboat is made with wood._
+* _The sails are made with cloths._
+
 * 3.3. As a designer, I want a set of animations of the ship, so I want to see how the ship is damaged. [Low priority]
+
+> _Acceptance Criteria:_
+* _There is an animation of the sailboat falling in the game map._
+* _There is an IDLE animation._
+* _When the sailboat has several damages, there will come out flames._
+
 * 3.4. As a designer, I want a model of a ghost, so I want to have characters who defend. [High priority]
+
+>_Acceptance Criteria:_ 
+* _The ghosts have to wear armor._
+* _The ghosts  have to look with ghostly aspect._
+* _The ghosts have to use a sword to fight._
+
 * 3.5. As a designer, I want the texturization of the ghost, so I want an attractive design. [Medium priority]
+
+>_Acceptance Criteria:_
+* _The armor is made with steel._
+* _The sword is made with steel._
+* _All the ghost has green tonality._
+
 * 3.6. As a designer, I want a set of animations of the ghost, so I want the character can move. [Low priority]
+
+> _Acceptance Criteria:_
+* _There is an animation of the ghost falling in the game map._
+* _There is an IDLE animation._
+* _There is an animation of the ghost moving forward._
+* _There is an animation of the ghost attacking with his sword._
+* _There is an animation of the ghost collapsing to the ground._
 
 Defensor 2: Barracks with riders of Rohan
 * 3.7. As a designer, I want a model of barracks, so I want to have the riders of Rohan could wait to attack . [High priority]
@@ -169,21 +215,40 @@ _ATTACK:_
 
 Attacker 1: Orc
 * 3.17. As a designer, I want a model of orcs, so I want to have characters who attack. [High priority]
+
+> _Acceptance Criteria:_
+* _Orcs are smaller than the other characters._
+* _The orcs have to wear armor._
+* _The orcs have to look with orc aspect._
+* _The orcs have to use a orc scimitar to fight._
+
 * 3.18. As a designer, I want the texturization of the orcs, so I want an attractive design. [Medium priority]
-* 3.19. As a designer, I want a set of animations of the orcs, so I want the character can move. [Medium priority]
+
+> _Acceptance Criteria:_
+* _The armor is made with steel._
+* _The orc scimitar made with steel._
+
+* 3.19. As a designer, I want a set of animations of the orcs, so I want the character can move. [Low priority]
+
+> _Acceptance Criteria:_
+* _There is an animation of the orc falling in the game map._
+* _There is an IDLE animation._
+* _There is an animation of the orc moving forward._
+* _There is an animation of the orc attacking with his scimitar._
+* _There is an animation of collapsing to the ground._
 
 Attacker 2: Nashgul
-* 3.20. As a designer, I want a model of a nashgul, so I want to have characters who attack. [Medium priority]
+* 3.20. As a designer, I want a model of a nashgul, so I want to have characters who attack. [High priority]
 * 3.21. As a designer, I want the texturization of the nashgul, so I want an attractive design. [Medium priority]
-* 3.22. As a designer, I want a set of animations of the nashgul, so I want the character can move. [Medium priority]
+* 3.22. As a designer, I want a set of animations of the nashgul, so I want the character can move. [Low priority]
 
 Attacker 3: Elephant
-* 3.23. As a designer, I want a model of elephants, so I want to have characters who attack. [Medium priority]
+* 3.23. As a designer, I want a model of elephants, so I want to have characters who attack. [High priority]
 * 3.24. As a designer, I want the texturization of the elephants, so I want an attractive design. [Medium priority]
-* 3.25. As a designer, I want a set of animations of the elephants, so I want the character can move. [Medium priority]
+* 3.25. As a designer, I want a set of animations of the elephants, so I want the character can move. [Low priority]
 
 Attacker 4: Battering Ram
-* 3.26. As a designer, I want a model of a battering ram, so I want to have characters who attack. [Medium priority]
+* 3.26. As a designer, I want a model of a battering ram, so I want to have characters who attack. [High priority]
 * 3.27. As a designer, I want the texturization of the battering ram, so I want an attractive design. [Medium priority]
-* 3.28. As a designer, I want a set of animations of the battering ram, so I want the character can move. [Medium priority]
+* 3.28. As a designer, I want a set of animations of the battering ram, so I want the character can move. [Low priority]
 
