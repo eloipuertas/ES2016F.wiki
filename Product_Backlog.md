@@ -207,9 +207,34 @@ Defensor 2: Barracks with riders of Rohan
 
 Defensor 3: Trebuchet (Catapult)
 * 3.13. As a designer, I want a model of a trebuchet, so I want to have a static defense. [High priority]
+
+> _Acceptance Criteria:_
+* _It has a long beam that pivots around the axle that divides the beam into a long and short arm._
+* _The projectile holder is connected with the end of the long arm by a long slim._
+* _The counterweight  is positioned at the end of the short arm._
+* _The length of the long beam is bigger than the height of a human person._
+* _The size of the long arm of the beam is bigger than the size of its short arm._
+* _The projectile holder is bigger than the size of a human person._
+* _There is a model of a rock to be used as a projectile._
+
 * 3.14. As a designer, I want the texturization of the trebuchet, so I want an attractive design. [Medium priority]
+
+> _Acceptance Criteria:_
+* _The trebuchet is made of wood._
+
 * 3.15. As a designer, I want an animation of the trebuchet, so I want it to be able to throw rocks.  [Low priority]
+
+> _Acceptance Criteria:_
+* _There is an animation of the trebuchet throwing a rock._
+
 * 3.16. As a designer, I want a set of animations of the trebuchet, so I want to see how the trebuchet is damaged.  [Low priority]
+
+> _Acceptance Criteria:_
+* _There is an animation of the trebuchet falling in the game map._ 
+* _There is an IDLE animation._
+* _There is an animation of the trebuchet attacking with rocks._
+* _When the trebuchet has several damages, there will come out flames._
+
 
 _ATTACK:_ 
 
@@ -249,6 +274,27 @@ Attacker 3: Elephant
 
 Attacker 4: Battering Ram
 * 3.26. As a designer, I want a model of a battering ram, so I want to have characters who attack. [High priority]
+
+> _Acceptance Criteria:_
+* _Its height is bigger than the height of a human person._
+* _Its length is bigger than the height of a human person._
+* _It has a ravening wolf head with fire in the mouth._
+* _There is a huge structure holding the battering ram by chains._
+* _The structure has 3 wheels on each side._
+
 * 3.27. As a designer, I want the texturization of the battering ram, so I want an attractive design. [Medium priority]
+
+> _Acceptance Criteria:_
+* _It’s made of steel._
+* _It has the texturization of the fire in the mouth._
+* _The structure and the wheels are made of wood._
+* _The chains are made of steel._
+
 * 3.28. As a designer, I want a set of animations of the battering ram, so I want the character can move. [Low priority]
 
+> _Acceptance Criteria:_
+* _There is an animation of the battering ram falling in the game map._ 
+* _There is an IDLE animation._
+* _There is an animation of the wheels moving forward._
+* _There is an animation of the battering ram attacking._
+* _When the battering ram has several damages, there will come out flames._
