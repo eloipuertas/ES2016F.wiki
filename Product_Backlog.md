@@ -154,13 +154,11 @@ _DEFENSE:_
 
 > _Acceptance Criteria:_
 * _The shape of the main tower is Circular._
-* _._
-* _._
-Have seven floors, each one inside and on top of another.
-On the seventh floor, stands a ravine.
-On the seventh floor, there is a dead tree.
-On each floor, there are several houses and towers.
-The tower is built in a mountain
+* _Have seven floors, each one inside and on top of another._
+* _On the seventh floor, stands a ravine._
+* _On the seventh floor, there is a dead tree._
+* _On each floor, there are several houses and towers._
+* _The tower is built in a mountain_
 
 * 4.2. As a designer, I want the texturization of the main tower (Minas Tirith), so I want an attractive design. [Medium priority]
 * 4.3. As a designer, I want a set of animations of the main tower (Minas Tirith), so I want to see how the tower is damaged. [Low priority]
@@ -312,6 +310,15 @@ Attacker 1: Orc
 
 Attacker 2: Nashgul
 * 3.20. As a designer, I want a model of a nashgul, so I want to have characters who attack. [High priority]
+
+> _Acceptance Criteria:_
+* __
+* __
+Its shape is like a dragon.
+It is three times larger than a human.
+He has a rider on its back.
+It has the holed wings.
+It has a long neck.
 * 3.21. As a designer, I want the texturization of the nashgul, so I want an attractive design. [Medium priority]
 * 3.22. As a designer, I want a set of animations of the nashgul, so I want the character can move. [Low priority]
 
