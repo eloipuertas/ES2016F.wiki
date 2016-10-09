@@ -202,9 +202,9 @@ Defensor 2: Barracks with riders of Rohan
 * 3.7. As a designer, I want a model of barracks, so I want to have the riders of Rohan could wait to attack . [High priority]
 
 > _Acceptance Criteria:_
-*_The shape of the Barracks is rectangular._
-*_They have a large front door, so the riders can enter in the barracks with their horses._
-*_They have a container where the horses eat. In the container there are horses food._
+* _The shape of the Barracks is rectangular._
+* _They have a large front door, so the riders can enter in the barracks with their horses._
+* _They have a container where the horses eat. In the container there are horses food._
 
 * 3.8. As a designer, I want the texturization of the barracks, so I want an attractive design. [Medium priority]
 * 3.9. As a designer, I want a set of animations of the barracks, so I want to see how the barracks are damaged. [Low priority]
