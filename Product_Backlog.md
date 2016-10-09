@@ -161,7 +161,18 @@ _DEFENSE:_
 * _The tower is built in a mountain_
 
 * 4.2. As a designer, I want the texturization of the main tower (Minas Tirith), so I want an attractive design. [Medium priority]
+
+> _Acceptance Criteria:_
+* _Tower made of stone and white brick._
+
 * 4.3. As a designer, I want a set of animations of the main tower (Minas Tirith), so I want to see how the tower is damaged. [Low priority]
+
+> _Acceptance Criteria:_
+* _Tower made of stone and white brick._
+* _There is an animation of the tower falling in the game map. _
+* _There is an IDLE animation._
+* _There is an animation of the tower when it is attacked._
+* _When the tower has several damages, there will come out flames._
 
 Defensor 1: Ship with Army of the Dead
 * 3.1. As a designer, I want a model of a ship, so the ghosts could wait to attack.  [High priority]
