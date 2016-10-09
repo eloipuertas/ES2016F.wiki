@@ -151,6 +151,17 @@ Attacker 4: huorn who is small and fast and throws stones, to destroy the enemy 
 
 _DEFENSE:_ 
 * 4.1. As a designer, I want a model of the main tower (Minas Tirith), so I want to have a tower to defend. [High priority]
+
+> _Acceptance Criteria:_
+* _The shape of the main tower is Circular._
+* _._
+* _._
+Have seven floors, each one inside and on top of another.
+On the seventh floor, stands a ravine.
+On the seventh floor, there is a dead tree.
+On each floor, there are several houses and towers.
+The tower is built in a mountain
+
 * 4.2. As a designer, I want the texturization of the main tower (Minas Tirith), so I want an attractive design. [Medium priority]
 * 4.3. As a designer, I want a set of animations of the main tower (Minas Tirith), so I want to see how the tower is damaged. [Low priority]
 
