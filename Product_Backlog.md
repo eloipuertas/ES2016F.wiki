@@ -308,19 +308,29 @@ Attacker 1: Orc
 * _There is an animation of the orc attacking with his scimitar._
 * _There is an animation of collapsing to the ground._
 
-Attacker 2: Nashgul
-* 3.20. As a designer, I want a model of a nashgul, so I want to have characters who attack. [High priority]
+Attacker 2: Winged beast with Nazgul
+* 3.20. As a designer, I want a model of a winged beast with Nazgul, so I want to have characters who attack. [High priority]
 
 > _Acceptance Criteria:_
-* __
-* __
-Its shape is like a dragon.
-It is three times larger than a human.
-He has a rider on its back.
-It has the holed wings.
-It has a long neck.
-* 3.21. As a designer, I want the texturization of the nashgul, so I want an attractive design. [Medium priority]
-* 3.22. As a designer, I want a set of animations of the nashgul, so I want the character can move. [Low priority]
+* _Its shape is like a dragon._
+* _It is three times larger than a human._
+* _He has a rider on its back._
+* _It has the holed wings._
+* _It has a long neck._
+
+* 3.21. As a designer, I want the texturization of the winged beast with Nazgul, so I want an attractive design. [Medium priority]
+
+> _Acceptance Criteria:_
+* _The winged beast and the Nazgul should be dark colors._
+
+* 3.22. As a designer, I want a set of animations of the winged beast with Nazgul, so I want the character can move. [Low priority]
+
+> _Acceptance Criteria:_
+* _There is an animation of the winged beast with nazgul falling in the game map. _
+* _There is an IDLE animation._
+* _There is an animation of the winged beast with nazgul moving forward._
+* _There is an animation of the winged beast with nazgul attacking with its teeth and claws._
+* _There is an animation of the winged beast with nazgul collapsing to the ground._
 
 Attacker 3: Elephant
 * 3.23. As a designer, I want a model of elephants, so I want to have characters who attack. [High priority]
