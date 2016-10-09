@@ -73,6 +73,9 @@ EXTRA:
 
 _GENERAL:_
 * 0.1. As a designer, I want a guide to integrate in unity attack units, so I want to have the same rules with other designers. [High priority]
+> > Acceptance Criteria:
+> > > All designers have to be agree.
+> > > It must follow a logical and coherent order.
 * 0.2. As a designer, I want a guide to integrate in unity defense units, so I want to have the same rules with other designers. [High priority]
 * 0.3. As a designer, I want a set of textures, so I want to use the same textures that the others designers.
 
