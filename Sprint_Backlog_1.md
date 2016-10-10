@@ -82,7 +82,10 @@ Scrumm Master : Raul Torne
 
 [issue 6](https://github.com/eloipuertas/ES2016F/issues/6)  As a player, I want to know my amount and Tower life (2h) @amoraca16
 
-1.3. As a player I want to know where I can place each unit. (When clicked). 
+[issue 16](https://github.com/eloipuertas/ES2016F/issues/16)  1.5. As a player I want to sell/upgrade my placed units. (2h) @mpQuintana
+
+[issue 16](https://github.com/eloipuertas/ES2016F/issues/16)  1.5. As a player I want to sell/upgrade my placed units. (2h) @mpQuintana
+
 
 [issue 10](https://github.com/eloipuertas/ES2016F/issues/10) Show map places available (2h) @jsoriaso7
 
