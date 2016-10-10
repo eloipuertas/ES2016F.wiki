@@ -278,7 +278,7 @@ Defensor 3: Trebuchet (Catapult)
 
 > _Acceptance Criteria:_
 * _The trebuchet is made of wood._
-* _The rock fits the projectile holder._
+* _The rock fits in the projectile holder._
 
 * 3.15. As a designer, I want an animation of the trebuchet, so I want it to be able to throw rocks.  [Low priority]
 
