@@ -40,6 +40,11 @@ Scrumm Master : Artur Palasó
 
 [issue 33](https://github.com/eloipuertas/ES2016F/issues/33) Create first map (3h) @leandroizr
 
+0.3. As a designer, I want a set of textures, so I want to use the same textures that the others designers. [High priority]
+
+[issue 34](https://github.com/eloipuertas/ES2016F/issues/34) Define the textures for all characters (3h) @NataliaConesa
+[issue 35](https://github.com/eloipuertas/ES2016F/issues/35) Create all necessary textures (5h) @NataliaConesa
+
 
 ================
 
