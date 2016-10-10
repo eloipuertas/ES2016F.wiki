@@ -26,19 +26,19 @@ Scrumm Master : Artur Palasó
 
 3.13. As a designer, I want a model of a trebuchet, so I want to have a static defense. [High priority]
 
-[issue 30](https://github.com/eloipuertas/ES2016F/issues/30) Create first map (8h) @leandroizr
+[issue 30](https://github.com/eloipuertas/ES2016F/issues/30) Basic model Trebuchet (Catapult) (8h) @leandroizr
 
 3.14. As a designer, I want the texturization of the trebuchet, so I want an attractive design. [Medium priority]
 
-[issue 31](https://github.com/eloipuertas/ES2016F/issues/31) Create first map (4h) @leandroizr
+[issue 31](https://github.com/eloipuertas/ES2016F/issues/31) Texturization of the model Trebuchet (Catapult) (4h) @leandroizr
 
 3.13 & 3.14 As a designer, I want a model and the texturization of a rock of the Trebuchet. [High priority]
 
-[issue 32](https://github.com/eloipuertas/ES2016F/issues/32) Create first map (1h) @leandroizr
+[issue 32](https://github.com/eloipuertas/ES2016F/issues/32) Model of a rock (Catapult) (1h) @leandroizr
 
 3.15. As a designer, I want an animation of the trebuchet, so I want it to be able to throw rocks. [Low priority]
 
-[issue 33](https://github.com/eloipuertas/ES2016F/issues/33) Create first map (3h) @leandroizr
+[issue 33](https://github.com/eloipuertas/ES2016F/issues/33) Basic animation of Trebuchet throwing a rock (3h) @leandroizr
 
 0.3. As a designer, I want a set of textures, so I want to use the same textures that the others designers. [High priority]
 
