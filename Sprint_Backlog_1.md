@@ -33,6 +33,7 @@ Scrumm Master : Artur Palasó
 [issue 31](https://github.com/eloipuertas/ES2016F/issues/31) Create first map (4h) @leandroizr
 
 3.13 & 3.14 As a designer, I want a model and the texturization of a rock of the Trebuchet. [High priority]
+
 [issue 32](https://github.com/eloipuertas/ES2016F/issues/32) Create first map (1h) @leandroizr
 
 3.15. As a designer, I want an animation of the trebuchet, so I want it to be able to throw rocks. [Low priority]
