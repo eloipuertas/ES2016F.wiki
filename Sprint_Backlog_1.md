@@ -82,13 +82,14 @@ Scrumm Master : Raul Torne
 
 [issue 6](https://github.com/eloipuertas/ES2016F/issues/6)  As a player, I want to know my amount and Tower life (2h) @amoraca16
 
-[issue 16](https://github.com/eloipuertas/ES2016F/issues/16)  1.5. As a player I want to sell/upgrade my placed units. (2h) @mpQuintana
-
-[issue 16](https://github.com/eloipuertas/ES2016F/issues/16)  1.5. As a player I want to sell/upgrade my placed units. (2h) @mpQuintana
-
-
 [issue 10](https://github.com/eloipuertas/ES2016F/issues/10) Show map places available (2h) @jsoriaso7
 
 1.6. As a player I want to know the enemies life.
 
 [issue 11](https://github.com/eloipuertas/ES2016F/issues/11) Show enemies life (4h) (Maybe also make them move) @jsoriaso7
+
+[issue 14](https://github.com/eloipuertas/ES2016F/issues/14)  1.2. As a player I want to know how much costs every unit and how much power in order to know if I'm interested in to put it. (2h) @mpQuintana
+
+[issue 15](https://github.com/eloipuertas/ES2016F/issues/15)  1.4. As a player I want to see clearly which units are available (depending on money) -> colour or b/n (2h) @mpQuintana
+
+[issue 16](https://github.com/eloipuertas/ES2016F/issues/16)  1.5. As a player I want to sell/upgrade my placed units. (2h) @mpQuintana
