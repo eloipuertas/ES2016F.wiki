@@ -28,13 +28,11 @@ Scrumm Master : Artur Palasó
 
 [issue 30](https://github.com/eloipuertas/ES2016F/issues/30) Basic model Trebuchet (Catapult) (8h) @leandroizr
 
+[issue 32](https://github.com/eloipuertas/ES2016F/issues/32) Model of a rock (Catapult) (1h) @leandroizr
+
 3.14. As a designer, I want the texturization of the trebuchet, so I want an attractive design. [Medium priority]
 
 [issue 31](https://github.com/eloipuertas/ES2016F/issues/31) Texturization of the model Trebuchet (Catapult) (4h) @leandroizr
-
-3.13 & 3.14 As a designer, I want a model and the texturization of a rock of the Trebuchet. [High priority]
-
-[issue 32](https://github.com/eloipuertas/ES2016F/issues/32) Model of a rock (Catapult) (1h) @leandroizr
 
 3.15. As a designer, I want an animation of the trebuchet, so I want it to be able to throw rocks. [Low priority]
 
