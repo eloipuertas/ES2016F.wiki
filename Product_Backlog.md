@@ -95,55 +95,203 @@ _GENERAL:_
 _DEFENSE:_
 
 Main defense: main tower that supports the enemy attacks.
-* 4.1 As a graphic designer, I want a model of the main tower (Isengard), to have a tower to defend. [High Priority]
-* 4.2 AS a graphic designer, I want an animation for the main tower (Isengard), to show that the tower is beeing destroyed. [Medium Priority]
+* 4.1 As a graphic designer, I want a model of the main tower (Orthanc), to have a tower to defend. [High Priority]
 
-Defensor 1: orc warrior who is strong, has a sword and a barricade, to defend the main tower.
+> _Acceptance Criteria:_
+* _The shape of the main tower is a cross._
+* _The tower is composed of four adjunctive columns._
+* _The colums are high._
+* _At the top ot the tower, there are four horns._
+* _The horns surround a platform._
+* _The tower grows up upside a round platform with stairs._
+
+* 4.2. As a graphic designer, I want the texturization of the main tower (Orthanc), to have a realistic design. [Medium priority]
+
+> _Acceptance Criteria:_
+* _Tower made of black stone._
+
+* 4.3 AS a graphic designer, I want a set of animations of the main tower (Orthanc), to show how the tower is damaged. [Low priority]
+
+> _Acceptance Criteria:_
+* _There is an animation of the tower falling in the game map._
+* _There is an IDLE animation._
+* _There is an animation of the tower when it is attacked._
+* _When the tower has several damages, there will come out flames._
+
+Defensor 1: orc warrior who is strong, has a scimitar and a barricade, to defend the main tower.
 * 3.3 As a graphic designer, I want the model of an orc warrior, to have characters who defend. [High priority]
-* 3.4 As a graphic designer, I want an animation for the orc warrior, to give movement to the character. [Medium priority]
-* 3.5 As a graphic designer, I want a model of a sword for the orc warrior, to complement the character. [Low priority]
+
+> _Acceptance Criteria:_
+* _Orcs are smaller than the ents, and huorns._
+* _Orcs are bigger than the humans, elfos and hobbits._
+* _Orcs have to wear armor._
+* _Orcs have orc aspect._
+* _The orc warrior uses an orc scimitar to fight._
+
+* 3.4 As a graphic designer, I want the texturization of an orc, so I want a realistic design. [Medium priority]
+
+> _Acceptance Criteria:_
+* _The armor is made of steel._
+* _The orc scimitar is made of steel._
+
+* 3.5 As a graphic designer, I want a set of animations for the orc warrior, to give movement to the character. [Low priority]
+
+> _Acceptance Criteria:_
+* _There is an animation of the orc falling in the game map._
+* _There is an IDLE animation._
+* _There is an animation of the orc attacking with his scimitar._
+* _There is an animation of collapsing to the ground._
+
 * 3.6 As a graphic designer, I want a model of a barricade for the orc warrior, to complement de defense. [Low priority]
-* 3.7 As a graphic designer, I want an animation for the barricade of the orc warrior, to show how the defense is beeing destroyed. [Low priority]
+* 3.7 As a graphic designer, I want the texturization of the barricade, so I want a realistic design. [Low priority]
+* 3.8 As a graphic designer, I want a set of animations for the barricade of the orc warrior, to show how the defense is beeing destroyed. [Low priority]
 
 Defensor 2: orc archer who is agile, has a bow with arrows and a tower he shoots from, to defend the main tower.
-* 3.8 As a graphic designer, I want the model of an orc archer, to have characters who defend. [High priority]
-* 3.9 As a graphic designer, I want an animation for the orc archer, to give movement to the character. [Medium priority]
-* 3.10 As a graphic designer, I want a model of a bow for the orc archer, to complement the character. [Low priority]
-* 3.11 As a graphic designer, I want a model of an arrow for the bow, to complete the bow of the orc archer. [Low priority]
-* 3.12 As a graphic designer, I want an animation for the arrow, to show the thrown movement. [Medium priority]
-* 3.13 As a graphic designer, I want a model of a tower for the orc archer, to complement de defense. [Low priority]
-* 3.14 As a graphic designer, I want an animation for the tower of the orc archer, to show how the defense is beeing destroyed. [Low priority]
+* 3.9 As a graphic designer, I want the model of an orc archer, to have characters who defend. [High priority]
 
-Defensor 3: a mercenary human with a long sword and armature, to defend the main tower.
-* 3.15 As a graphic designer, I want the model of a mercenary human with armature, to have characters who defend. [Medium priority]
-* 3.16 As a graphic designer, I want an animation for the mercenary human, to give movement to the character. [Medium priority]
-* 3.17 As a graphic designer, I want a model of a long sword for the mercenary human, to complement the character. [Low priority]
+> _Acceptance Criteria:_
+* _Orcs are smaller than the ents, and huorns._
+* _Orcs are bigger than the humans, elfos and hobbits._
+* _Orcs have to wear armor._
+* _Orcs have orc aspect._
+* _The orc archer uses a bow to fight._
+
+* 3.10 As a graphic designer, I want the texturization of an orc, so I want a realistic design. [Medium priority]
+
+> _Acceptance Criteria:_
+* _The armor is made of steel._
+* _The orc bow is made of wood._
+
+* 3.11 As a graphic designer, I want a set of animations for the orc archer, to give movement to the character. [Low priority]
+
+> _Acceptance Criteria:_
+* _There is an animation of the orc falling in the game map._
+* _There is an IDLE animation._
+* _There is an animation of the orc shooting with his bow._
+* _There is an animation of collapsing to the ground._
+
+* 3.12 As a graphic designer, I want a model of a tower for the orc archer, to complement de defense. [Low priority]
+* 3.13 As a graphic designer, I want the texturization of the tower, so I want a realistic design. [Low priority]
+* 3.14 As a graphic designer, I want a set of animations for the tower, to show how the defense is beeing destroyed. [Low priority]
+
+Defensor 3: a mercenary human with a long sword and armor, to defend the main tower.
+* 3.15 As a graphic designer, I want the model of a mercenary human with armor, to have characters who defend. [High priority]
+
+> _Acceptance Criteria:_
+* _Mercenary humans are smaller than the orcs, ents, and huorns._
+* _Mercenary humans are bigger than the hobbits._
+* _Mercenary humnas have the same size as elfos._
+* _Mercenary humans have to wear armor._
+* _Mercenary humans have human aspect._
+* _The mercenary human uses a long sword to fight._
+
+* 3.16 As a graphic designer, I want the texturization of the mercenary human, so I want a realistic design. [Medium priority]
+
+> _Acceptance Criteria:_
+* _The armor is made of steel._
+* _The sword is made of steel._
+
+* 3.17 As a graphic designer, I want a set of animations for the mercenary human, to give movement to the character. [Low priority]
+
+> _Acceptance Criteria:_
+* _There is an animation of the human falling in the game map._
+* _There is an IDLE animation._
+* _There is an animation of the human attacking with his sword._
+* _There is an animation of collapsing to the ground._
+
 
 _ATTACK:_
 
-Attacker 1: ent who is high and slow and throws stones, to destroy the enemy and the main tower.
-* 3.18 As a graphic designer, I want the model of a high ent, to have characters who attack. [High priority]
-* 3.19 As a graphic designer, I want an animation for the high ent, to give movement to the character. [Medium priority]
-* 3.20 As a graphic designer, I want a model of a stone for the high ent, to complement the character. [Low priority]
-* 3.21 As a graphic designer, I want an animation for the stone of the high ent, to show the thrown movement. [Low priority]
+Attacker 1: ent (Treebeard) who is high and slow and throws stones, to destroy the enemy and the main tower.
+* 3.18 As a graphic designer, I want the model of a high ent (Treebeard), to have characters who attack. [High priority]
+
+> _Acceptance Criteria:_
+* _Ents are bigger than the other characters._
+* _Ents have humanized tree aspect._
+
+* 3.19 As a graphic designer, I want the texturization of the ent (Treebeard), so I want a realistic design. [Medium priority]
+
+> _Acceptance Criteria:_
+* _Treebeard is green._
+* _Treebeard is made of wood and sheet._
+
+* 3.20 As a graphic designer, I want a set of animations for the high ent, to give movement to the character. [Low priority]
+
+> _Acceptance Criteria:_
+* _There is an animation of the ent falling in the game map._
+* _There is an IDLE animation._
+* _There is an animation of the ent moving forward._
+* _There is an animation of the ent taking stones of the ground._
+* _There is an animation of the ent throwing stones._
+* _There is an animation of collapsing to the ground._
 
 Attacker 2: elf who is agile and has a sword, to destroy the enemy and the main tower.
-* 3.22 As a graphic designer, I want the model of an elf, to have characters who attack. [High priority]
-* 3.23 As a graphic designer, I want an animation for the elf, to give movement to the character. [Medium priority]
-* 3.24 As a graphic designer, I want a model of a sword for the elf, to complement the character. [Low priority]
-* 3.25 As a graphic designer, I want a texture for the sword of the elf, to have realistic arms. [Low priority]
+* 3.21 As a graphic designer, I want the model of an elf, to have characters who attack. [High priority]
+
+> _Acceptance Criteria:_
+* _Elfos have the same size than humans._
+* _Elfos have human aspect._
+* _The elf uses a sword to fight._
+
+* 3.22 As a graphic designer, I want the texturization of the elf, so I want a realistic design. [Medium priority]
+
+> _Acceptance Criteria:_
+* _The sword is made of steel._
+
+* 3.23 As a graphic designer, I want a set of animations for the elf, to give movement to the character. [Low priority]
+
+> _Acceptance Criteria:_
+* _There is an animation of the elf falling in the game map._
+* _There is an IDLE animation._
+* _There is an animation of the elf moving forward._
+* _There is an animation of the elf attacking with his sword._
+* _There is an animation of collapsing to the ground._
 
 Attacker 3: hobbit who is tiny and throws stones, to destroy the enemy and the main tower.
-* 3.26 As a graphic designer, I want the model of a tiny hobbit, to have characters who attack. [Medium priority]
-* 3.27 As a graphic designer, I want an animation for the tiny hobbit, to give movement to the character. [Medium priority]
-* 3.28 As a graphic designer, I want a model of a stone for the tiny hobbit, to complement the character. [Low priority]
-* 3.29 As a graphic designer, I want an animation for the stone of the tiny hobbit, to show the thrown movement. [Low priority]
+* 3.24 As a graphic designer, I want the model of a tiny hobbit, to have characters who attack. [High priority]
+
+> _Acceptance Criteria:_
+* _Hobbits are smaller than the other characters._
+* _Hobbits do not wear shoes._
+* _Hobbits have human aspect._
+
+* 3.25 As a graphic designer, I want the texturization of the hobit, so I want a realistic design. [Medium priority]
+
+> _Acceptance Criteria:_
+
+* 3.26 As a graphic designer, I want a set of animations for the tiny hobbit, to give movement to the character. [Low priority]
+
+> _Acceptance Criteria:_
+* _There is an animation of the hobbit falling in the game map._
+* _There is an IDLE animation._
+* _There is an animation of the hobbit moving forward._
+* _There is an animation of the hobbit taking stones of the ground._
+* _There is an animation of the hobbit throwing stones._
+* _There is an animation of collapsing to the ground._
 
 Attacker 4: huorn who is small and fast and throws stones, to destroy the enemy and the main tower.
-* 3.30 As a graphic designer, I want the model of a small huorn, to have characters who attack. [Medium priority]
-* 3.31 As a graphic designer, I want an animation for the small huorn, to give movement to the character. [Medium priority]
-* 3.32 As a graphic designer, I want a model of a stone for the small huorn, to complement the character. [Low priority]
-* 3.33 As a graphic designer, I want an animation for the stone of the small huorn, to show the thrown movement. [Low priority]
+* 3.27 As a graphic designer, I want the model of a small huorn, to have characters who attack. [High priority]
+
+> _Acceptance Criteria:_
+* _Huorns are smaller than the ents._
+* _Huorns are bigger than the orcs, humans, elfos and hobbits._
+* _Huorns have an humanized tree aspect._
+
+* 3.28 As a graphic designer, I want the texturization of the huorn, so I want a realistic design. [Medium priority]
+
+> _Acceptance Criteria:_
+* _Hurons are brown._
+* _Hurons are made of wood and sheet._
+
+* 3.29 As a graphic designer, I want a set of animations for the small huorn, to give movement to the character. [Low priority]
+
+> _Acceptance Criteria:_
+* _There is an animation of the huorn falling in the game map._
+* _There is an IDLE animation._
+* _There is an animation of the huorn moving forward._
+* _There is an animation of the huorn taking stones of the ground._
+* _There is an animation of the huorn throwing stones._
+* _There is an animation of collapsing to the ground._
 
 ================
 
