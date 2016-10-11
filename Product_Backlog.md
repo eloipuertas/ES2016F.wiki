@@ -317,7 +317,7 @@ _DEFENSE:_
 
 > _Acceptance Criteria:_
 * _Tower made of stone and white brick._
-* _There is an animation of the tower falling in the game map. _
+* _There is an animation of the tower falling in the game map._
 * _There is an IDLE animation._
 * _There is an animation of the tower when it is attacked._
 * _When the tower has several damages, there will come out flames._
