@@ -65,6 +65,7 @@ Scrumm Master : Michael Ragel
 [issue 22](https://github.com/eloipuertas/ES2016F/issues/22) Create/define the logic class of the characters (human & mordor) @michaelragel
 
 12.5 As a programmer/designer I need define the game AI. [High Priority]
+
 [issue 19](https://github.com/eloipuertas/ES2016F/issues/19) General Loop (1h) @Zamora2
 [issue 20](https://github.com/eloipuertas/ES2016F/issues/20) Enemy Movement (3h) @Zamora2
 [issue 24](https://github.com/eloipuertas/ES2016F/issues/24) Create first version of dummy AI (8h) @Pherresa
