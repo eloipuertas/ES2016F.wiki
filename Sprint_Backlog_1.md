@@ -68,6 +68,9 @@ Scrumm Master : Michael Ragel
 
 [issue 24](https://github.com/eloipuertas/ES2016F/issues/24) Create first version of dummy AI (8h) @Pherresa
 
+12.5 As a programmer I want to place the characters in the map. [High Priority]
+
+[issue 25](https://github.com/eloipuertas/ES2016F/issues/25) Place the characters in the map and run to move the characters. (8h) @jespinlo10
 
 
 ================
