@@ -59,13 +59,14 @@ Scrumm Master : Michael Ragel
 
 7.6 As a programmer I want to define characters logic so my team will have a clear idea of how the project should work. [High Priority]
 
-[issue 21](https://github.com/eloipuertas/ES2016F/issues/21) Create the logic class of towers and mainTower) @albertguzman
+[issue 21](https://github.com/eloipuertas/ES2016F/issues/21) Create the logic class of towers and mainTower @albertguzman
 
 
 [issue 22](https://github.com/eloipuertas/ES2016F/issues/22) Create/define the logic class of the characters (human & mordor) @michaelragel
 
 12.5 As a programmer/designer I need define the game AI. [High Priority]
-
+[issue 19](https://github.com/eloipuertas/ES2016F/issues/19) General Loop (1h) @Zamora2
+[issue 20](https://github.com/eloipuertas/ES2016F/issues/20) Enemy Movement (3h) @Zamora2
 [issue 24](https://github.com/eloipuertas/ES2016F/issues/24) Create first version of dummy AI (8h) @Pherresa
 
 12.5 As a programmer I want to place the characters in the map. [High Priority]
