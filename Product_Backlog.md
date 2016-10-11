@@ -277,8 +277,8 @@ Defensor 3: Trebuchet (Catapult)
 * 3.14. As a designer, I want the texturization of the trebuchet, so I want an attractive design. [Medium priority]
 
 > _Acceptance Criteria:_
-* _The trebuchet is made of wood and steel.-
-* _The projectile holder is made of dark leather.-
+* _The trebuchet is made of wood and steel._
+* _The projectile holder is made of dark leather._
 * _The rock fits in the projectile holder._
 
 * 3.15. As a designer, I want an animation of the trebuchet, so I want it to be able to throw rocks.  [Low priority]
