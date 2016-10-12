@@ -174,7 +174,7 @@ Defensor 2: orc archer who is agile, has a bow with arrows and a tower he shoots
 * 3.11 As a graphic designer, I want the texturization of the tower, so I want a realistic design. [Low priority]
 * 3.12 As a graphic designer, I want a set of animations for the tower, to show how the defense is beeing destroyed. [Low priority]
 
-Defensor 3: a mercenary human with a long sword and armor, to defend the main tower.
+Defensor 3: a mercenary human with a bow with arrows, to defend the main tower.
 * 3.13 As a graphic designer, I want the model of a mercenary human with armor, to have characters who defend. [High priority]
 
 > _Acceptance Criteria:_
@@ -183,7 +183,7 @@ Defensor 3: a mercenary human with a long sword and armor, to defend the main to
 * _Mercenary humnas have the same size as elfos._
 * _Mercenary humans have to wear armor._
 * _Mercenary humans have human aspect._
-* _The mercenary human uses a long sword to fight._
+* _The mercenary human uses a bow with arrows._
 
 * 3.14 As a graphic designer, I want the texturization of the mercenary human, so I want a realistic design. [Medium priority]
 
