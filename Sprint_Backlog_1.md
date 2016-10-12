@@ -4,15 +4,20 @@ Scrumm Master : Sònia Batllori
 
 4.1 As a graphic designer, I want a model of the main tower (Isengard), to have a tower to defend. [High Priority]
 
-[issue 7](https://github.com/eloipuertas/ES2016F/issues/7) Realistic model of the main tower (16h) @laizpablo
+[issue 7] (https://github.com/eloipuertas/ES2016F/issues/7) Realistic model of the main tower (8h) @laizpablo
 
 3.7 As a graphic designer, I want the model of an orc archer, to have characters who defend. [High priority]
 
-[issue 26](https://github.com/eloipuertas/ES2016F/issues/26) Model character orc archer (16h) @sbatllpa9
+[issue 26] (https://github.com/eloipuertas/ES2016F/issues/26) Model character orc archer (16h) @sbatllpa9
 
 3.19 As a graphic designer, I want the model of an elf, to have characters who attack. [High priority]
 
 [issue  12] (https://github.com/eloipuertas/ES2016F/issues/12)Realistic model character elf (16h) @marccasillas
+
+3.16 As a graphic designer, I want the model of a high ent (Treebeard), to have characters who attack. [High priority]
+
+[issue 38] (https://github.com/eloipuertas/ES2016F/issues/38) Model character ent (16h) @aduenape7
+
 ================
 
 **TEAM B**
