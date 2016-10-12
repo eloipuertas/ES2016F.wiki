@@ -39,7 +39,14 @@ Scrumm Master : Artur Palasó
 [issue 34](https://github.com/eloipuertas/ES2016F/issues/34) Define the textures for all characters (3h) @NataliaConesa
 
 [issue 35](https://github.com/eloipuertas/ES2016F/issues/35) Create all necessary textures (5h) @NataliaConesa
+ 
+4.1. As a designer, I want a model of the main tower (Minas Tirith), so I want to have a tower to defend. [High priority]
 
+[issue 29](https://github.com/eloipuertas/ES2016F/issues/29) Basic model tower (Minas Tirith) (8h) @apalasce7
+
+4.2. As a designer, I want the texturization of the main tower (Minas Tirith), so I want an attractive design. [Medium priority]
+
+[issue 36](https://github.com/eloipuertas/ES2016F/issues/36) Texturization of the basic model of the tower (Minas tirith). (8h) @apalasce7
 
 ================
 
