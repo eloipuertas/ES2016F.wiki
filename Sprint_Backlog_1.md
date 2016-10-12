@@ -44,6 +44,10 @@ Scrumm Master : Artur Palasó
 
 [issue 36](https://github.com/eloipuertas/ES2016F/issues/36) Texturization of the basic model of the tower (Minas tirith). (8h) @apalasce7
 
+[issue 28] (https://github.com/eloipuertas/ES2016F/issues/28) Basic model character Elephant (Olifant) 
+
+3.23. As a designer, I want a model of elephants, so I want to have characters who attack. [High priority]
+
 ================
 
 **TEAM C**
