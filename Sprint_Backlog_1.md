@@ -4,7 +4,7 @@ Scrumm Master : Sònia Batllori
 
 4.1 As a graphic designer, I want a model of the main tower (Isengard), to have a tower to defend. [High Priority]
 
-[issue 7](https://github.com/eloipuertas/ES2016F/issues/7) Basic model of the main tower (8h) @laizpablo
+[issue 7](https://github.com/eloipuertas/ES2016F/issues/7) Realistic model of the main tower (16h) @laizpablo
 
 4.2 As a graphic designer, I want an animation for the main tower (Isengard), to show that the tower is beeing destroyed. [Medium Priority]
 
