@@ -59,8 +59,9 @@ Scrumm Master : Michael Ragel
 
 7.6 As a programmer I want to define characters logic so my team will have a clear idea of how the project should work. [High Priority]
 
-[issue 21](https://github.com/eloipuertas/ES2016F/issues/21) Create the logic class of towers and mainTower @albertguzman
+[issue 21](https://github.com/eloipuertas/ES2016F/issues/21) Create the logic class of towers and mainTower. (4h) @albertguzman
 
+[issue 37](https://github.com/eloipuertas/ES2016F/issues/37) Create a TowerShoot at the nearest Enemy. (8h) @albertguzman
 
 [issue 22](https://github.com/eloipuertas/ES2016F/issues/22) Create/define the logic class of the characters (human & mordor) @michaelragel
 
