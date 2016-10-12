@@ -50,7 +50,7 @@ Scrumm Master : Artur Palasó
 
 Description: 3.24. As a designer, I want the texturization of the elephants, so I want an attractive design. [Medium priority]
 
-[issue 39] (https://github.com/eloipuertas/ES2016F/issues/39) Texturization of the basic Elephant (Oliphant)
+[issue 39] (https://github.com/eloipuertas/ES2016F/issues/39) Texturization of the basic Elephant (Oliphant) @ColtronRuso
 
 ================
 
