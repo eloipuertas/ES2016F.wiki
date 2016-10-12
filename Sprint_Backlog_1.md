@@ -6,10 +6,6 @@ Scrumm Master : Sònia Batllori
 
 [issue 7](https://github.com/eloipuertas/ES2016F/issues/7) Realistic model of the main tower (16h) @laizpablo
 
-4.2 As a graphic designer, I want an animation for the main tower (Isengard), to show that the tower is beeing destroyed. [Medium Priority]
-
-[issue 8](https://github.com/eloipuertas/ES2016F/issues/8) Basic animation for the tower defense beeing destroyed (8h) @laizpablo
-
 3.7 As a graphic designer, I want the model of an orc archer, to have characters who defend. [High priority]
 
 [issue 26](https://github.com/eloipuertas/ES2016F/issues/26) Model character orc archer (16h) @sbatllpa9
