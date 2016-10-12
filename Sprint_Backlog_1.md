@@ -10,6 +10,9 @@ Scrumm Master : Sònia Batllori
 
 [issue 26](https://github.com/eloipuertas/ES2016F/issues/26) Model character orc archer (16h) @sbatllpa9
 
+3.19 As a graphic designer, I want the model of an elf, to have characters who attack. [High priority]
+
+[issue  12] (https://github.com/eloipuertas/ES2016F/issues/12)Realistic model character elf (16h) @marccasillas
 ================
 
 **TEAM B**
