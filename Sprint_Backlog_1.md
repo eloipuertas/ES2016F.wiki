@@ -6,6 +6,10 @@ Scrumm Master : Sònia Batllori
 
 [issue 7] (https://github.com/eloipuertas/ES2016F/issues/7) Realistic model of the main tower (8h) @laizpablo
 
+3.13 As a graphic designer, I want the model of a mercenary human with armor, to have characters who defend. [High priority]
+
+[issue 41] (https://github.com/eloipuertas/ES2016F/issues/41) Model character Mercenary (16h) @laizpablo
+
 3.7 As a graphic designer, I want the model of an orc archer, to have characters who defend. [High priority]
 
 [issue 26] (https://github.com/eloipuertas/ES2016F/issues/26) Model character orc archer (16h) @sbatllpa9
