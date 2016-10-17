@@ -64,6 +64,10 @@ Description: 3.24. As a designer, I want the texturization of the elephants, so 
 
 [issue 39] (https://github.com/eloipuertas/ES2016F/issues/39) Texturization of the basic Elephant (Oliphant) @ColtronRuso
 
+3.20. As a designer, I want a model of a winged beast with Nazgul, so I want to have characters who attack. [High priority]
+
+[issue 45] (https://github.com/eloipuertas/ES2016F/issues/45) Basic model Nazgul @NataliaConesa
+
 ================
 
 **TEAM C**
