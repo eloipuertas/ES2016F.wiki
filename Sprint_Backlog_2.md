@@ -24,7 +24,7 @@ Scrumm Master : Juan Luis Espinosa
 
     As developers, we need a game protocol. [High Priority]
 
-> _[issue 52](https://github.com/eloipuertas/ES2016F/issues/52)  Creating a game protocol. In this way we will have all the same vision of gaming performance.  @AlbertGuzman
+> [issue 52](https://github.com/eloipuertas/ES2016F/issues/52)  Creating a game protocol. In this way we will have all the same vision of gaming performance.  @AlbertGuzman
 
 
 
