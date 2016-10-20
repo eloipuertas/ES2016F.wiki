@@ -100,6 +100,11 @@ EXTRA:
 * _Define the attribute of every class._ 
 * _It has no bugs._
 
+* 7.7 As a designer I want to make different scene by team . [High Priority]
+
+> _Acceptance Criteria:_
+* _It has no bugs._
+
 * 9.1 As a programmer I want to play Multiplayer Mode (Local) [Low Priority] 
 
 > _Acceptance Criteria:_
