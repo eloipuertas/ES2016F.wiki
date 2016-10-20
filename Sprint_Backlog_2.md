@@ -59,7 +59,9 @@ Scrumm Master : Juan Luis Soriano
 5.0 As a designer, I want to create a HUD display [High Priority]
 
 > [issue 56](https://github.com/eloipuertas/ES2016F/issues/56) HUD independent from the scenes (3h) @juliiaa28
+
 > [issue 57](https://github.com/eloipuertas/ES2016F/issues/57) Set the HUD with the frame (2h) @juliiaa28
+
 > [issue 59](https://github.com/eloipuertas/ES2016F/issues/59) Add 2D figures into HUD (1h) @juliiaa28
 
 2.5 As a designer I need to create the design of the menu to choose the options.
