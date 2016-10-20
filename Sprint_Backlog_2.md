@@ -40,9 +40,13 @@ Scrumm Master : Juan Luis Espinosa
 
 **TEAM D**
 
-Scrumm Master : 
+Scrumm Master : Juan Luis Soriano
 
 
 2.2 As a player I want to decide which teams I can choose. [High Priority]
 
 [issue 3] actualizar cambios selección de equipo (1h) @racu10
+
+5.0 As a designer, I want to create a HUD display [High Priority]
+
+> [issue 56](https://github.com/eloipuertas/ES2016F/issues/56) HUD independent from the scenes (3h) @juliiaa28
