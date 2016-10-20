@@ -78,7 +78,9 @@ Scrumm Master : Juan Luis Soriano
 
 1.5. As a player I want to sell/upgrade my placed units. 
 > [issue 62](https://github.com/eloipuertas/ES2016F/issues/62) Show HUD and Menu based on resolution (1h30)  @juliiaa28 [Medium Priority]
+
 > [issue 67](https://github.com/eloipuertas/ES2016F/issues/67) Sell/Upgrade Buttons below the tower (3h) @mpQuintana [High Priority]
+
 > [issue 68](https://github.com/eloipuertas/ES2016F/issues/68) Show when a tower is clicked (2h) @mpQuintana [High Priority]
 
 1.6. As a player I want to know the enemies life. 
