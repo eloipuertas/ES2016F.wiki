@@ -55,6 +55,9 @@ Acceptance Criteria:
 
 Scrumm Master : Juan Luis Soriano
 
+1.2. As a player I want to know how much costs every unit and how much power in order to know if I'm interested in to put it.
+> [issue 70](https://github.com/eloipuertas/ES2016F/issues/70) Show tower info when clicked (4h) @mpQuintana [Low Priority]
+
 
 2.2 As a player I want to decide which teams I can choose. [High Priority]
 
@@ -75,6 +78,8 @@ Scrumm Master : Juan Luis Soriano
 
 1.5. As a player I want to sell/upgrade my placed units. 
 > [issue 62](https://github.com/eloipuertas/ES2016F/issues/62) Show HUD and Menu based on resolution (1h30)  @juliiaa28 [Medium Priority]
+> [issue 67](https://github.com/eloipuertas/ES2016F/issues/67) Sell/Upgrade Buttons below the tower (3h) @mpQuintana [High Priority]
+> [issue 68](https://github.com/eloipuertas/ES2016F/issues/68) Show when a tower is clicked (2h) @mpQuintana [High Priority]
 
 1.6. As a player I want to know the enemies life. 
 > [issue 63](https://github.com/eloipuertas/ES2016F/issues/63) Create a design for the enemies life (1h) @juliiaa28 [Low Priority]
