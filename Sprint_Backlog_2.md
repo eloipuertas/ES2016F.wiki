@@ -27,10 +27,9 @@ Scrumm Master : Juan Luis Espinosa
 
 > _[issue 66](https://github.com/eloipuertas/ES2016F/issues/66) Create/Update map for convert map in objects in C#.  @deceiver91_
 
-> _Acceptance Criteria:_
-* _Convert in C# Object._
-* _It has no bugs._
--
+Acceptance Criteria:
+* Convert in C# Object.
+* It has no bugs.
 
 
 > [issue 52](https://github.com/eloipuertas/ES2016F/issues/52)  Creating a game protocol. In this way we will have all the same vision of gaming performance.  @AlbertGuzman
