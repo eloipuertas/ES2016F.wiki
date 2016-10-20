@@ -28,7 +28,7 @@ Scrumm Master : Juan Luis Espinosa
 
 12.5 As a programmer/designer I need define the game AI. [High Priority]
 
-As a programmer I want to make the first round of the game. @Zamora2
+> [issue 54](https://github.com/eloipuertas/ES2016F/issues/54)As a programmer I want to make the first round of the game. @Zamora2
 
 
 
