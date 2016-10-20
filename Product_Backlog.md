@@ -44,6 +44,7 @@ EXTRA:
 * 5.3 As a player, I want to play/pause/speed-up game.
 * 5.4 As a player, I want to see a counter clock.
 * 5.5 As a player, I want to know how many ennemies will attack me (in this wave).
+* 5.6 As a player, I want a menu in each scene.
 
 * 12.1. As a programmer, I want to give enemy possibility to attack defense units.
 
