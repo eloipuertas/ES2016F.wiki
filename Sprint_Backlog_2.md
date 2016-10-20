@@ -40,7 +40,7 @@ Acceptance Criteria:
 
 7.7 As a designer I want to make different scene by team . [High Priority]
 
-> _[issue 69](https://github.com/eloipuertas/ES2016F/issues/69) Create/Update map for convert map in objects in C#.  @deceiver91_
+> _[issue 69](https://github.com/eloipuertas/ES2016F/issues/69) Create a new Scene.  @deceiver91_
 
 Acceptance Criteria:
 * It has no bugs.
