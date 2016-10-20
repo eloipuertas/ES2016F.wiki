@@ -31,7 +31,6 @@ Scrumm Master : Juan Luis Espinosa
 * _Convert in C# Object._
 * _It has no bugs._
 
-Estimated effort: 6h
 
 > [issue 52](https://github.com/eloipuertas/ES2016F/issues/52)  Creating a game protocol. In this way we will have all the same vision of gaming performance.  @AlbertGuzman
 
