@@ -26,6 +26,10 @@ Scrumm Master : Juan Luis Espinosa
 
 > [issue 52](https://github.com/eloipuertas/ES2016F/issues/52)  Creating a game protocol. In this way we will have all the same vision of gaming performance.  @AlbertGuzman
 
+12.5 As a programmer/designer I need define the game AI. [High Priority]
+
+As a programmer I want to make the first round of the game. @Zamora2
+
 
 
 
