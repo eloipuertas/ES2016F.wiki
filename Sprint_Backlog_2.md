@@ -54,6 +54,22 @@ Scrumm Master : Juan Luis Soriano
 
 [issue 3] actualizar cambios selección de equipo (1h) @racu10
 
+> [issue 64](https://github.com/eloipuertas/ES2016F/issues/64) Colors of the teams (15m) @juliiaa28
+
 5.0 As a designer, I want to create a HUD display [High Priority]
 
 > [issue 56](https://github.com/eloipuertas/ES2016F/issues/56) HUD independent from the scenes (3h) @juliiaa28
+> [issue 57](https://github.com/eloipuertas/ES2016F/issues/57) Set the HUD with the frame (2h) @juliiaa28
+> [issue 59](https://github.com/eloipuertas/ES2016F/issues/59) Add 2D figures into HUD (1h) @juliiaa28
+
+2.5 As a designer I need to create the design of the menu to choose the options.
+> [issue 60](https://github.com/eloipuertas/ES2016F/issues/60) Show HUD and Menu based on resolution (3h) @juliiaa28
+
+1.5. As a player I want to sell/upgrade my placed units.
+> [issue 62](https://github.com/eloipuertas/ES2016F/issues/62) Show HUD and Menu based on resolution (1h30) @juliiaa28
+
+1.6. As a player I want to know the enemies life.
+> [issue 63](https://github.com/eloipuertas/ES2016F/issues/63) Create a design for the enemies life (1h) @juliiaa28
+
+5.3 As a player, I want to play/pause/speed-up game.
+> [issue 65](https://github.com/eloipuertas/ES2016F/issues/65) Design Play button (1h30) @juliiaa28
