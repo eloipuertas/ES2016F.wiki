@@ -45,4 +45,4 @@ Scrumm Master :
 
 2.2 As a player I want to decide which teams I can choose. [High Priority]
 
-issue 3 actualizar cambios selección de equipo (1h) @racu10
+[issue 3] actualizar cambios selección de equipo (1h) @racu10
