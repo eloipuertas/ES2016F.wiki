@@ -46,6 +46,17 @@ Acceptance Criteria:
 * It has no bugs.
 
 
+12.5 As a programmer/designer I need define the game AI. [High Priority]
+_[issue 71](https://github.com/eloipuertas/ES2016F/issues/71) Create first game dummy logic. @Pherresa
+
+Acceptance Criteria:
+
+* It has no bugs.
+* The game is atractive to the player
+* The difficulty of the game increases within the levels.
+* It is coherent (better towers, better enemies e.g)_
+
+
 
 
 ================
