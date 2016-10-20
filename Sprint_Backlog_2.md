@@ -67,11 +67,11 @@ Scrumm Master : Juan Luis Soriano
 2.5 As a designer I need to create the design of the menu to choose the options. [High Priority]
 > [issue 60](https://github.com/eloipuertas/ES2016F/issues/60) Show HUD and Menu based on resolution (3h) @juliiaa28
 
-1.5. As a player I want to sell/upgrade my placed units. [Medium Priority]
-> [issue 62](https://github.com/eloipuertas/ES2016F/issues/62) Show HUD and Menu based on resolution (1h30) @juliiaa28
+1.5. As a player I want to sell/upgrade my placed units. 
+> [issue 62](https://github.com/eloipuertas/ES2016F/issues/62) Show HUD and Menu based on resolution (1h30)  @juliiaa28 [Medium Priority]
 
-1.6. As a player I want to know the enemies life. [Low Priority]
-> [issue 63](https://github.com/eloipuertas/ES2016F/issues/63) Create a design for the enemies life (1h) @juliiaa28
+1.6. As a player I want to know the enemies life. 
+> [issue 63](https://github.com/eloipuertas/ES2016F/issues/63) Create a design for the enemies life (1h) @juliiaa28 [Low Priority]
 
-5.3 As a player, I want to play/pause/speed-up game. [Low Priority]
-> [issue 65](https://github.com/eloipuertas/ES2016F/issues/65) Design Play button (1h30) @juliiaa28
+5.3 As a player, I want to play/pause/speed-up game. 
+> [issue 65](https://github.com/eloipuertas/ES2016F/issues/65) Design Play button (1h30) @juliiaa28 [Low Priority]
