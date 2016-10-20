@@ -24,12 +24,20 @@ Scrumm Master : Juan Luis Espinosa
 
     As developers, we need a game protocol. [High Priority]
 
+
+> _[issue 66](https://github.com/eloipuertas/ES2016F/issues/66) Create/Update map for convert map in objects in C#.  @deceiver91_
+
+> _Acceptance Criteria:_
+* _Convert in C# Object._
+* _It has no bugs._
+
+Estimated effort: 6h
+
 > [issue 52](https://github.com/eloipuertas/ES2016F/issues/52)  Creating a game protocol. In this way we will have all the same vision of gaming performance.  @AlbertGuzman
 
 12.5 As a programmer/designer I need define the game AI. [High Priority]
 
 > [issue 54](https://github.com/eloipuertas/ES2016F/issues/54) As a programmer I want to make the first round of the game. @Zamora2
-
 
 
 
