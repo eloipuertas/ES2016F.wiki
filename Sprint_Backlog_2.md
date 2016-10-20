@@ -88,7 +88,7 @@ Scrumm Master : Juan Luis Soriano
 > [issue 60](https://github.com/eloipuertas/ES2016F/issues/60) Show HUD and Menu based on resolution (3h) @juliiaa28
 
 1.5. As a player I want to sell/upgrade my placed units. 
-> [issue 62](https://github.com/eloipuertas/ES2016F/issues/62) Show HUD and Menu based on resolution (1h30)  @juliiaa28 [Medium Priority]
+> [issue 62](https://github.com/eloipuertas/ES2016F/issues/62) Design for the menu of each unit (Sell/Upgrade) (1h30)  @juliiaa28 [Medium Priority]
 
 > [issue 67](https://github.com/eloipuertas/ES2016F/issues/67) Sell/Upgrade Buttons below the tower (3h) @mpQuintana [High Priority]
 
