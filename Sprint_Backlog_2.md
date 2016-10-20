@@ -100,4 +100,4 @@ Scrumm Master : Juan Luis Soriano
 5.3 As a player, I want to play/pause/speed-up game. 
 > [issue 65](https://github.com/eloipuertas/ES2016F/issues/65) Design Play button (1h30) @juliiaa28 [Low Priority]
 
-1.1 As a player, I want to place the units in the world by drag and droping them (7h) @amoraca16 [High Priority]
+1.1 As a player, I want to place the units in the world by drag and droping them (7h) >[issue 72](https://github.com/eloipuertas/ES2016F/issues/72) @amoraca16 [High Priority]
