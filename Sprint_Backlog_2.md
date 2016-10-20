@@ -64,7 +64,7 @@ Scrumm Master : Juan Luis Soriano
 
 5.0 As a designer, I want to create a HUD display [High Priority]
 
-> [issue 56](https://github.com/eloipuertas/ES2016F/issues/56) HUD independent from the scenes (3h) @juliiaa28
+> [issue 56](https://github.com/eloipuertas/ES2016F/issues/56) Frame independent from the scenes (3h) @juliiaa28
 
 > [issue 57](https://github.com/eloipuertas/ES2016F/issues/57) Set the HUD with the frame (2h) @juliiaa28
 
