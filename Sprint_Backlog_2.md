@@ -6,10 +6,51 @@ Scrumm Master :  Pablo Laiz Treceño
 
 **TEAM B**
 
-Scrumm Master :  
+Scrumm Master :  Leandro Zardaín Rodriguez
+
+3.13. As a designer, I want a model of a trebuchet, so I want to have a static defense. [High priority]
+
+[issue 30](https://github.com/eloipuertas/ES2016F/issues/30) Basic model Trebuchet (Catapult) (4h) @leandroizr
+
+> _Acceptance Criteria:_
+* _It has a long beam that pivots around the axle that divides the beam into a long and short arm._
+* _The projectile holder is connected with the end of the long arm by a long slim._
+* _The counterweight  is positioned at the end of the short arm._
+* _The length of the long beam is bigger than the height of a human person._
+* _The size of the long arm of the beam is bigger than the size of its short arm._
+* _The projectile holder is bigger than the size of a human person._
+
+[issue 32](https://github.com/eloipuertas/ES2016F/issues/32) Model of a rock (Catapult) (0.5h) @leandroizr
+
+>_Acceptance Criteria:_
+* _Fits in the projectile holder._
 
 
+3.14. As a designer, I want the texturization of the trebuchet, so I want an attractive design. [Medium priority]
 
+[issue 31](https://github.com/eloipuertas/ES2016F/issues/31) Texturization of the model Trebuchet (Catapult) (2h) @leandroizr
+
+> _Acceptance Criteria:_
+*  _The trebuchet is made of wood and iron._
+*  _The projectile holder is made of dark leather._
+
+3.15. As a designer, I want an animation of the trebuchet, so I want it to be able to throw rocks. [Low priority]
+
+[issue 33](https://github.com/eloipuertas/ES2016F/issues/33) Basic animation of Trebuchet throwing a rock (1.5h) @leandroizr
+
+>_Acceptance Criteria:_
+* _The Trebuchet throws a rock._
+
+3.26. As a designer, I want a model of a battering ram, so I want to have characters who attack. [High priority]
+
+[issue 73](https://github.com/eloipuertas/ES2016F/issues/73) Model of a Battering Ram (8h) @leandroizr
+
+> _Acceptance Criteria:_
+* _Its height is bigger than the height of a human person._
+* _Its length is bigger than the height of a human person._
+* _It has a ravening wolf head with fire in the mouth._
+* _There is a huge structure holding the battering ram by chains._
+* _The structure has 3 wheels on each side._
 
 ================
 
