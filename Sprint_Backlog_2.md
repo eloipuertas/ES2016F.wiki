@@ -1,6 +1,6 @@
 **TEAM A**
 
-Scrumm Master :  
+Scrumm Master :  Pablo Laiz Treceño
  
 ================
 
