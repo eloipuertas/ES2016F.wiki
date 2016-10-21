@@ -13,16 +13,13 @@ Scrumm Master :  Leandro Zardaín Rodriguez
 [issue 30](https://github.com/eloipuertas/ES2016F/issues/30) Basic model Trebuchet (Catapult) (4h) @leandroizr
 
 > _Acceptance Criteria:_
-* _It has a long beam that pivots around the axle that divides the beam into a long and short arm._
-* _The projectile holder is connected with the end of the long arm by a long slim._
-* _The counterweight  is positioned at the end of the short arm._
-* _The length of the long beam is bigger than the height of a human person._
-* _The size of the long arm of the beam is bigger than the size of its short arm._
-* _The projectile holder is bigger than the size of a human person._
+* _It's well integrated._
+* _It looks proportional in the scene._
 
 [issue 32](https://github.com/eloipuertas/ES2016F/issues/32) Model of a rock (Catapult) (0.5h) @leandroizr
 
->_Acceptance Criteria:_
+> _Acceptance Criteria:_
+* _It's well integrated._
 * _Fits in the projectile holder._
 
 
@@ -31,15 +28,16 @@ Scrumm Master :  Leandro Zardaín Rodriguez
 [issue 31](https://github.com/eloipuertas/ES2016F/issues/31) Texturization of the model Trebuchet (Catapult) (2h) @leandroizr
 
 > _Acceptance Criteria:_
-*  _The trebuchet is made of wood and iron._
-*  _The projectile holder is made of dark leather._
+* _The trebuchet is made of wood **and iron**._
+* _The projectile holder is made of dark leather._
 
 3.15. As a designer, I want an animation of the trebuchet, so I want it to be able to throw rocks. [Low priority]
 
 [issue 33](https://github.com/eloipuertas/ES2016F/issues/33) Basic animation of Trebuchet throwing a rock (1.5h) @leandroizr
 
->_Acceptance Criteria:_
+> _Acceptance Criteria:_
 * _The Trebuchet throws a rock._
+* _It's well integrated._ 
 
 3.26. As a designer, I want a model of a battering ram, so I want to have characters who attack. [High priority]
 
