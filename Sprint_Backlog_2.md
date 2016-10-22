@@ -156,3 +156,14 @@ Scrumm Master : Juan Luis Soriano
 > [issue 65](https://github.com/eloipuertas/ES2016F/issues/65) Design Play button (1h30) @juliiaa28 [Low Priority]
 
 1.1 As a player, I want to place the units in the world by drag and droping them (7h) >[issue 72](https://github.com/eloipuertas/ES2016F/issues/72) @amoraca16 [High Priority]
+
+1.9 As a programmer I want to see attacks from towers defenders.
+> [issue 77](https://github.com/eloipuertas/ES2016F/issues/77) @racu10 [Medium Priority] 
+
+2.4 As a player I want to exit/back in each screen.
+
+>[issue 76](https://github.com/eloipuertas/ES2016F/issues/76) @racu10 [High Priority]
+
+5.6 As a player, I want a menu in each scene.
+
+>[issue 61](https://github.com/eloipuertas/ES2016F/issues/61) @racu10 [Medium Priority]
