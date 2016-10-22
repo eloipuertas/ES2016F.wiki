@@ -1,7 +1,14 @@
 **TEAM A**
 
 Scrumm Master :  Pablo Laiz Treceño
- 
+
+4.1 As a graphic designer, I want a model of the main tower (Isengard), to have a tower to defend. [High Priority]
+
+[issue 7] (https://github.com/eloipuertas/ES2016F/issues/7) Realistic model of the main tower (8h) @laizpablo
+
+3.13 As a graphic designer, I want the model of a mercenary human with armor, to have characters who defend. [High priority]
+
+[issue 41] (https://github.com/eloipuertas/ES2016F/issues/41) Model character Mercenary (16h) @laizpablo 
 ================
 
 **TEAM B**
