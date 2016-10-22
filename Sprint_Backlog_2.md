@@ -9,6 +9,8 @@ Scrumm Master :  Pablo Laiz Treceño
 3.13 As a graphic designer, I want the model of a mercenary human with armor, to have characters who defend. [High priority]
 
 [issue 41] (https://github.com/eloipuertas/ES2016F/issues/41) Model character Mercenary (16h) @laizpablo 
+
+
 ================
 
 **TEAM B**
