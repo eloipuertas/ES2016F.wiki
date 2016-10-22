@@ -14,7 +14,7 @@ Scrumm Master :  Pablo Laiz Treceño
 
 [issue 41] (https://github.com/eloipuertas/ES2016F/issues/41) Model character Mercenary (16h) @laizpablo 
 
-* 3.14 As a graphic designer, I want the texturization of the mercenary human, so I want a realistic design. [Medium priority]
+3.14 As a graphic designer, I want the texturization of the mercenary human, so I want a realistic design. [Medium priority]
 
 [issue 75] (https://github.com/eloipuertas/ES2016F/issues/75) Texturization mercenary character (8h) @laizpablo
 
