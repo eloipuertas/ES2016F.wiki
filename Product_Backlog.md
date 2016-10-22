@@ -29,6 +29,7 @@ _GENERAL:_
 * 1.5. As a player I want to sell/upgrade my placed units.
 * 1.6. As a player I want to know the enemies life. (and maybe my units life, see 12)
 * 1.9. As a programmer I want to see attacks from towers defenders.
+
 EXTRA:
 * 1.7. As a programmer, I want to limit units attacks (ammunition).
 * 1.8. If 1.7 is True, as a Player I want to charge my unit ammunition.
