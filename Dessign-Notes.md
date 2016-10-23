@@ -58,11 +58,18 @@ By order of power:
 > Rider: 1.8m Horse: 2 m  Barracks: 3.5 x 3.5 x 2.5 m
 
 * Trebuchet
-> 
+> 2 x 4 x 4 m
 
 #### ATTACK
 By order of power:
 * Winged beast with Nazgul
+> 4 x 4 x (2 - 2.5) m
+
 * Oliphant
+> 6 x 4 x 5 m
+
 * Battering Ram
+> 3 x 6 x 4 m
+
 * Orc
+> height: 1.8 m
