@@ -28,11 +28,29 @@ Scrumm Master :  Pablo Laiz Treceño
 
 3.7 As a graphic designer, I want the model of an orc archer, to have characters who defend. [High priority]
 
-[issue 26] (https://github.com/eloipuertas/ES2016F/issues/26) Model character orc archer (16h) @sbatllpa9
+[issue 26] (https://github.com/eloipuertas/ES2016F/issues/26) Model character orc archer (2h) @sbatllpa9
 
 > _Acceptance Criteria:_
 * _It's well integrated._
 * _It looks proportional in the scene._
+
+3.8 As a graphic designer, I want the texturization of an orc, so I want a realistic design. [Medium priority]
+
+[issue ] (https://github.com/eloipuertas/ES2016F/issues/) Texturization character orc archer (6h) @sbatllpa9
+
+> _Acceptance Criteria:_
+* _The armor is made of steel._
+* _The orc bow is made of wood._
+
+3.9 As a graphic designer, I want a set of animations for the orc archer, to give movement to the character. [Low priority]
+
+[issue ] (https://github.com/eloipuertas/ES2016F/issues/) Texturization character orc archer (8h) @sbatllpa9
+
+> _Acceptance Criteria:_
+* _There is an animation of the orc falling in the game map._
+* _There is an IDLE animation._
+* _There is an animation of the orc shooting with his bow._
+* _There is an animation of collapsing to the ground._
 
 ================
 
