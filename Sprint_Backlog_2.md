@@ -6,17 +6,34 @@ Scrumm Master :  Pablo Laiz Treceño
 
 [issue 7] (https://github.com/eloipuertas/ES2016F/issues/7) Realistic model of the main tower (8h) @laizpablo
 
+> _Acceptance Criteria:_
+* _It's well integrated._
+* _It looks proportional in the scene._
+
 4.2. As a graphic designer, I want the texturization of the main tower (Orthanc), to have a realistic design. [Medium priority]
 
 [issue 74] (https://github.com/eloipuertas/ES2016F/issues/74) Texturization Orthanc Tower (4h) @laizpablo
 
 3.13 As a graphic designer, I want the model of a mercenary human with armor, to have characters who defend. [High priority]
 
+> _Acceptance Criteria:_
+* _It's well integrated._
+* _It looks proportional in the scene._
+
 [issue 41] (https://github.com/eloipuertas/ES2016F/issues/41) Model character Mercenary (16h) @laizpablo 
 
 3.14 As a graphic designer, I want the texturization of the mercenary human, so I want a realistic design. [Medium priority]
 
 [issue 75] (https://github.com/eloipuertas/ES2016F/issues/75) Texturization mercenary character (8h) @laizpablo
+
+
+3.7 As a graphic designer, I want the model of an orc archer, to have characters who defend. [High priority]
+
+[issue 26] (https://github.com/eloipuertas/ES2016F/issues/26) Model character orc archer (16h) @sbatllpa9
+
+> _Acceptance Criteria:_
+* _It's well integrated._
+* _It looks proportional in the scene._
 
 ================
 
