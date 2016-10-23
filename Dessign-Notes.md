@@ -72,4 +72,4 @@ By order of power:
 > 3 x 6 x 4 m
 
 * Orc
-> height: 1.8 m
+> 1.8 m
