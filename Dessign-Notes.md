@@ -17,24 +17,48 @@ The battles are:
 #### DEFENSE 
 By order of power:
 * Isengard tower
+> 20 x 20 x 150 m
+
 * Barracks with orc warriors
+> Orc: 2.3 m
+Barrack: 3.5 x 3.5 x 2.5 m
+
 * Scaffold with orc archers
-* Mercenary human 
+> Orc: 1,5 m
+Scaffold: 3.5 x 1.5 x 4 m
+
+* Mercenary human
+> 1,8 m
+
 
 #### ATTACK
 By order of power:
 * Ent
+> 5 m
+
 * Huorn
+> 3.5 m
+
 * Wild Elf
+> 2 m
+
 * Hobbit
+> 1.1 m
 
 ### Battle of Pelennor Fields
 #### DEFENSE 
 By order of power:
 * Minas Tirith
+> 150 x 120 x 90 m
+
 * Ship with Army of the Dead
+> Ghost: 2 m  Ship: 30 x 8 x 20 m
+
 * Barracks with Riders of Rohan
+> Rider: 1.8m Horse: 2 m  Barracks: 3.5 x 3.5 x 2.5 m
+
 * Trebuchet
+> 
 
 #### ATTACK
 By order of power:
