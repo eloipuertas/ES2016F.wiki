@@ -36,7 +36,7 @@ Scrumm Master :  Pablo Laiz Treceño
 
 3.8 As a graphic designer, I want the texturization of an orc, so I want a realistic design. [Medium priority]
 
-[issue ] (https://github.com/eloipuertas/ES2016F/issues/) Texturization character orc archer (6h) @sbatllpa9
+[issue 81] (https://github.com/eloipuertas/ES2016F/issues/81) Texturization character orc archer (6h) @sbatllpa9
 
 > _Acceptance Criteria:_
 * _The armor is made of steel._
@@ -44,7 +44,7 @@ Scrumm Master :  Pablo Laiz Treceño
 
 3.9 As a graphic designer, I want a set of animations for the orc archer, to give movement to the character. [Low priority]
 
-[issue ] (https://github.com/eloipuertas/ES2016F/issues/) Texturization character orc archer (8h) @sbatllpa9
+[issue 82] (https://github.com/eloipuertas/ES2016F/issues/82) Animations character orc archer (8h) @sbatllpa9
 
 > _Acceptance Criteria:_
 * _There is an animation of the orc falling in the game map._
