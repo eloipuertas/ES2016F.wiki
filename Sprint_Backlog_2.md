@@ -52,6 +52,22 @@ Scrumm Master :  Pablo Laiz Treceño
 * _There is an animation of the orc shooting with his bow._
 * _There is an animation of collapsing to the ground._
 
+3.19 As a graphic designer, I want the model of an elf, to have characters who attack. [High priority]
+
+[issue 12] (https://github.com/eloipuertas/ES2016F/issues/12) Realistic model character elf (8h) @marccasillas
+
+> _Acceptance Criteria:_
+* _It's well integrated._
+* _It looks proportional in the scene._
+
+3.8 As a graphic designer, I want the texturization of an orc, so I want a realistic design. [Medium priority]
+
+[issue 13] (https://github.com/eloipuertas/ES2016F/issues/13) Texturization character  elf (10h) @marccasillas
+
+> _Acceptance Criteria:_
+* _The armor is made of steel._
+* _The elf bow is made of wood._
+
 ================
 
 **TEAM B**
