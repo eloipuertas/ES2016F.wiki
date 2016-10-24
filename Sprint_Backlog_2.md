@@ -202,10 +202,15 @@ Scrumm Master : Juan Luis Soriano
 1.6. As a player I want to know the enemies life. 
 > [issue 63](https://github.com/eloipuertas/ES2016F/issues/63) Create a design for the enemies life (1h) @juliiaa28 [Low Priority]
 
+> [issue 11](https://github.com/eloipuertas/ES2016F/issues/11) Show enemies life 'following' them. (2h) @jsoriaso7
+[Medium Priority]
+
 5.3 As a player, I want to play/pause/speed-up game. 
 > [issue 65](https://github.com/eloipuertas/ES2016F/issues/65) Design Play button (1h30) @juliiaa28 [Low Priority]
 
 1.1 As a player, I want to place the units in the world by drag and droping them (7h) >[issue 72](https://github.com/eloipuertas/ES2016F/issues/72) @amoraca16 [High Priority]
+
+> [issue 83](https://github.com/eloipuertas/ES2016F/issues/83) Dynamically showing available places (linked with drag and drop). (4h) @jsoriaso7
 
 1.9 As a programmer I want to see attacks from towers defenders.
 > [issue 77](https://github.com/eloipuertas/ES2016F/issues/77) @racu10 [Medium Priority] 
