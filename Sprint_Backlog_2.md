@@ -116,6 +116,22 @@ Scrumm Master :  Leandro Zardaín Rodriguez
 * _There is a huge structure holding the battering ram by chains._
 * _The structure has 3 wheels on each side._
 
+3.20. As a designer, I want a model of a winged beast with Nazgul, so I want to have characters who attack. [High priority]
+[issue 45](https://github.com/eloipuertas/ES2016F/issues/45) model of nazgul (6h) @NataliaConesa
+[issue 85](https://github.com/eloipuertas/ES2016F/issues/85) model of winged beast(6h) @NataliaConesa
+>Acceptance Criteria:
+Its shape is like a dragon.
+It is three times larger than a human.
+He has a rider on its back.
+It has the holed wings.
+It has a long neck.
+
+3.21. As a designer, I want the texturization of the winged beast with Nazgul, so I want an attractive design. [Medium priority]
+[issue 84](https://github.com/eloipuertas/ES2016F/issues/84) texturization of nazgul (2h) @NataliaConesa
+[issue 86](https://github.com/eloipuertas/ES2016F/issues/86) texturization of winged beast(2h) @NataliaConesa
+>Acceptance Criteria:
+The winged beast and the Nazgul should be dark colors.
+
 ================
 
 **TEAM C**
