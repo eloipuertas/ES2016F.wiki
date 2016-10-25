@@ -58,7 +58,7 @@ By order of power:
 > Rider: 1.8m Horse: 2 m  Barracks: 3.5 x 3.5 x 2.5 m
 
 * Trebuchet
-> 2 x 4 x 4 m
+> 3 x 6 x 3 m
 
 #### ATTACK
 By order of power:
