@@ -28,7 +28,7 @@ _GENERAL:_
 * 1.4. As a player I want to see clearly which units are avalaible (depending on money) -> colour or b/n
 * 1.5. As a player I want to sell/upgrade my placed units.
 * 1.6. As a player I want to know the enemies life. (and maybe my units life, see 12)
-* 1.9. As a programmer I want to see attacks from towers defenders.
+
 
 EXTRA:
 * 1.7. As a programmer, I want to limit units attacks (ammunition).
@@ -39,6 +39,7 @@ EXTRA:
 * 2.3 As a player I want to load a saved game.
 * 2.4 As a player I want to exit/back in each screen.
 * 2.5 As a designer I need to create the design of the menu to choose the options.
+* 2.6. As a programmer I want shortcuts.
 
 * 5.0 As a designer, I want to create a HUD display.
 * 5.1 As a player, I want to know my amount.
