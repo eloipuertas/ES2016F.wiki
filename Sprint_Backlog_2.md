@@ -228,7 +228,7 @@ Scrumm Master : Juan Luis Soriano
 
 > [issue 83](https://github.com/eloipuertas/ES2016F/issues/83) Dynamically showing available places (linked with drag and drop). (4h) @jsoriaso7
 
-1.9 As a programmer I want shorkouts.
+2.9 As a programmer I want shortcuts.
 > [issue 77](https://github.com/eloipuertas/ES2016F/issues/77) @racu10 [Medium Priority] 
 
 2.4 As a player I want to exit/back in each screen.
