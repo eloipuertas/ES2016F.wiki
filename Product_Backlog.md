@@ -13,6 +13,7 @@ Product Backlog
 10. As a player I want to play against other player in a lan.
 11. As a Game Designer I want to have several paths to go through the player tower.
 12. As a programmer I want to create harder levels (for example, enemy units attack player units)
+13. As developers, we need to know the rules of the game.
 
 ================
 # PROGRAMMERS & DESIGNERS
