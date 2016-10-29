@@ -140,7 +140,7 @@ Scrumm Master :  Leandro Zardaín Rodriguez
 
 3.23. As a designer, I want a model of elephants, so I want to have characters who attack. [High priority]
 
-[issue 80] (https://github.com/eloipuertas/ES2016F/issues/80) Integrate iusses in Unity Plataform @ColtronRuso
+[issue 80] (https://github.com/eloipuertas/ES2016F/issues/80) Integrate iusses in Unity Plataform(2h) @ColtronRuso
 
  |--> [issue 28] (https://github.com/eloipuertas/ES2016F/issues/28) Basic model character Elephant (Olifant) @ColtronRuso
  
@@ -150,7 +150,8 @@ Scrumm Master :  Leandro Zardaín Rodriguez
 
 Description: 3.24. As a designer, I want the texturization of the elephants, so I want an attractive design. [Medium priority]
 
-[issue 80] (https://github.com/eloipuertas/ES2016F/issues/80) Integrate iusses in Unity Plataform @ColtronRuso
+[issue 80] (https://github.com/eloipuertas/ES2016F/issues/80) Integrate iusses in Unity Plataform(2h) @ColtronRuso
+
  |--> [issue 39] (https://github.com/eloipuertas/ES2016F/issues/39) Texturization of the basic Elephant (Oliphant) @ColtronRuso
 
  > _Acceptance Criteria:_
@@ -159,7 +160,7 @@ Description: 3.24. As a designer, I want the texturization of the elephants, so 
 
 3.7. As a designer, I want a model of barracks, so I want to have the riders of Rohan could wait to attack . [High priority]
 
-[issue 78] (https://github.com/eloipuertas/ES2016F/issues/78) Basic model of a Barracks with riders of Rohan @ColtronRuso
+[issue 78] (https://github.com/eloipuertas/ES2016F/issues/78) Basic model of a Barracks with riders of Rohan(8h) @ColtronRuso
 
 > _Acceptance Criteria:_
 * _The shape of the Barracks is rectangular._
@@ -168,7 +169,7 @@ Description: 3.24. As a designer, I want the texturization of the elephants, so 
 
 3.11. As a designer, I want the texturization of the rider of Rohan, so I want an attractive design. [Medium priority]
 
-[issue 79] (https://github.com/eloipuertas/ES2016F/issues/79) Texturization of the basic Barracks with riders of Rohan @ColtronRuso
+[issue 79] (https://github.com/eloipuertas/ES2016F/issues/79) Texturization of the basic Barracks with riders of Rohan(8h) @ColtronRuso
 
 > _Acceptance Criteria:_
 * _The horse is brown and it’s saddle is red._
