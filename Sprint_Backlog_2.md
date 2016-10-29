@@ -186,17 +186,15 @@ Scrumm Master : Juan Luis Espinosa
 
 > _[issue 51](https://github.com/eloipuertas/ES2016F/issues/51)  Illuminate the scene realistically and according to the model objects.  @mragelfe7_
 
-    As developers, we need a game protocol. [High Priority]
+ 7.1 As developers, we need a game protocol. [High Priority]
 
+> [issue 52](https://github.com/eloipuertas/ES2016F/issues/52)  Creating a game protocol. In this way we will have all the same vision of gaming performance.  @AlbertGuzman
 
 > _[issue 66](https://github.com/eloipuertas/ES2016F/issues/66) Create/Update map for convert map in objects in C#.  @deceiver91_
 
 Acceptance Criteria:
 * Convert in C# Object.
 * It has no bugs.
-
-
-> [issue 52](https://github.com/eloipuertas/ES2016F/issues/52)  Creating a game protocol. In this way we will have all the same vision of gaming performance.  @AlbertGuzman
 
 12.5 As a programmer/designer I need define the game AI. [High Priority]
 
