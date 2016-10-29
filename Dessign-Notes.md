@@ -17,7 +17,7 @@ The battles are:
 #### DEFENSE 
 By order of power:
 * Isengard tower
-> 20 x 20 x 150 m
+> 15 x 15 x 100 m
 
 * Barracks with orc warriors
 > Orc: 2.3 m
