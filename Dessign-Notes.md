@@ -66,7 +66,7 @@ By order of power:
 > 4 x 4 x (2 - 2.5) m
 
 * Oliphant
-> 6 x 4 x 5 m
+> 3 x 4 x 6 m
 
 * Battering Ram
 > 3 x 6 x 4 m
