@@ -379,9 +379,9 @@ _DEFENSE:_
 
 > _Acceptance Criteria:_
 * _The shape of the main tower is Circular._
-* _Have seven floors, each one inside and on top of another._
-* _On the seventh floor, stands a ravine._
-* _On the seventh floor, there is a dead tree._
+* _Have six floors, each one inside and on top of another._
+* _On the sixth floor, stands a ravine._
+* _The main entrance has two large towers._
 * _On each floor, there are several houses and towers._
 * _The tower is built in a mountain_
 
