@@ -132,6 +132,16 @@ It has a long neck.
 >Acceptance Criteria:
 The winged beast and the Nazgul should be dark colors.
 
+3.23. As a designer, I want a model of elephants, so I want to have characters who attack. [High priority]
+
+[issue 80] (https://github.com/eloipuertas/ES2016F/issues/80) Integrate iusses in Unity Plataform @ColtronRuso
+ * _[issue 28] (https://github.com/eloipuertas/ES2016F/issues/28) Basic model character Elephant (Olifant) @ColtronRuso_
+
+Description: 3.24. As a designer, I want the texturization of the elephants, so I want an attractive design. [Medium priority]
+
+[issue 80] (https://github.com/eloipuertas/ES2016F/issues/80) Integrate iusses in Unity Plataform @ColtronRuso
+ * _[issue 39] (https://github.com/eloipuertas/ES2016F/issues/39) Texturization of the basic Elephant (Oliphant) @ColtronRuso_
+
 ================
 
 **TEAM C**
