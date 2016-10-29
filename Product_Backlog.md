@@ -383,6 +383,8 @@ _DEFENSE:_
 * _On the sixth floor, stands a ravine._
 * _The main entrance has two large towers._
 * _On each floor, there are several houses and towers._
+* _On the sixth floor, there is a dead tree._
+* _On each floor, there are several houses and towers._
 * _The tower is built in a mountain_
 
 * 4.2. As a designer, I want the texturization of the main tower (Minas Tirith), so I want an attractive design. [Medium priority]
