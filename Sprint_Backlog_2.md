@@ -151,8 +151,7 @@ Scrumm Master :  Leandro Zardaín Rodriguez
 Description: 3.24. As a designer, I want the texturization of the elephants, so I want an attractive design. [Medium priority]
 
 [issue 80] (https://github.com/eloipuertas/ES2016F/issues/80) Integrate iusses in Unity Plataform @ColtronRuso
- * _[issue 39] (https://github.com/eloipuertas/ES2016F/issues/39) Texturization of the basic Elephant (Oliphant) @ColtronRuso_
-
+ + _[issue 39] (https://github.com/eloipuertas/ES2016F/issues/39) Texturization of the basic Elephant (Oliphant) @ColtronRuso_
 
  > _Acceptance Criteria:_
  * _The elephant is gray._
@@ -160,13 +159,20 @@ Description: 3.24. As a designer, I want the texturization of the elephants, so 
 
 3.7. As a designer, I want a model of barracks, so I want to have the riders of Rohan could wait to attack . [High priority]
 
-[issue 78] (https://github.com/eloipuertas/ES2016F/issues/78)Basic model of a Barracks with riders of Rohan @ColtronRuso
+[issue 78] (https://github.com/eloipuertas/ES2016F/issues/78) Basic model of a Barracks with riders of Rohan @ColtronRuso
 
 > _Acceptance Criteria:_
-
 * _The shape of the Barracks is rectangular._
 * _They have a large front door, so the riders can enter in the barracks with their horses._
 * _They have a container where the horses eat. In the container there are horses food._
+
+3.11. As a designer, I want the texturization of the rider of Rohan, so I want an attractive design. [Medium priority]
+
+[issue 79] (https://github.com/eloipuertas/ES2016F/issues/79) Texturization of the basic Barracks with riders of Rohan @ColtronRuso
+
+> _Acceptance Criteria:_
+* _The horse is brown and it’s saddle is red._
+* _The helmet and the sword are made of steel._
 
 ================
 
