@@ -107,7 +107,7 @@ Scrumm Master :  Leandro Zardaín Rodriguez
 
 3.26. As a designer, I want a model of a battering ram, so I want to have characters who attack. [High priority]
 
-[issue 73](https://github.com/eloipuertas/ES2016F/issues/73) Model of a Battering Ram (8h) @leandroizr
+[issue 73](https://github.com/eloipuertas/ES2016F/issues/73) Basic model of a Battering Ram (8h) @leandroizr
 
 > _Acceptance Criteria:_
 * _Its height is bigger than the height of a human person._
