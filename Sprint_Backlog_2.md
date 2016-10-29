@@ -141,6 +141,7 @@ Scrumm Master :  Leandro Zardaín Rodriguez
 3.23. As a designer, I want a model of elephants, so I want to have characters who attack. [High priority]
 
 [issue 80] (https://github.com/eloipuertas/ES2016F/issues/80) Integrate iusses in Unity Plataform @ColtronRuso
+
  -> [issue 28] (https://github.com/eloipuertas/ES2016F/issues/28) Basic model character Elephant (Olifant) @ColtronRuso
  
 
@@ -151,11 +152,11 @@ Scrumm Master :  Leandro Zardaín Rodriguez
 Description: 3.24. As a designer, I want the texturization of the elephants, so I want an attractive design. [Medium priority]
 
 [issue 80] (https://github.com/eloipuertas/ES2016F/issues/80) Integrate iusses in Unity Plataform @ColtronRuso
- -> [issue 39] (https://github.com/eloipuertas/ES2016F/issues/39) Texturization of the basic Elephant (Oliphant) @ColtronRuso
+ * _[issue 39] (https://github.com/eloipuertas/ES2016F/issues/39) Texturization of the basic Elephant (Oliphant) @ColtronRuso_
 
  > _Acceptance Criteria:_
- * _The elephant is gray._
- * _The howdah has red rags._
+ ** _The elephant is gray._
+ ** _The howdah has red rags._
 
 3.7. As a designer, I want a model of barracks, so I want to have the riders of Rohan could wait to attack . [High priority]
 
