@@ -393,7 +393,6 @@ _DEFENSE:_
 * 4.3. As a designer, I want a set of animations of the main tower (Minas Tirith), so I want to see how the tower is damaged. [Low priority]
 
 > _Acceptance Criteria:_
-* _Tower made of stone and white brick._
 * _There is an animation of the tower falling in the game map._
 * _There is an IDLE animation._
 * _There is an animation of the tower when it is attacked._
