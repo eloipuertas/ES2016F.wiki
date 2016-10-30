@@ -204,6 +204,8 @@ Acceptance Criteria:
 
 > _[issue 69](https://github.com/eloipuertas/ES2016F/issues/69) Create a new Scene.  @deceiver91_
 
+> _[issue 93](https://github.com/eloipuertas/ES2016F/issues/93) Texturization Map.  @deceiver91_
+
 Acceptance Criteria:
 * It has no bugs.
 
