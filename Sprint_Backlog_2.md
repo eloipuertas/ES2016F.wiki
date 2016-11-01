@@ -182,6 +182,30 @@ Description: 3.24. As a designer, I want the texturization of the elephants, so 
 * _The horse is brown and it’s saddle is red._
 * _The helmet and the sword are made of steel._
 
+4.1. As a designer, I want a model of the main tower (Minas Tirith), so I want to have a tower to defend. [High priority]
+
+[issue 29](https://github.com/eloipuertas/ES2016F/issues/29) Basic model tower (Minas Tirith) (4h) @apalasce7
+
+> _Acceptance Criteria:_
+* _It's well integrated._
+* _In the ravine there is an eagle perched on the end._
+* _It looks proportional in the scene._
+
+4.2. As a designer, I want the texturization of the main tower (Minas Tirith), so I want an attractive design. [Medium priority]
+
+[issue 36](https://github.com/eloipuertas/ES2016F/issues/36) Texturization of the basic model of the tower (Minas tirith). (4h) @apalasce7
+
+> _Acceptance Criteria:_
+* _Best texture mapping technique._
+
+3.17. As a designer, I want a model of orcs, so I want to have characters who attack. [High priority]
+
+[issue 96](https://github.com/eloipuertas/ES2016F/issues/96) The basic model of the orc. (4h) @apalasce7
+
+> _Acceptance Criteria:_
+> - _Orcs are smaller than the other characters._
+> - _The orcs have to look with orc aspect._
+
 ================
 
 **TEAM C**
