@@ -604,7 +604,7 @@ Attacker 4: Battering Ram
 * _Its length is bigger than the height of a human person._
 * _It has a ravening wolf head with fire in the mouth._
 * _There is a huge structure holding the battering ram by chains._
-* _The structure has 3 wheels on each side._
+* _The structure has 3 pair of wheels on each side._
 
 * 3.27. As a designer, I want the texturization of the battering ram, so I want an attractive design. [Medium priority]
 
