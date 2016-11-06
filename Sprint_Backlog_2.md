@@ -119,9 +119,9 @@ Scrumm Master :  Leandro Zardaín Rodriguez
 > _Acceptance Criteria:_
 * _Its height is bigger than the height of a human person._
 * _Its length is bigger than the height of a human person._
-* _It has a ravening wolf head with fire in the mouth._
+* _It has a ravening wolf head._
 * _There is a huge structure holding the battering ram by chains._
-* _The structure has 3 wheels on each side._
+* _The structure has 3 pair of wheels on each side._
 
 3.20. As a designer, I want a model of a winged beast with Nazgul, so I want to have characters who attack. [High priority]
 
