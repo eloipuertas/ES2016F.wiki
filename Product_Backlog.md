@@ -521,6 +521,54 @@ Defensor 3: Trebuchet (Catapult)
 * _There is an animation of the trebuchet attacking with rocks._
 * _When the trebuchet has several damages, there will come out flames._
 
+Defensor 4: Aragorn
+* 3.29. As a designer, I want a model of Aragorn, so I want epic character. [High priority]
+
+> _Acceptance Criteria:_
+* _Aragorn has to wear cape. _
+* _Aragorn has to look human aspect._
+* _Aragorn has to use a sword to fight._
+* _Aragorn has to wear an elf necklace._
+
+* 3.30. As a designer, I want the texturization of Aragorn, so I want an attractive design. [Medium priority]
+
+> _Acceptance Criteria:_
+* _The cape is made with elf clothing._
+* _The sword is made with steel._
+
+* 3.31. As a designer, I want an animation of Aragorn, so I want the characters can move.  [Low priority]
+
+> _Acceptance Criteria:_
+* _There is an animation of the Aragorn falling in the game map._
+* _There is an IDLE animation._
+* _There is an animation of Aragorn moving forward._
+* _There is an animation of Aragorn attacking with his sword._
+
+
+
+Defensor 4: Gandalf
+* 3.32. As a designer, I want a model of Gandalf, so I want epic character. [High priority]
+
+> _Acceptance Criteria:_
+* _Gandalf has to wear a cape. _
+* _Gandalf has to wear a tunic._
+* _Gandalf has to look human aspect._
+* _Gandalf has to use a cane to fight._
+
+* 3.33. As a designer, I want the texturization of Gandalf, so I want an attractive design. [Medium priority]
+
+> _Acceptance Criteria:_
+* _The cape is made with white cloths._
+* _The tunic is made with white cloths._
+* _The cane is made with white wood._
+
+* 3.34. As a designer, I want an animation of Gandalf, so I want the characters can move.  [Low priority]
+
+> _Acceptance Criteria:_
+* _There is an animation of the Gandalf falling in the game map._
+* _There is an IDLE animation._
+* _There is an animation of Gandalf moving forward._
+* _There is an animation of Gandalf attacking with his cane._
 
 _ATTACK:_ 
 
