@@ -14,6 +14,43 @@ Scrumm Master : Marc
 
 ================
 
+**TEAM B**
+
+Scrumm Master : Natàlia Conesa
+
+3.20. As a designer, I want a model of a winged beast with Nazgul, so I want to have characters who attack. [High priority]
+
+[issue 85](https://github.com/eloipuertas/ES2016F/issues/85) model of winged beast(6h) @NataliaConesa
+
+> _Acceptance Criteria_:
+* _Its shape is like a dragon._
+* _It is three times larger than a human._
+* _He has a rider on its back._
+* _It has the holed wings._
+* _It has a long neck._
+
+3.21. As a designer, I want the texturization of the winged beast with Nazgul, so I want an attractive design. [Medium priority]
+
+[issue 86](https://github.com/eloipuertas/ES2016F/issues/86) texturization of winged beast(2h) @NataliaConesa
+
+> _Acceptance Criteria:_
+* _The winged beast and the Nazgul should be dark colors._
+
+3.22. As a designer, I want a set of animations of the winged beast with Nazgul, so I want the character can move. [Low priority]
+
+[issue 105](https://github.com/eloipuertas/ES2016F/issues/105)[B] Winged beast with Nazgul IDLE animation (6h) @NataliaConesa
+
+>Acceptance Criteria:
+_There is an IDLE animation._
+
+[issue 106](https://github.com/eloipuertas/ES2016F/issues/106)[B] Winged beast with Nazgul animation moving forward (6h) @NataliaConesa
+
+>Acceptance Criteria:
+_There is an animation of the winged beast with nazgul moving forward._
+
+================
+
+
 TEAM D
 
 Scrumm Master : Julia
