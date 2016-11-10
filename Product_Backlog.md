@@ -172,7 +172,7 @@ _GENERAL:_
 
 _DEFENSE:_
 
-Main defense: main tower that supports the enemy attacks.
+Main defense: Orthanc, Isengard Tower
 * 4.1 As a graphic designer, I want a model of the main tower (Orthanc), to have a tower to defend. [High Priority]
 
 > _Acceptance Criteria:_
@@ -196,7 +196,7 @@ Main defense: main tower that supports the enemy attacks.
 * _There is an animation of the tower when it is attacked._
 * _When the tower has several damages, there will come out flames._
 
-Defensor 1: orc warrior who is strong, has a scimitar and a barricade, to defend the main tower.
+Defensor 1: Orc Warrior
 * 3.1 As a graphic designer, I want the model of an orc warrior, to have characters who defend. [High priority]
 
 > _Acceptance Criteria:_
@@ -224,7 +224,7 @@ Defensor 1: orc warrior who is strong, has a scimitar and a barricade, to defend
 * 3.5 As a graphic designer, I want the texturization of the barricade, so I want a realistic design. [Low priority]
 * 3.6 As a graphic designer, I want a set of animations for the barricade of the orc warrior, to show how the defense is beeing destroyed. [Low priority]
 
-Defensor 2: orc archer who is agile, has a bow with arrows and a tower he shoots from, to defend the main tower.
+Defensor 2: Orc Archer
 * 3.7 As a graphic designer, I want the model of an orc archer, to have characters who defend. [High priority]
 
 > _Acceptance Criteria:_
@@ -252,7 +252,7 @@ Defensor 2: orc archer who is agile, has a bow with arrows and a tower he shoots
 * 3.11 As a graphic designer, I want the texturization of the tower, so I want a realistic design. [Low priority]
 * 3.12 As a graphic designer, I want a set of animations for the tower, to show how the defense is beeing destroyed. [Low priority]
 
-Defensor 3: a mercenary human with a bow with arrows, to defend the main tower.
+Defensor 3: Mercenary Human
 * 3.13 As a graphic designer, I want the model of a mercenary human with armor, to have characters who defend. [High priority]
 
 > _Acceptance Criteria:_
@@ -277,7 +277,7 @@ Defensor 3: a mercenary human with a bow with arrows, to defend the main tower.
 * _There is an animation of the human attacking with his sword._
 * _There is an animation of collapsing to the ground._
 
-Defensor 4: Lurtz, uruk hai orc
+Defensor 4: Lurtz, Uruk-hai Orc
 * 3.16 As a graphic designer, I want a model of Lurtz, so I have an epic character. [High Priority]
 * 3.17 As a graphic designer, I want the texturization of Lurtz, so I want a realistic design. [Medium priority]
 * 3.18 As a graphic designer, I want a set of animations for Lurtz, to give movement to the character. [Low priority]
@@ -289,7 +289,7 @@ Defensor 5: Saruman
 
 _ATTACK:_
 
-Attacker 1: ent (Treebeard) who is high and slow and throws stones, to destroy the enemy and the main tower.
+Attacker 1: Treebeard, Ent
 * 3.16 As a graphic designer, I want the model of a high ent (Treebeard), to have characters who attack. [High priority]
 
 > _Acceptance Criteria:_
@@ -312,7 +312,7 @@ Attacker 1: ent (Treebeard) who is high and slow and throws stones, to destroy t
 * _There is an animation of the ent throwing stones._
 * _There is an animation of collapsing to the ground._
 
-Attacker 2: elf who is agile and has a sword, to destroy the enemy and the main tower.
+Attacker 2: Elf
 * 3.19 As a graphic designer, I want the model of an elf, to have characters who attack. [High priority]
 
 > _Acceptance Criteria:_
@@ -334,7 +334,7 @@ Attacker 2: elf who is agile and has a sword, to destroy the enemy and the main 
 * _There is an animation of the elf attacking with his sword._
 * _There is an animation of collapsing to the ground._
 
-Attacker 3: hobbit who is tiny and throws stones, to destroy the enemy and the main tower.
+Attacker 3: Hobbit
 * 3.22 As a graphic designer, I want the model of a tiny hobbit, to have characters who attack. [High priority]
 
 > _Acceptance Criteria:_
@@ -356,7 +356,7 @@ Attacker 3: hobbit who is tiny and throws stones, to destroy the enemy and the m
 * _There is an animation of the hobbit throwing stones._
 * _There is an animation of collapsing to the ground._
 
-Attacker 4: huorn who is small and fast and throws stones, to destroy the enemy and the main tower.
+Attacker 4: Huorn
 * 3.25 As a graphic designer, I want the model of a small huorn, to have characters who attack. [High priority]
 
 > _Acceptance Criteria:_
