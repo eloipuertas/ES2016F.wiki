@@ -56,6 +56,7 @@ Scrumm Master : Albert Guzman
  
 7.8 As a player, he wants to attack enemy units so that I can defend the main tower. [High priority]
 
+[issue 85](https://github.com/eloipuertas/ES2016F/issues/85) model of winged beast(6h) @NataliaConesa
 ================
 
 **TEAM D**
