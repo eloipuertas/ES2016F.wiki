@@ -1,7 +1,7 @@
 **TEAM A**
 Scrumm Master : Marc
 
-3.21 As a graphic designer, I want a set of animations for the elf, to give movement to the character. [Low priority]
+3.21 As a graphic designer, I want a set of animations for the elf, to give movement to the character. [Low priority] @marcasillas
 >_Acceptance Criteria:_
 * _There is an animation of the elf falling in the game map._
 * _There is an IDLE animation._
@@ -9,7 +9,7 @@ Scrumm Master : Marc
 * _There is an animation of the elf attacking with his sword._
 * _There is an animation of collapsing to the ground._
 
-3.19 As a graphic designer, I want a model of Saruman, so I have a legendary character. [High priority]
+3.19 As a graphic designer, I want a model of Saruman, so I have a legendary character. [High priority]@marcasillas
 >Acceptance Criteria:
 
 ================
