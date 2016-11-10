@@ -63,6 +63,9 @@ Scrumm Master : Albert Guzman
 
 
 [issue 108](https://github.com/eloipuertas/ES2016F/issues/107) Shoot towards the enemy that has been found (parabolic movement). (8h) @albertguzman
+>_Acceptance Criteria:_
+* _Get the correct position (x,y,z) of the enemy._
+* _Shoot with a parabolic movement._
 
 ================
 
