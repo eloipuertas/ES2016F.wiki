@@ -57,7 +57,7 @@ Scrumm Master : Albert Guzman
 
 ================
 
-TEAM D
+**TEAM D**
 
 Scrumm Master : Julia
 
