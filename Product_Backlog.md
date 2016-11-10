@@ -277,6 +277,15 @@ Defensor 3: a mercenary human with a bow with arrows, to defend the main tower.
 * _There is an animation of the human attacking with his sword._
 * _There is an animation of collapsing to the ground._
 
+Defensor 4: Lurtz, uruk hai orc
+* 3.16 As a graphic designer, I want a model of Lurtz, so I have an epic character. [High Priority]
+* 3.17 As a graphic designer, I want the texturization of Lurtz, so I want a realistic design. [Medium priority]
+* 3.18 As a graphic designer, I want a set of animations for Lurtz, to give movement to the character. [Low priority]
+
+Defensor 5: Saruman
+* 3.19 As a graphic designer, I want a model of Saruman, so I have a legendary character.
+* 3.20 As a graphic designer, I want the texturization of Saruman, so I want a realistic design. [Medium priority]
+* 3.21 As a graphic designer, I want a set of animations for Saruman, to give movement to the character. [Low priority]
 
 _ATTACK:_
 
