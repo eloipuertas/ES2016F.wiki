@@ -54,7 +54,7 @@ _There is an animation of the winged beast with nazgul moving forward._
 
 Scrumm Master : Albert Guzman
  
-7.7 Como jugador, quiero atacar unidades enemigas para que yo consiga defender la torre prinipal. [High priority]
+7.7 As a player, he wants to attack enemy units so that I can defend the main tower. [High priority]
 
 ================
 
