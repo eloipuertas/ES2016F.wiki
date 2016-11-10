@@ -283,7 +283,7 @@ Defensor 4: Lurtz, Uruk-hai Orc
 * 3.18 As a graphic designer, I want a set of animations for Lurtz, to give movement to the character. [Low priority]
 
 Defensor 5: Saruman
-* 3.19 As a graphic designer, I want a model of Saruman, so I have a legendary character.
+* 3.19 As a graphic designer, I want a model of Saruman, so I have a legendary character. [High priority]
 * 3.20 As a graphic designer, I want the texturization of Saruman, so I want a realistic design. [Medium priority]
 * 3.21 As a graphic designer, I want a set of animations for Saruman, to give movement to the character. [Low priority]
 
