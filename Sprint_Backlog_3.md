@@ -57,6 +57,10 @@ Scrumm Master : Albert Guzman
 7.8 As a player, he wants to attack enemy units so that I can defend the main tower. [High priority]
 
 [issue 107](https://github.com/eloipuertas/ES2016F/issues/107) Find nearest enemy within the specified range (fix it). (6h) @albertguzman
+>_Acceptance Criteria:_
+* _Search for enemies at a maximum distance._
+* _Find the nearest._
+
 
 [issue 108](https://github.com/eloipuertas/ES2016F/issues/107) Shoot towards the enemy that has been found (parabolic movement). (8h) @albertguzman
 
