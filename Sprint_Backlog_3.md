@@ -50,6 +50,12 @@ _There is an animation of the winged beast with nazgul moving forward._
 
 ================
 
+**TEAM C**
+
+Scrumm Master : Albert Guzman
+ 
+
+================
 
 TEAM D
 
