@@ -1,6 +1,7 @@
 **TEAM A**
 
 Scrumm Master : Marc
+
 3.8 As a graphic designer, I want the texturization of an elf, so I want a realistic design. [Medium priority]
 [issue 13] (https://github.com/eloipuertas/ES2016F/issues/13) Texturization character  elf (10h) @marccasillas
 
