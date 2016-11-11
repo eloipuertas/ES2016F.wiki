@@ -64,13 +64,13 @@ Scrumm Master : Albert Guzman
 * _Find the nearest._
 
 
-[issue 108](https://github.com/eloipuertas/ES2016F/issues/107) Shoot towards the enemy that has been found (parabolic movement). (8h) @albertguzman
+[issue 108](https://github.com/eloipuertas/ES2016F/issues/108) Shoot towards the enemy that has been found (parabolic movement). (8h) @albertguzman
 >_Acceptance Criteria:_
 * _Get the correct position (x,y,z) of the enemy._
 * _Shoot with a parabolic movement._
 
 
-[issue 108](https://github.com/eloipuertas/ES2016F/issues/109) Tower spinning around enemy's position. (8h) @mragelfe7
+[issue 109](https://github.com/eloipuertas/ES2016F/issues/109) Tower spinning around enemy's position. (4h) @mragelfe7
 >_Acceptance Criteria:_
 * _Get the nearest distant enemy's position._
 * _Spin around to the smallest angle with the nearest enemy._  
