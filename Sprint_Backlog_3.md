@@ -12,6 +12,8 @@ Scrumm Master : Marc
 3.19 As a graphic designer, I want a model of Saruman, so I have a legendary character. [High priority]@marccasillas (12h)
 >Acceptance Criteria:
 
+Create a projectile for the Elf [Medium priority] @marccasillas (2h)
+
 
 ================
 
