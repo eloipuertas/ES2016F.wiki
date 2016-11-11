@@ -21,7 +21,7 @@ Scrumm Master : Natàlia Conesa
 
 3.20. As a designer, I want a model of a winged beast with Nazgul, so I want to have characters who attack. [High priority]
 
-[issue 85](https://github.com/eloipuertas/ES2016F/issues/85) model of winged beast(6h) @NataliaConesa
+[issue 85](https://github.com/eloipuertas/ES2016F/issues/85) [B] Model of winged beast(6h) @NataliaConesa
 
 > _Acceptance Criteria_:
 * _Its shape is like a dragon._
@@ -32,23 +32,63 @@ Scrumm Master : Natàlia Conesa
 
 3.21. As a designer, I want the texturization of the winged beast with Nazgul, so I want an attractive design. [Medium priority]
 
-[issue 86](https://github.com/eloipuertas/ES2016F/issues/86) texturization of winged beast(2h) @NataliaConesa
+[issue 86](https://github.com/eloipuertas/ES2016F/issues/86) [B] Texturization of winged beast(2h) @NataliaConesa
 
 > _Acceptance Criteria:_
 * _The winged beast and the Nazgul should be dark colors._
 
 3.22. As a designer, I want a set of animations of the winged beast with Nazgul, so I want the character can move. [Low priority]
 
-[issue 105](https://github.com/eloipuertas/ES2016F/issues/105)[B] Winged beast with Nazgul IDLE animation (6h) @NataliaConesa
+[issue 105](https://github.com/eloipuertas/ES2016F/issues/105) [B] Winged beast with Nazgul IDLE animation (6h) @NataliaConesa
 
 >Acceptance Criteria:
-_There is an IDLE animation._
+> - _There is an IDLE animation._
 
-[issue 106](https://github.com/eloipuertas/ES2016F/issues/106)[B] Winged beast with Nazgul animation moving forward (6h) @NataliaConesa
+[issue 106](https://github.com/eloipuertas/ES2016F/issues/106) [B] Winged beast with Nazgul animation moving forward (6h) @NataliaConesa
 
 >Acceptance Criteria:
-_There is an animation of the winged beast with nazgul moving forward._
+> - _There is an animation of the winged beast with nazgul moving forward._
 
+3.26. As a designer, I want a model of a battering ram, so I want to have characters who attack. [High priority]
+
+[issue 110](https://github.com/eloipuertas/ES2016F/issues/110) [B] Advanced model of a Battering Ram(4h) @leandroizr
+
+> _Acceptance Criteria:_
+> - _Its height is bigger than the height of a human person._
+> - _Its length is bigger than the height of a human person._
+> - _It has a ravening wolf head._
+> - _There is a huge structure holding the battering ram by chains._
+> - _The structure has 3 pair of wheels on each side._
+> - _It's well integrated._
+> - _It looks proportional in the scene._
+> - _**It has fire in its mouth**._
+
+3.29. As a designer, I want a model of orcs, so I want to have characters to move the battering ram. [Medium Priority]
+
+[issue 111](https://github.com/eloipuertas/ES2016F/issues/111) [B] Model of the orcs who move the battering ram(4h) @leandroizr
+
+> _Acceptance Criteria:_
+> - _Orcs are smaller than the battering ram._
+> - _There are six orcs where each one of them is behind of a pair of wheels of the battering ram._
+> - _The orcs have to look with orc aspect._
+
+3.27. As a designer, I want the texturization of the battering ram, so I want an attractive design. [Medium Priority]
+
+[issue 112](https://github.com/eloipuertas/ES2016F/issues/112) [B] Texturization of the Battering Ram(4h) @leandroizr
+
+> _Acceptance Criteria:_
+> - _It’s made of steel._
+> - _It has the texturization of the fire in the mouth._
+> - _The structure and the wheels are made of wood._
+> - _The chains are made of steel._
+> - _The armor of the orcs is made with steel._
+
+3.28. As a designer, I want a set of animations of the battering ram, so I want the character can move. [Low priority]
+
+[issue 113](https://github.com/eloipuertas/ES2016F/issues/113) [B] Animation of the orcs pushing the battering ram @leandroizr
+
+> _Acceptance Criteria:_
+> - _There is an animation of the orcs pushing the battering ram._
 
 ================
 
