@@ -3,7 +3,6 @@
 Scrumm Master : Marc
 
 3.21 As a graphic designer, I want a set of animations for the elf, to give movement to the character. [Low priority] @marccasillas (5h)
-
 [issue 104](https://github.com/eloipuertas/ES2016F/issues/104) Animation character Elf #104
 >_Acceptance Criteria:_
 * _There is an animation of the elf falling in the game map._
@@ -12,6 +11,7 @@ Scrumm Master : Marc
 * _There is an animation of collapsing to the ground._
 
 3.19 As a graphic designer, I want a model of Saruman, so I have a legendary character. [High priority]@marccasillas (12h)
+
 [issue 103](https://github.com/eloipuertas/ES2016F/issues/103)Realistic design Saruman character. #103
 >Acceptance Criteria:
 
