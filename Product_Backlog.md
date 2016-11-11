@@ -680,7 +680,7 @@ Attacker 4: Battering Ram
 * _There is an animation of the battering ram attacking._
 * _When the battering ram has several damages, there will come out flames._
 
-* 3.29. As a designer, I want a model of orcs, so I want to have characters to move the battering ram. [High priority]
+* 3.29. As a designer, I want a model of orcs, so I want to have characters to move the battering ram. [Medium priority]
 
 > _Acceptance Criteria:_
 * _Orcs are smaller than the battering ram._
