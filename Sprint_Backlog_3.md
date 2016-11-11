@@ -15,7 +15,7 @@ Scrumm Master : Marc
 [issue 103](https://github.com/eloipuertas/ES2016F/issues/103)Realistic design Saruman character. #103
 >Acceptance Criteria:
 
-Create a projectile for the Elf [Medium priority] @marccasillas (2h)
+[issue 114](https://github.com/eloipuertas/ES2016F/issues/114)Create a projectile for the Elf [Medium priority] @marccasillas (2h)
 
 
 ================
