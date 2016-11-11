@@ -1,10 +1,10 @@
 **TEAM A**
+
 Scrumm Master : Marc
 
 3.21 As a graphic designer, I want a set of animations for the elf, to give movement to the character. [Low priority] @marccasillas (5h)
 >_Acceptance Criteria:_
 * _There is an animation of the elf falling in the game map._
-* _There is an IDLE animation._
 * _There is an animation of the elf moving forward._
 * _There is an animation of the elf attacking with his sword._
 * _There is an animation of collapsing to the ground._
