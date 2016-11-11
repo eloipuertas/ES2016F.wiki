@@ -137,6 +137,13 @@ Scrumm Master : Albert Guzman
 * _Search for enemies at a maximum distance._
 * _Find the nearest._
 
+Task : 7.9 As a player, I want to listen sounds effects or music in the differents scenes so that the game is more realistic. [Medium priority]
+[issue 115](https://github.com/eloipuertas/ES2016F/issues/115)
+ (6h) @jespinlo10
+>_Acceptance Criteria:_
+* _The player is able to hear music in te differents games scenes._
+* _There are no bugs._
+
 
 [issue 108](https://github.com/eloipuertas/ES2016F/issues/108) Shoot towards the enemy that has been found (parabolic movement). (8h) @albertguzman
 >_Acceptance Criteria:_
