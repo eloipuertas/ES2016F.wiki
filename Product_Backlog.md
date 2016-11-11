@@ -670,12 +670,19 @@ Attacker 4: Battering Ram
 * _It has the texturization of the fire in the mouth._
 * _The structure and the wheels are made of wood._
 * _The chains are made of steel._
+* _The armor of the orcs is made with steel._
 
 * 3.28. As a designer, I want a set of animations of the battering ram, so I want the character can move. [Low priority]
 
 > _Acceptance Criteria:_
 * _There is an animation of the battering ram falling in the game map._ 
-* _There is an IDLE animation._
-* _There is an animation of the wheels moving forward._
+* _There is an animation of the orcs pushing the battering ram._
 * _There is an animation of the battering ram attacking._
 * _When the battering ram has several damages, there will come out flames._
+
+* 3.29. As a designer, I want a model of orcs, so I want to have characters to move the battering ram. [High priority]
+
+> _Acceptance Criteria:_
+* _Orcs are smaller than the battering ram._
+* _There are six orcs where each one of them is behind of a pair of wheels of the battering ram._
+* _The orcs have to look with orc aspect._
