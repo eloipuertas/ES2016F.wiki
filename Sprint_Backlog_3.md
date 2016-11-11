@@ -12,6 +12,7 @@ Scrumm Master : Marc
 3.19 As a graphic designer, I want a model of Saruman, so I have a legendary character. [High priority]@marccasillas (12h)
 >Acceptance Criteria:
 
+
 ================
 
 **TEAM B**
@@ -48,6 +49,7 @@ _There is an IDLE animation._
 >Acceptance Criteria:
 _There is an animation of the winged beast with nazgul moving forward._
 
+
 ================
 
 **TEAM C**
@@ -66,6 +68,14 @@ Scrumm Master : Albert Guzman
 >_Acceptance Criteria:_
 * _Get the correct position (x,y,z) of the enemy._
 * _Shoot with a parabolic movement._
+
+
+[issue 108](https://github.com/eloipuertas/ES2016F/issues/109) Tower spinning around enemy's position. (8h) @mragelfe7
+>_Acceptance Criteria:_
+* _Get the nearest distant enemy's position._
+* _Spin around to the smallest angle with the nearest enemy._  
+* _Without bugs._
+
 
 ================
 
