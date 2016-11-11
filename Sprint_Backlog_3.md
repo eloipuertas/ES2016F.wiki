@@ -1,6 +1,12 @@
 **TEAM A**
 
 Scrumm Master : Marc
+3.8 As a graphic designer, I want the texturization of an elf, so I want a realistic design. [Medium priority]
+[issue 13] (https://github.com/eloipuertas/ES2016F/issues/13) Texturization character  elf (10h) @marccasillas
+
+> _Acceptance Criteria:_
+* _The armor is made of steel._
+* _The elf bow is made of wood._
 
 3.21 As a graphic designer, I want a set of animations for the elf, to give movement to the character. [Low priority] @marccasillas (5h)
 [issue 104](https://github.com/eloipuertas/ES2016F/issues/104) Animation character Elf #104
