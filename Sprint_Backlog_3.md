@@ -160,7 +160,7 @@ Scrumm Master : Albert Guzman
 
 8.0 As a Game Designer I want several units of different skills. [High priority]
 
-[issue 116](https://github.com/eloipuertas/ES2016F/issues/116)Create Excel to save the data of all units and towers. (4h) @Zamora2
+[issue 116](https://github.com/eloipuertas/ES2016F/issues/116) Create Excel to save the data of all units and towers. (4h) @Zamora2
 >_Acceptance Criteria:_
 * _Read the data correctly._
 * _Add values to units._
