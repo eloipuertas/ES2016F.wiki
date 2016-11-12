@@ -158,6 +158,13 @@ Scrumm Master : Albert Guzman
 * _Spin around to the smallest angle with the nearest enemy._  
 * _Without bugs._
 
+8. As a Game Designer I want several units of different skills. [High priority]
+
+Create Excel to save the data of all units and towers. (4h) @Zamora2
+>_Acceptance Criteria:_
+* _Read the data correctly._
+* _Add values to units._
+* _Without bugs._
 
 ================
 
