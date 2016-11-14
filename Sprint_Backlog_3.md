@@ -24,6 +24,18 @@ Scrumm Master : Marc
 
 [issue 114](https://github.com/eloipuertas/ES2016F/issues/114)Create a projectile for the Elf [Medium priority] @marccasillas (2h)
 
+3.9 As a graphic designer, I want a set of animations for the orc archer, to give movement to the character. [High priority]
+
+[issue 82] (https://github.com/eloipuertas/ES2016F/issues/82) Animations character orc archer (8h) @sbatllpa9
+
+> _Acceptance Criteria:_
+* _There is an IDLE animation._
+* _There is an animation of the orc shooting with his bow._
+
+3.10 As a graphic designer, I want a model of a tower for the orc archer, to complement de defense. [Medium priority]
+3.11 As a graphic designer, I want the texturization of the tower, so I want a realistic design. [Medium priority]
+3.12 As a graphic designer, I want a set of animations for the tower, to show how the defense is beeing destroyed. [Medium priority]
+
 
 ================
 
