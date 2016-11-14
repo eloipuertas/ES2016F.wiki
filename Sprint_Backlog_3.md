@@ -218,3 +218,6 @@ As a player I want to know when I can not drop a unit because I haven't enought 
 As a player I want to see an enemy health bar in order to see how much damage my units are doing to them and if they are going to explode
 > Acceptance criteria:
 > When an enemy appears the user can see the enemy health bar, as soon as the enemy is dying the health bar turns into red. @amoralca16(4h)
+
+2.9 As a programmer I want shortcuts.
+> [issue 77](https://github.com/eloipuertas/ES2016F/issues/77) @racu10 [Medium Priority] 
