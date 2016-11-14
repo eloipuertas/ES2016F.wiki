@@ -181,5 +181,9 @@ As a player I want to see how my money counter decreases when I buy a new unit, 
 > When the user places a new unit in the world, the counter decreases and this decreasement is visible to the user, (the counter texts makes some effect, coin sounds... -x~$ animation.....)
 
 As a player I want to know when I can not drop a unit because I haven't enought money so that I should gain money in order to buy more units.@amoraca16 (3h)
-> Acceptance criteria
+> Acceptance criteria:
 > When a user with now enough money tries to place a unit in the world this unit apears in read or a popup announces to the user that he should gain more money before buying new units.
+
+As a player I want to see an enemy health bar in order to see how much damage my units are doing to them and if they are going to explode
+> Acceptance criteria:
+> When an enemy appears the user can see the enemy health bar, as soon as the enemy is dying the health bar turns into red. @amoralca16(4h)
