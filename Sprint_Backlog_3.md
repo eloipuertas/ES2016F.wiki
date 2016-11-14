@@ -33,6 +33,7 @@ Scrumm Master : Marc
 * _There is an animation of the orc shooting with his bow._
 
 3.10 As a graphic designer, I want a model of a tower for the orc archer, to complement de defense. [Medium priority]
+
 (2h) @sbatllpa9
 
 > _Acceptance Criteria:_
