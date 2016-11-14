@@ -33,7 +33,9 @@ Scrumm Master : Marc
 * _There is an animation of the orc shooting with his bow._
 
 3.10 As a graphic designer, I want a model of a tower for the orc archer, to complement de defense. [Medium priority]
+
 3.11 As a graphic designer, I want the texturization of the tower, so I want a realistic design. [Medium priority]
+
 3.12 As a graphic designer, I want a set of animations for the tower, to show how the defense is beeing destroyed. [Medium priority]
 
 
