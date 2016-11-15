@@ -516,6 +516,7 @@ Defensor 3: Trebuchet (Catapult)
 * _The size of the long arm of the beam is bigger than the size of its short arm._
 * _The projectile holder is bigger than the size of a human person._
 * _There is a model of a rock to be used as a projectile._
+* _There are models of soldiers who interact with the trebuchet.
 
 * 3.14. As a designer, I want the texturization of the trebuchet, so I want an attractive design. [Medium priority]
 
@@ -562,7 +563,7 @@ Defensor 4: Aragorn
 
 
 
-Defensor 4: Gandalf
+Defensor 5: Gandalf
 * 3.32. As a designer, I want a model of Gandalf, so I want epic character. [High priority]
 
 > _Acceptance Criteria:_
