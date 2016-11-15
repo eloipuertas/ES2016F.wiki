@@ -115,7 +115,7 @@ Scrumm Master : Natàlia Conesa
 
 3.20. As a designer, I want a model of a winged beast with Nazgul, so I want to have characters who attack. [High priority]
 
-[issue 85](https://github.com/eloipuertas/ES2016F/issues/85) [B] Model of winged beast(6h) @NataliaConesa
+[issue 85](https://github.com/eloipuertas/ES2016F/issues/85) [B] Model of winged beast(9h) @NataliaConesa
 
 > _Acceptance Criteria_:
 * _Its shape is like a dragon._
@@ -126,7 +126,7 @@ Scrumm Master : Natàlia Conesa
 
 3.21. As a designer, I want the texturization of the winged beast with Nazgul, so I want an attractive design. [Medium priority]
 
-[issue 86](https://github.com/eloipuertas/ES2016F/issues/86) [B] Texturization of winged beast(2h) @NataliaConesa
+[issue 86](https://github.com/eloipuertas/ES2016F/issues/86) [B] Texturization of winged beast(3h) @NataliaConesa
 
 > _Acceptance Criteria:_
 * _The winged beast and the Nazgul should be dark colors._
@@ -157,34 +157,40 @@ Scrumm Master : Natàlia Conesa
 > - _It looks proportional in the scene._
 > - _**It has fire in its mouth**._
 
-3.29. As a designer, I want a model of orcs, so I want to have characters to move the battering ram. [Medium Priority]
-
-[issue 111](https://github.com/eloipuertas/ES2016F/issues/111) [B] Model of the orcs who move the battering ram(4h) @leandroizr
-
-> _Acceptance Criteria:_
-> - _Orcs are smaller than the battering ram._
-> - _There are six orcs where each one of them is behind of a pair of wheels of the battering ram._
-> - _The orcs have to look with orc aspect._
-
 3.27. As a designer, I want the texturization of the battering ram, so I want an attractive design. [Medium Priority]
 
-[issue 112](https://github.com/eloipuertas/ES2016F/issues/112) [B] Texturization of the Battering Ram(4h) @leandroizr
+[issue 112](https://github.com/eloipuertas/ES2016F/issues/112) [B] Texturization of the Battering Ram(2h) @leandroizr
 
 > _Acceptance Criteria:_
 > - _It’s made of steel._
 > - _It has the texturization of the fire in the mouth._
 > - _The structure and the wheels are made of wood._
 > - _The chains are made of steel._
-> - _The armor of the orcs is made with steel._
 
-3.28. As a designer, I want a set of animations of the battering ram, so I want the character can move. [Low priority]
+3.13 As a designer, I want a model of a trebuchet, so I want to have a static defense. [High Priority]
 
-[issue 113](https://github.com/eloipuertas/ES2016F/issues/113) [B] Animation of the orcs pushing the battering ram @leandroizr
+[issue 126](https://github.com/eloipuertas/ES2016F/issues/126) [B] Model Trebuchet with Soldiers(4h) @leandroizr
 
 > _Acceptance Criteria:_
-> - _There is an animation of the orcs pushing the battering ram._
+> - _There are models of soldiers who interact with the trebuchet._
+> - _There is a platform under the trebuchet, so it would make possible to rotate the trebuchet along the z axis._
 
- 3.25. As a designer, I want a set of animations of the elephants, so I want the character can move. [Low priority]
+3.16. As a designer, I want a set of animations of the trebuchet, so I want to see how the trebuchet is damaged.[Low Priority]
+
+[issue 127](https://github.com/eloipuertas/ES2016F/issues/127) [B] Animation IDLE Trebuchet(4h) @leandroizr
+
+> _Acceptance Criteria:_
+> - _There is and IDLE animation._
+
+3.15 Basic animation of the Trebuchet throwing a rock.[Low Priority]
+
+[issue 128](https://github.com/eloipuertas/ES2016F/issues/128) [B] Animation of Trebuchet throwing a rock(6h) @leandroizr
+
+> _Acceptance Criteria:_
+> - _There is an animation of the trebuchet throwing a rock._
+
+
+3.25. As a designer, I want a set of animations of the elephants, so I want the character can move. [Low priority]
 
 [issue 40](https://github.com/eloipuertas/ES2016F/issues/40) [B] Basic animation of Elephant (Oliphant) @ColtronRuso
 
