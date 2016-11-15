@@ -34,7 +34,7 @@ Scrumm Master : Marc
 
 3.10 As a graphic designer, I want a model of a tower for the orc archer, to complement de defense. [Medium priority]
 
-(2h) @sbatllpa9
+[issue 118] (https://github.com/eloipuertas/ES2016F/issues/118) Model tower orc archer (2h) @sbatllpa9
 
 > _Acceptance Criteria:_
 * _The shape of the tower is rectangular._
