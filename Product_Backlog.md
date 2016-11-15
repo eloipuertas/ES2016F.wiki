@@ -516,7 +516,7 @@ Defensor 3: Trebuchet (Catapult)
 * _The size of the long arm of the beam is bigger than the size of its short arm._
 * _The projectile holder is bigger than the size of a human person._
 * _There is a model of a rock to be used as a projectile._
-* _There are models of soldiers who interact with the trebuchet.
+* _There are models of soldiers who interact with the trebuchet._
 * _The rock fits in the projectile holder._
 * _There is a platform under the trebuchet, so it would make possible to rotate the trebuchet along the z axis._
 
