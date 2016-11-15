@@ -224,10 +224,10 @@ As a player I want to see an enemy health bar in order to see how much damage my
 
 2.2 As a player I want to decide which teams I can choose. [High Priority]
 
-> [issue 64](https://github.com/eloipuertas/ES2016F/issues/64) Colors of the teams (15m) @juliiaa28
+> [issue 64](https://github.com/eloipuertas/ES2016F/issues/64) Colors of the teams (1h) @juliiaa28
 
 1.5. As a player I want to sell/upgrade my placed units. 
-> [issue 62](https://github.com/eloipuertas/ES2016F/issues/62) Design for the menu of each unit (Sell/Upgrade) (1h30)  @juliiaa28 [Medium Priority]
+> [issue 62](https://github.com/eloipuertas/ES2016F/issues/62) Design for the menu of each unit (Sell/Upgrade) (2h)  @juliiaa28 [Medium Priority]
 
 5.3 As a player, I want to play/pause/speed-up game. 
 > [issue 65](https://github.com/eloipuertas/ES2016F/issues/65) Design Play button (2h) @juliiaa28 [Medium Priority]
@@ -238,4 +238,4 @@ As a player I want to see an enemy health bar in order to see how much damage my
 
 1.4. As a player I want to see clearly which units are avalaible (depending on money) -> colour or b/n
 
-> [issue 122](https://github.com/eloipuertas/ES2016F/issues/122) 2D pictures with white background (2h0) @juliiaa28 [Medium Priority]
+> [issue 122](https://github.com/eloipuertas/ES2016F/issues/122) 2D pictures with white background (2h) @juliiaa28 [Medium Priority]
