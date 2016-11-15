@@ -42,14 +42,14 @@ Scrumm Master : Marc
 
 3.11 As a graphic designer, I want the texturization of the tower, so I want a realistic design. [Medium priority]
 
-(1h) @sbatllpa9
+[issue 119] (https://github.com/eloipuertas/ES2016F/issues/119) Texturization tower orc archer (1h) @sbatllpa9
 
 > _Acceptance Criteria:_
 * _The tower is made of wood._
 
 3.12 As a graphic designer, I want a set of animations for the tower, to show how the defense is beeing destroyed. [Medium priority]
 
-(5h) @sbatllpa9
+[issue 120] (https://github.com/eloipuertas/ES2016F/issues/120) Animations tower orc archer (5h) @sbatllpa9
 
 > _Acceptance Criteria:_
 * _There is an IDLE animation._
