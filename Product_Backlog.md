@@ -517,26 +517,33 @@ Defensor 3: Trebuchet (Catapult)
 * _The projectile holder is bigger than the size of a human person._
 * _There is a model of a rock to be used as a projectile._
 * _There are models of soldiers who interact with the trebuchet.
+* _The rock fits in the projectile holder._
 
 * 3.14. As a designer, I want the texturization of the trebuchet, so I want an attractive design. [Medium priority]
 
 > _Acceptance Criteria:_
 * _The trebuchet is made of wood and iron._
 * _The projectile holder is made of dark leather._
-* _The rock fits in the projectile holder._
+
 
 * 3.15. As a designer, I want an animation of the trebuchet, so I want it to be able to throw rocks.  [Low priority]
 
 > _Acceptance Criteria:_
 * _There is an animation of the trebuchet throwing a rock._
 
+
 * 3.16. As a designer, I want a set of animations of the trebuchet, so I want to see how the trebuchet is damaged.  [Low priority]
 
 > _Acceptance Criteria:_
 * _There is an animation of the trebuchet falling in the game map._ 
 * _There is an IDLE animation._
-* _There is an animation of the trebuchet attacking with rocks._
 * _When the trebuchet has several damages, there will come out flames._
+
+* 3.35. As a designer, I want a set of animations of the trebuchet, so I want the trebuchet can rotate along of the z axis. [Low priority]
+
+> _Acceptance Criteria:_
+* _There is an animation of the trebuchet rotating to the left._ 
+* _There is an animation of the trebuchet rotating to the right._
 
 Defensor 4: Aragorn
 * 3.29. As a designer, I want a model of Aragorn, so I want epic character. [High priority]
@@ -567,7 +574,7 @@ Defensor 5: Gandalf
 * 3.32. As a designer, I want a model of Gandalf, so I want epic character. [High priority]
 
 > _Acceptance Criteria:_
-* _Gandalf has to wear a cape. _
+* _Gandalf has to wear a cape._
 * _Gandalf has to wear a tunic._
 * _Gandalf has to look human aspect._
 * _Gandalf has to use a cane to fight._
