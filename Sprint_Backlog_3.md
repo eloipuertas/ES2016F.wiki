@@ -221,3 +221,13 @@ As a player I want to see an enemy health bar in order to see how much damage my
 
 2.9 As a programmer I want shortcuts.
 > [issue 77](https://github.com/eloipuertas/ES2016F/issues/77) @racu10 [Medium Priority] 
+
+2.2 As a player I want to decide which teams I can choose. [High Priority]
+
+> [issue 64](https://github.com/eloipuertas/ES2016F/issues/64) Colors of the teams (15m) @juliiaa28
+
+1.5. As a player I want to sell/upgrade my placed units. 
+> [issue 62](https://github.com/eloipuertas/ES2016F/issues/62) Design for the menu of each unit (Sell/Upgrade) (1h30)  @juliiaa28 [Medium Priority]
+
+5.3 As a player, I want to play/pause/speed-up game. 
+> [issue 65](https://github.com/eloipuertas/ES2016F/issues/65) Design Play button (1h30) @juliiaa28 [Low Priority]
