@@ -279,6 +279,13 @@ Defensor 3: Mercenary Human
 
 Defensor 4: Lurtz, Uruk-hai Orc
 * 3.16 As a graphic designer, I want a model of Lurtz, so I have an epic character. [High Priority]
+
+> _Acceptance Criteria:_
+* _Lurtz are smaller than the ents, and huorns._
+* _Lurtz are bigger than the humans, orcs, elfos and hobbits._
+* _Lurtz  have to wear armor._
+* _Lurtz  have orc aspect._
+
 * 3.17 As a graphic designer, I want the texturization of Lurtz, so I want a realistic design. [Medium priority]
 * 3.18 As a graphic designer, I want a set of animations for Lurtz, to give movement to the character. [Low priority]
 
