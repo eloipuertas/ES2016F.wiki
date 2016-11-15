@@ -75,6 +75,22 @@ Scrumm Master :  Pablo Laiz Treceño
 * _The armor is made of steel._
 * _The elf bow is made of wood._
 
+3.16 As a graphic designer, I want the model of a high ent (Treebeard), to have characters who attack. [High priority]
+
+[issue 38] (https://github.com/eloipuertas/ES2016F/issues/38) Realistic model character ent (6h) @aduenape7
+
+> _Acceptance Criteria:_
+* _It's well integrated._
+* _It looks proportional in the scene._
+
+3.17 As a graphic designer, I want the texturization of the ent (Treebeard), so I want a realistic design. [Medium priority]
+
+[issue 87] (https://github.com/eloipuertas/ES2016F/issues/87) Texturization character  elf (11h) @aduenape7
+
+> _Acceptance Criteria:_
+* _Treebeard is brown._
+* _Treebeard is made of wood and sheet._
+
 ================
 
 **TEAM B**
