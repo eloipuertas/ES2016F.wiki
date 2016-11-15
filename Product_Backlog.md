@@ -518,6 +518,7 @@ Defensor 3: Trebuchet (Catapult)
 * _There is a model of a rock to be used as a projectile._
 * _There are models of soldiers who interact with the trebuchet.
 * _The rock fits in the projectile holder._
+* _There is a platform under the trebuchet, so it would make possible to rotate the trebuchet along the z axis._
 
 * 3.14. As a designer, I want the texturization of the trebuchet, so I want an attractive design. [Medium priority]
 
