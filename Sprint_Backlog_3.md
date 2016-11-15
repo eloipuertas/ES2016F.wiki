@@ -290,3 +290,7 @@ As a player I want to see an enemy health bar in order to see how much damage my
 1.4. As a player I want to see clearly which units are avalaible (depending on money) -> colour or b/n
 
 > [issue 122](https://github.com/eloipuertas/ES2016F/issues/122) 2D pictures with white background (2h) @juliiaa28 [Medium Priority]
+
+5.6 As a player, I want a menu in each scene.
+
+> [issue 124](https://github.com/eloipuertas/ES2016F/issues/124) Design ESC menu (6h) @juliiaa28 [Medium Priority]
