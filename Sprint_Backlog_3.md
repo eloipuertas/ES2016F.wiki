@@ -201,7 +201,7 @@ Scrumm Master : Albert Guzman
 
 **TEAM D**
 
-Scrumm Master : Julia
+Scrumm Master : Júlia Garriga
 
 As a player I want to see the dragging objects transparent and smaller that dropped ones so that I can difference easily when an object is beeing dragged or not. (without animations too) @amoraca16 (3h)
 > Acceptance Criteria:
