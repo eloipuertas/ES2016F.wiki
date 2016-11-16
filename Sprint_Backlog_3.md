@@ -107,6 +107,26 @@ Scrumm Master : Marc
 > - _When the tower has several damages, there will come out flames._
 
 
+3.17 As a graphic designer, I want the texturization of the ent (Treebeard), so I want a realistic design. [Medium priority]
+
+[issue 87] (https://github.com/eloipuertas/ES2016F/issues/87) Texturization character ent (5h) @aduenape7
+
+> _Acceptance Criteria:_
+* _Treebeard is brown._
+* _Treebeard is made of wood and sheet._
+
+
+3.18 As a graphic designer, I want a set of animations for the high ent, to give movement to the character. [Low priority]
+
+[issue 129](https://github.com/eloipuertas/ES2016F/issues/129) [A] Animations character Ent (12h) @aduenape7
+
+> _Acceptance Criteria:_
+* _There is an animation of the ent falling in the game map._
+* _There is an animation of the ent moving forward._
+* _There is an animation of the ent taking stones of the ground._
+* _There is an animation of the ent throwing stones._
+* _There is an animation of collapsing to the ground._
+
 ================
 
 **TEAM B**
