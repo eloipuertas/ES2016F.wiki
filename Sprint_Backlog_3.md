@@ -335,7 +335,7 @@ As a player I want to see an enemy health bar in order to see how much damage my
 > [issue 62](https://github.com/eloipuertas/ES2016F/issues/62) Design for the menu of each unit (Sell/Upgrade) (2h)  @juliiaa28 [Medium Priority]
 
 5.3 As a player, I want to play/pause/speed-up game. 
-> [issue 65](https://github.com/eloipuertas/ES2016F/issues/65) Design Play button (2h) @juliiaa28 [Medium Priority]
+> [issue 65](https://github.com/eloipuertas/ES2016F/issues/65) Design Play button (2h) @juliiaa28 [High Priority]
 
 2.5 As a designer I need to create the design of the menu to choose the options.
 
@@ -347,4 +347,4 @@ As a player I want to see an enemy health bar in order to see how much damage my
 
 5.6 As a player, I want a menu in each scene.
 
-> [issue 124](https://github.com/eloipuertas/ES2016F/issues/124) Design ESC menu (6h) @juliiaa28 [Medium Priority]
+> [issue 124](https://github.com/eloipuertas/ES2016F/issues/124) Design ESC menu (6h) @juliiaa28 [High Priority]
