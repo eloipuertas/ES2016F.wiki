@@ -212,21 +212,21 @@ Scrumm Master : Natàlia Conesa
 
 3.25. As a designer, I want a set of animations of the elephants, so I want the character can move. [Low priority]
 
-[issue 40](https://github.com/eloipuertas/ES2016F/issues/40) [B] Basic animation of Elephant (Oliphant) @ColtronRuso
+[issue 40](https://github.com/eloipuertas/ES2016F/issues/40) [B] Basic animation of Elephant (Oliphant)(8h) @ColtronRuso
 
 > _Acceptance Criteria:_
 * _There is an animation of the elephant moving forward._
 
 3.12. As a designer, I want a set of animations of the riders of Rohan, so I want the characters can move. [Low priority] @ColtronRuso
 
-[issue 98](https://github.com/eloipuertas/ES2016F/issues/98)[B] Basic move animation of RohanHorse @ColtronRuso
+[issue 98](https://github.com/eloipuertas/ES2016F/issues/98)[B] Basic move animation of RohanHorse(8h) @ColtronRuso
 
 > _Acceptance Criteria:_
 * _There is an animation of the horse moving forward (with the rider mounting it)._
 
 3.9. As a designer, I want a set of animations of the barracks, so I want to see how the barracks are damaged. [Low priority] @ColtronRuso
 
-[issue 99](https://github.com/eloipuertas/ES2016F/issues/99)[B] Basic ilde animation of RohanBarracks @ColtronRuso
+[issue 99](https://github.com/eloipuertas/ES2016F/issues/99)[B] Basic ilde animation of RohanBarracks(6h) @ColtronRuso
 
 > _Acceptance Criteria:_
 * _There is an IDLE animation._
