@@ -231,6 +231,34 @@ Scrumm Master : Natàlia Conesa
 > _Acceptance Criteria:_
 * _There is an IDLE animation._
 
+3.17. As a designer, I want a model of orcs, so I want to have characters who attack. [High priority]
+
+[issue 131](https://github.com/eloipuertas/ES2016F/issues/131) [B] Advanced model of the orc @apalasce7
+
+> _Acceptance Criteria:_
+* _Orcs are smaller than the other characters._
+* _The orcs have to wear armor._
+* _The orcs have to look with orc aspect._
+* _The orcs have to use a orc scimitar to fight._
+
+3.18. As a designer, I want the texturization of the orcs, so I want an attractive design. [Medium priority]
+
+[issue 132](https://github.com/eloipuertas/ES2016F/issues/132) [B] The texturization of the orc @apalasce7
+
+> _Acceptance Criteria:_
+* _The armor is made with steel._
+* _The orc scimitar made with steel._
+
+3.19. As a designer, I want a set of animations of the orcs, so I want the character can move. [Low priority]
+
+[issue 133](https://github.com/eloipuertas/ES2016F/issues/133) [B] Basic animation (moving) of the orc @apalasce7
+
+> _Acceptance Criteria:_
+* _There is an animation of the orc falling in the game map._
+* _There is an IDLE animation._
+* _There is an animation of the orc moving forward._
+* _There is an animation of the orc attacking with his scimitar._
+* _There is an animation of collapsing to the ground._
 
 ================
 
