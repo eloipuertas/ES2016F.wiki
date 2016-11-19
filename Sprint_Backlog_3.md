@@ -350,10 +350,20 @@ As a player I want to see an enemy health bar in order to see how much damage my
 > [issue 124](https://github.com/eloipuertas/ES2016F/issues/124) Design ESC menu (6h) @juliiaa28 [High Priority]
 
 1.5. As a player I want to sell/upgrade my placed units.
+[issue 136](https://github.com/eloipuertas/ES2016F/issues/136) Sell/Upgrade Buttons responsive  (2h) @mpQuintana [Low Priority]
 
-> [issue 136](https://github.com/eloipuertas/ES2016F/issues/136) Sell/Upgrade Buttons responsive  (2h) @mpQuintana [Low Priority]
+> _Acceptance Criteria:_
+> - _Sell/Upgrade appear below the tower clicked._
+> - _Sell/Upgrade from one tower disappear when another tower is clicked._
+> - _Something highlights the buttons when clicked_
+> - _Somethin changes in the button when the mouse is over_
+> - _Integrated._
+> - _It has no bugs._
 
 1.2. As a player I want to know how much costs every unit and how much power in order to know if I'm interested in to put it.
-
-> [issue 137](https://github.com/eloipuertas/ES2016F/issues/137) Tower info show the real info about each unit (4h) @mpQuintana [High Priority]
-
+[issue 137](https://github.com/eloipuertas/ES2016F/issues/137) Tower info show the real info about each unit (4h) @mpQuintana [High Priority]
+> _Acceptance Criteria:_
+> - _When a tower is clicked information appear about its power. depending on the unit_
+> - _When another tower is clicked previous clicked towers stop showing information._
+> - _Integrated._
+> - _It has no bugs._
