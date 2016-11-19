@@ -16,6 +16,9 @@ The battles are:
 ### Battle of Isengard 
 #### DEFENSE 
 By order of power:
+*Saruman the White
+> 1,96m
+
 * Isengard tower
 > 15 x 15 x 100 m
 
