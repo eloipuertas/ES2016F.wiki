@@ -17,11 +17,11 @@ The battles are:
 #### DEFENSE 
 By order of power:
 
-* Saruman the White
-> 1,96m
-
 * Isengard tower
 > 15 x 15 x 100 m
+
+* Saruman the White
+> 1,96m
 
 * Barracks with orc warriors
 > Orc: 2.3 m
