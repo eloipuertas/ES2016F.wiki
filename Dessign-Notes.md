@@ -17,7 +17,7 @@ The battles are:
 #### DEFENSE 
 By order of power:
 
-*Saruman the White
+* Saruman the White
 > 1,96m
 
 * Isengard tower
