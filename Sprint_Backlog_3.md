@@ -57,7 +57,7 @@ Scrumm Master : Marc
 
 3.13 As a graphic designer, I want the model of a mercenary human with armor, to have characters who defend. [High priority]
 
-[issue 92](https://github.com/eloipuertas/ES2016F/issues/92) [A] Mercenary base (1h) @laizpablo
+[issue 92](https://github.com/eloipuertas/ES2016F/issues/92) [A] Mercenary base (5h) @laizpablo
 
 > _Acceptance Criteria:_
 > - _The base will have a fire in the center._
@@ -65,7 +65,7 @@ Scrumm Master : Marc
 
 3.15 As a graphic designer, I want a set of animations for the mercenary human, to give movement to the character. [Low priority]
 
-[issue 102](https://github.com/eloipuertas/ES2016F/issues/102) [A] Animations character mercenary (2h) @laizpablo
+[issue 102](https://github.com/eloipuertas/ES2016F/issues/102) [A] Animations character mercenary (3h) @laizpablo
 
 > _Acceptance Criteria:_
 > - _There is an IDLE animation._
@@ -85,7 +85,7 @@ Scrumm Master : Marc
 
 4.1 As a graphic designer, I want a model of the main tower (Orthanc), to have a tower to defend. [High Priority]
 
-[issue 7](https://github.com/eloipuertas/ES2016F/issues/7) [A] Realistic model Orthanc (3h) @laizpablo
+[issue 7](https://github.com/eloipuertas/ES2016F/issues/7) [A] Realistic model Orthanc (5h) @laizpablo
 
 > _Acceptance Criteria:_
 > - _The shape of the main tower is a cross._
