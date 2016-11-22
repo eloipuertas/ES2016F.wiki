@@ -369,3 +369,15 @@ As a player I want to see an enemy health bar in order to see how much damage my
 > - _When another tower is clicked previous clicked towers stop showing information._
 > - _Integrated._
 > - _It has no bugs._
+
+
+As a player, I want to listen sounds effects or music in the differents scenes so that the game is more realistic. [Medium priority]
+
+[issue 115](https://github.com/eloipuertas/ES2016F/issues/115) Music for the game's scenes (6h)
+@jsoriaso7
+
+
+As a player, I want to zoom, rotate and move in the game scene. [Medium priority]
+
+[issue 55](https://github.com/eloipuertas/ES2016F/issues/55) Camera behaviour for the game (4h)
+@jsoriaso7
