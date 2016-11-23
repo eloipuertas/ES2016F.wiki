@@ -80,7 +80,7 @@ By order of power:
 
 ### Defense Animations Name
 
-    |Prefab	                   |   Name for attack      |   Name for recharge    |   Name for idle     |
+    |Prefab                        |    Name for attack    |    Name for recharge    |    Name for idle    |
     ------------------------------------------------------------------------------------------------------
     |defense1_Saruman_I	           |   A_Saruman_attack     |   A_Saruman_recharge   |   A_Saruman_idle    |
     |defense1_Trebuchet_MT	   |   A_Trebuchet_attack   |   A_Trebuchet_recharge |   A_Trebuchet_idle  |
