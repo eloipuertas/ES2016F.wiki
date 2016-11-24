@@ -94,4 +94,4 @@ By order of power:
 
     |Prefab                        |    Name for attack     |   Name for moving    
     ------------------------------------------------------------------------------
-    |attack4_BatteringRam_MT	           |   A_Battering_attack     |   A_Battering_moving   
+    |attack4_BatteringRam_MT	   |   A_Battering_attack     |   A_Battering_moving   
