@@ -5,12 +5,42 @@
 
 Scrumm Master : X
 
-X.XX. As a X, I want X, so X. [High priority]
+[issue 92](https://github.com/eloipuertas/ES2016F/issues/92) [A] Mercenary base (5h) @laizpablo
 
-[issue X](https://google.com) [X] IssueX(Xh) @XXX
+> _Acceptance Criteria:_
+> - _The base will have a fire in the center._
+> - _The base will have a group of mercernary above._
 
-> _Acceptance Criteria_:
-* _XXX._ 
+3.15 As a graphic designer, I want a set of animations for the mercenary human, to give movement to the character. [Low priority]
+
+[issue 102](https://github.com/eloipuertas/ES2016F/issues/102) [A] Animations character mercenary (8h) @laizpablo
+
+> _Acceptance Criteria:_
+> - _There is an IDLE animation._
+> - _There is an animation of the mercenary shooting with his bow._
+> - _There is an animation of collapsing to the ground._
+
+3.16 As a graphic designer, I want a model of Lurtz, so I have an epic character. [High Priority]
+
+[issue 123](https://github.com/eloipuertas/ES2016F/issues/123) [A] Realistic model Lurtz (16h) @laizpablo
+
+> _Acceptance Criteria:_
+* _Lurtz are smaller than the ents, and huorns._
+* _Lurtz are bigger than the humans, orcs, elfos and hobbits._
+* _Lurtz  have to wear armor._
+* _Lurtz  have orc aspect._
+
+
+4.3 AS a graphic designer, I want a set of animations of the main tower (Orthanc), to show how the tower is damaged. [Low priority]
+
+[issue 8](https://github.com/eloipuertas/ES2016F/issues/8) [A] Animation Orthanc tower (1h) @laizpablo
+
+> _Acceptance Criteria:_
+> - _There is an animation of the tower falling in the game map._
+> - _There is an IDLE animation._
+> - _There is an animation of the tower when it is attacked._
+> - _When the tower has several damages, there will come out flames._
+
 
  
 
