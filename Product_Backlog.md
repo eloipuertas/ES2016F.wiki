@@ -534,6 +534,7 @@ Defensor 3: Trebuchet (Catapult)
 * _There is an animation of the trebuchet reloading a rock._
 
 
+
 * 3.16. As a designer, I want a set of animations of the trebuchet, so I want to see how the trebuchet is damaged.  [Low priority]
 
 > _Acceptance Criteria:_
