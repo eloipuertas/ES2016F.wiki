@@ -40,9 +40,7 @@ Scrumm Master : Pablo H.
 7.1 As a designer I want to make some levels and maps. [High Priority]
 
 [issue 141](https://github.com/eloipuertas/ES2016F/issues/141) [C] Define formula final score(3h) @mragelfe7
-
-Estimated time effort: 3h
-
+ 
 >_Acceptance Criteria_:
 * _Define the formula with sense._
 * _Calculate correctly the final score._ 
