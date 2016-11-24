@@ -49,16 +49,23 @@ Scrumm Master : X
 
 **TEAM B**
 
-Scrumm Master : X
+Scrumm Master : Alex
 
-X.XX. As a X, I want X, so X. [High priority]
+3.29. As a designer, I want a model of orcs, so I want to have characters to move the battering ram. [Medium Priority]
 
-[issue X](https://google.com) [X] IssueX(Xh) @XXX
+[issue 111](https://github.com/eloipuertas/ES2016F/issues/111) [B] Model of the orcs who move the battering ram(4h) @leandroizr
 
-> _Acceptance Criteria_:
-* _XXX._ 
+> _Acceptance Criteria:_
+> - _Orcs are smaller than the battering ram._
+> - _There are six orcs where each one of them is behind of a pair of wheels of the battering ram._
+> - _The orcs have to look with orc aspect._
 
+3.28. As a designer, I want a set of animations of the battering ram, so I want the character can move. [Low priority]
 
+[issue 113](https://github.com/eloipuertas/ES2016F/issues/113) [B] Animation of the orcs pushing the battering ram @leandroizr
+
+> _Acceptance Criteria:_
+> - _There is an animation of the orcs pushing the battering ram._
 
 
 ================
