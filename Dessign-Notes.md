@@ -89,3 +89,9 @@ By order of power:
     |defense2_RohanBarracks_MT     |   A_RBarracks_attack   |   A_Barracks_recharge  |   A_Barracks_idle   |
     |                              |                        |                        |                     |
     |defense2P_RohanHorse_MT       |     A_RHorse_attack    |                        |     A_RHoser_run    |
+
+### Attack Animations Name
+
+    |Prefab                        |    Name for attack     |   Name for moving    
+    ------------------------------------------------------------------------------
+    |attack4_BatteringRam_MT	           |   A_Battering_attack     |   A_Battering_moving   
