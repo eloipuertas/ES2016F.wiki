@@ -62,11 +62,43 @@ Scrumm Master : Alex
 
 3.28. As a designer, I want a set of animations of the battering ram, so I want the character can move. [Low priority]
 
-[issue 113](https://github.com/eloipuertas/ES2016F/issues/113) [B] Animation of the orcs pushing the battering ram @leandroizr
+[issue 113](https://github.com/eloipuertas/ES2016F/issues/113) [B-C/D] Animation of the orcs pushing the battering ram @leandroizr
 
 > _Acceptance Criteria:_
 > - _There is an animation of the orcs pushing the battering ram._
 
+3.13 As a designer, I want a model of a trebuchet, so I want to have a static defense. [High Priority]
+
+[issue 142](https://github.com/eloipuertas/ES2016F/issues/142) [B] [BUG] Model Trebuchet with Soldiers(2h) @leandroizr
+
+> _Acceptance Criteria:_
+> - _There are models of soldiers who interact with the trebuchet._
+> - _There is a platform under the trebuchet, so it would make possible to rotate the trebuchet along the z axis._
+> - _**The model is optimized**._
+
+3.16. As a designer, I want a set of animations of the trebuchet, so I want to see how the trebuchet is damaged.[Low Priority]
+
+[issue 143](https://github.com/eloipuertas/ES2016F/issues/143) [B-C/D] [BUG] Animation IDLE Trebuchet(4h) @leandroizr
+
+> _Acceptance Criteria:_
+> - _There is and IDLE animation._
+> - _**The animation is optimized (there is a reduction of the frames)**._
+
+3.15. As a designer, I want an animation of the trebuchet, so I want it to be able to throw rocks.[Low Priority]
+
+[issue 144](https://github.com/eloipuertas/ES2016F/issues/144) [B-C/D] [BUG] Animation of Trebuchet throwing a rock(4h) @leandroizr
+
+> _Acceptance Criteria:_
+> - _There is an animation of the trebuchet throwing a rock._
+> - _**The animation is optimized (there is a reduction of the frames)**._
+
+3.15. As a designer, I want an animation of the trebuchet, so I want it to be able to throw rocks.[Low Priority]
+
+[issue 145](https://github.com/eloipuertas/ES2016F/issues/145) [B-C/D] [BUG] Animation of Trebuchet reloading a rock(4h) @leandroizr
+
+> _Acceptance Criteria:_
+> - _There is an animation of the trebuchet reloading a rock._
+> - _**The animation is optimized (there is a reduction of the frames)**._
 
 ================
 
