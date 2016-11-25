@@ -162,3 +162,7 @@ Scrumm Master : X
 > _Acceptance Criteria
 * When the user selects the unit in the map or the object is being dragged a rounding circle indicating the damage zone of the object appears. As soon as the object is unselected the circle desapears
 
+6.1 As a player a I would like to see the animations correctly running, when an action is done (2h) @amoralca16
+> _Acceptance Criteria
+* All runs ok.
+
