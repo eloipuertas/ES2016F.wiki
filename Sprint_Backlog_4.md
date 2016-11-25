@@ -53,7 +53,7 @@ Scrumm Master : X
 > - _There is an IDLE animation._
 > - _There is an atac animation._
 
-3.21 As a graphic designer, I want a set of animations for the elf, to give movement to the character. [Low priority] @marccasillas (5h)
+3.21 As a graphic designer, I want a set of animations for the elf, to give movement to the character. [Low priority] @marccasillas (10h)
 [issue 104](https://github.com/eloipuertas/ES2016F/issues/104) Animation character Elf #104
 >_Acceptance Criteria:_
 * _There is an animation of the elf falling in the game map._
