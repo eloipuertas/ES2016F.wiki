@@ -153,3 +153,12 @@ Scrumm Master : X
 > _Acceptance Criteria_:
 * Good position in the HUD
 
+5.9 As a player I want to see clearly where can I drop units in the drag and drop system, also Slots should be of the same size of the object prefab.
+(@amoralca16)
+> _Acceptance Criteria:
+* When the user crosses the map dragging an object a color slot appears down the object indicating red (if the object can't be drop there or green if it can be dropped)
+
+6.0 As a player I would like to see a circle indicating the harm zone for the selected defense unit. (@amoralca16)
+> _Acceptance Criteria
+* When the user selects the unit in the map or the object is being dragged a rounding circle indicating the damage zone of the object appears. As soon as the object is unselected the circle desapears
+
