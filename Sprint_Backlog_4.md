@@ -123,9 +123,31 @@ Scrumm Master : Pablo H.
 
 Scrumm Master : X
 
-X.XX. As a X, I want X, so X. [High priority]
+1.2. As a player I want to know how much costs every unit and how much power in order to know if I'm interested in to put it. [High priority]
 
-[issue X](https://google.com) [X] IssueX(Xh) @XXX
+[issue 138](https://github.com/eloipuertas/ES2016F/issues/138) [D] Design for the to buy units info(3h) @juliiaa28
 
 > _Acceptance Criteria_:
-* _XXX._ 
+* The info has to be clear
+
+5.9 As a player, I want to know my profile info [Medium priority]
+
+[issue 140](https://github.com/eloipuertas/ES2016F/issues/140) [D] Design popup for the info of the user (3h) @juliiaa28
+
+> _Acceptance Criteria_:
+* The info has to be clear
+
+5.7 As a player, I want to know my actual level [High Priority
+
+[issue 139] (https://github.com/eloipuertas/ES2016F/issues/139) [D] Add user level into HUD (1h) @juliiaa28
+
+> _Acceptance Criteria_:
+* Good position in the HUD
+
+5.8 As a player, I want to see a counter clock with the end of the level. [Medium Priority]
+
+[issue 155] (https://github.com/eloipuertas/ES2016F/issues/155) [D] Add hordes left for the level to end (2h) @juliiaa28
+
+> _Acceptance Criteria_:
+* Good position in the HUD
+
