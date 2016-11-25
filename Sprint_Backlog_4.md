@@ -135,7 +135,9 @@ Scrumm Master : X
 [issue 140](https://github.com/eloipuertas/ES2016F/issues/140) [D] Design popup for the info of the user (3h) @juliiaa28
 
 > _Acceptance Criteria_:
-* The info has to be clear
+* It has to have the user experience points
+* It has to have the last level achieved
+* It has to have the profile of the user (if made)
 
 5.7 As a player, I want to know my actual level [High Priority
 
