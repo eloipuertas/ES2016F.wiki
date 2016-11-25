@@ -42,17 +42,24 @@ Scrumm Master : X
 > - _When the tower has several damages, there will come out flames._
 
 3.20 As a graphic designer, I want the texturization of Saruman, so I want a realistic design. [Medium priority]
-[issue 158] (https://github.com/eloipuertas/ES2016F/issues/158) [A] Texturization Of Saruman (6h) @marccasillas
+[issue 158] (https://github.com/eloipuertas/ES2016F/issues/158) [A] Texturization Of Saruman (8h) @marccasillas
 > _Acceptance Criteria:_
 
 
-3.6 As a graphic designer, I want a set of animations for the barricade of the orc warrior, to show how the defense is beeing destroyed. [Low priority] 
-[issue 159](https://github.com/eloipuertas/ES2016F/issues/159) [A] Animation model saruman (8h)
+3.21 As a graphic designer, I want a set of animations for Saruman, to give movement to the character. [Low priority]
+ 
+[issue 159](https://github.com/eloipuertas/ES2016F/issues/159) [A] Animation model saruman (8h)  @marccasillas
 > _Acceptance Criteria:_
 > - _There is an IDLE animation._
 > - _There is an atac animation._
 
-
+3.21 As a graphic designer, I want a set of animations for the elf, to give movement to the character. [Low priority] @marccasillas (5h)
+[issue 104](https://github.com/eloipuertas/ES2016F/issues/104) Animation character Elf #104
+>_Acceptance Criteria:_
+* _There is an animation of the elf falling in the game map._
+* _There is an animation of the elf moving forward._
+* _There is an animation of the elf attacking with his sword._
+* _There is an animation of collapsing to the ground._
 
  
 
