@@ -290,7 +290,21 @@ Defensor 4: Lurtz, Uruk-hai Orc
 * _Lurtz  have orc aspect._
 
 * 3.17 As a graphic designer, I want the texturization of Lurtz, so I want a realistic design. [Medium priority]
+
+> _Acceptance Criteria:_
+* _The armor is made of steel._
+* _Lurtz bow is made of wood._
+* _The hair of the Lurtz is dark._
+* _Lurtz have a white hand in his face._
+
 * 3.18 As a graphic designer, I want a set of animations for Lurtz, to give movement to the character. [Low priority]
+
+> _Acceptance Criteria:_
+* _There is an animation of Lurtz falling in the game map._
+* _There is an IDLE animation._
+* _There is an animation of Lurtz attacking with his sword._
+* _There is an animation of collapsing to the ground._
+
 
 Defensor 5: Saruman
 * 3.19 As a graphic designer, I want a model of Saruman, so I have a legendary character. [High priority]
