@@ -49,6 +49,9 @@ EXTRA:
 * 5.4 As a player, I want to see a counter clock.
 * 5.5 As a player, I want to know how many ennemies will attack me (in this wave).
 * 5.6 As a player, I want a menu in each scene.
+* 5.7 As a player, I want to know my actual level
+* 5.8 As a player, I want to see a counter clock with the end of the level.
+* 5.9 As a player, I want to know my profile info
 
 * 12.1. As a programmer, I want to give enemy possibility to attack defense units.
 
