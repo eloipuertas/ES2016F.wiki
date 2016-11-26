@@ -135,7 +135,7 @@ Scrumm Master : Pablo H.
 
 12.2 As a programmer I want to set lives for units and towers [Medium Priority] 
 
-[C] Define cost and gain of game elements (4h) @Zamora2
+[issue 162](https://github.com/eloipuertas/ES2016F/issues/162) [C] Define cost and gain of game elements (4h) @Zamora2
 
 >_Acceptance Criteria_:
 * _It has no bug._
