@@ -119,6 +119,32 @@ Scrumm Master : Alex
 > - _There is an animation of the trebuchet reloading a rock._
 > - _**The animation is optimized (there is a reduction of the frames)**._
 
+3.19. As a designer, I want a set of animations of the orcs, so I want the character can move. [Low priority]
+
+[issue 131](https://github.com/eloipuertas/ES2016F/issues/131) [B] Advanced model of the orc @apalasce7
+
+> _Acceptance Criteria:_
+* - _Orcs are smaller than the other characters._
+* - _The orcs have to wear armor._
+* - _The orcs have to look with orc aspect._
+* - _The orcs have to use a orc scimitar to fight._
+> - _**The animation is integrated of unity**._
+
+4.1. As a designer, I want a model of the main tower (Minas Tirith), so I want to have a tower to defend. [High priority]
+
+[issue 29](https://github.com/eloipuertas/ES2016F/issues/29) Basic model tower (Minas Tirith) (8h) @apalasce7
+
+> _Acceptance Criteria:_
+* _The shape of the main tower is Circular._
+* _Have six floors, each one inside and on top of another._
+* _On the sixth floor, stands a ravine._
+* _The tower is built in a mountain_
+* _The main entrance has two large towers._
+* _On each floor, there are several houses and towers._
+* _On the sixth floor, there is a dead tree._
+_****._
+_****._
+
 ================
 
 **TEAM C**
