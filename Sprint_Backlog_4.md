@@ -121,29 +121,38 @@ Scrumm Master : Alex
 
 3.19. As a designer, I want a set of animations of the orcs, so I want the character can move. [Low priority]
 
-[issue 131](https://github.com/eloipuertas/ES2016F/issues/131) [B] Advanced model of the orc @apalasce7
+[issue 164](https://github.com/eloipuertas/ES2016F/issues/164) [B-C/D] Orc animation integration (moving)(4h) @apalasce7
 
 > _Acceptance Criteria:_
-* - _Orcs are smaller than the other characters._
-* - _The orcs have to wear armor._
-* - _The orcs have to look with orc aspect._
-* - _The orcs have to use a orc scimitar to fight._
+> - _There is an animation of the orc moving forward._
 > - _**The animation is integrated of unity**._
 
 4.1. As a designer, I want a model of the main tower (Minas Tirith), so I want to have a tower to defend. [High priority]
 
-[issue 29](https://github.com/eloipuertas/ES2016F/issues/29) Basic model tower (Minas Tirith) (8h) @apalasce7
+[issue 165](https://github.com/eloipuertas/ES2016F/issues/165) [B] Advanced model tower (Minas Tirith) (4h) @apalasce7
 
 > _Acceptance Criteria:_
-* _The shape of the main tower is Circular._
-* _Have six floors, each one inside and on top of another._
-* _On the sixth floor, stands a ravine._
-* _The tower is built in a mountain_
-* _The main entrance has two large towers._
-* _On each floor, there are several houses and towers._
-* _On the sixth floor, there is a dead tree._
-_****._
-_****._
+> - _The shape of the main tower is Circular._
+> - _Have six floors, each one inside and on top of another._
+> - _On the sixth floor, stands a ravine._
+> - _The tower is built in a mountain_
+> - _**The main entrance has two large towers**._
+> - _**On each floor, there are several houses and towers**._
+> - _**On the sixth floor, there is a dead tree**._
+
+4.2. As a designer, I want the texturization of the main tower (Minas Tirith), so I want an attractive design. [Medium priority]
+
+[issue 166](https://github.com/eloipuertas/ES2016F/issues/166) [B] Texturization of the advanced model of the tower (Minas tirith) (4h) @apalasce7
+
+> _Acceptance Criteria:_
+> - _Tower made of stone and white brick._
+
+4.3. As a designer, I want a set of animations of the main tower (Minas Tirith), so I want to see how the tower is damaged. [Low priority]
+
+[issue 167](https://github.com/eloipuertas/ES2016F/issues/167) [B-C/D] Basic animation (idle) of the tower (minas tirith) (4h) @apalasce7
+
+> _Acceptance Criteria:_
+> - _There is an IDLE animation._
 
 ================
 
