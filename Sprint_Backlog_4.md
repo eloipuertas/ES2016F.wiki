@@ -133,8 +133,12 @@ Scrumm Master : Pablo H.
 * _Define the formula with sense._
 * _Calculate correctly the final score._ 
 
+12.2 As a programmer I want to set lives for units and towers [Medium Priority] 
 
+[C] Define cost and gain of game elements (4h) @Zamora2
 
+>_Acceptance Criteria_:
+* _It has no bug._
 
 ================
 
