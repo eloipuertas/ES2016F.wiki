@@ -147,7 +147,7 @@ EXTRA:
 > _Acceptance Criteria:_
 * _It has no bugs._
 
-* 12.6 As a programmer I want to set lives for units and towers [Medium Priority] 
+* 12.6 As a programmer I want to set money for units and towers [Medium Priority] 
 
 > _Acceptance Criteria:_
 * _It has no bugs._
