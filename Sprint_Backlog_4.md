@@ -143,7 +143,7 @@ Scrumm Master : Pablo H.
 
 * 12.6 As a programmer I want to set money for units and towers [Medium Priority] 
 
-[C] To earn money by selling towers or killing enemies (3h) @Zamora2
+[issue 163](https://github.com/eloipuertas/ES2016F/issues/163) [C] To earn money by selling towers or killing enemies (3h) @Zamora2
 
 > _Acceptance Criteria:_
 * _It has no bugs._
