@@ -44,7 +44,7 @@ Priority: [Medium priority]
 
 4.1 As a graphic designer, I want a model of the main tower (Orthanc), to have a tower to defend. [High Priority]
 
-[issue 7](https://github.com/eloipuertas/ES2016F/issues/7) [A] [A] Realistic model Orthanc (8h) @laizpablo
+[issue 7](https://github.com/eloipuertas/ES2016F/issues/7) [A] Realistic model Orthanc (8h) @laizpablo
 
 > _Acceptance Criteria:_
 > - _The shape of the main tower is a cross._
