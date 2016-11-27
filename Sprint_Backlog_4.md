@@ -30,10 +30,22 @@ Scrumm Master : X
 * _Lurtz  have to wear armor._
 * _Lurtz  have orc aspect._
 
+4.1 As a graphic designer, I want a model of the main tower (Orthanc), to have a tower to defend. [High Priority]
+
+[issue 7](https://github.com/eloipuertas/ES2016F/issues/7) [A] [A] Realistic model Orthanc (8h) @laizpablo
+
+> _Acceptance Criteria:_
+> - _The shape of the main tower is a cross._
+> - _The tower is composed of four adjunctive columns._
+> - _The columns are high._
+> - _At the top of the tower, there are four horns._
+> - _The horns surround a platform._
+> - _The tower grows up upside a round platform with stairs._
+
 
 4.3 AS a graphic designer, I want a set of animations of the main tower (Orthanc), to show how the tower is damaged. [Low priority]
 
-[issue 8](https://github.com/eloipuertas/ES2016F/issues/8) [A] Animation Orthanc tower (1h) @laizpablo
+[issue 8](https://github.com/eloipuertas/ES2016F/issues/8) [A] Animation Orthanc tower (4h) @laizpablo
 
 > _Acceptance Criteria:_
 > - _There is an animation of the tower falling in the game map._
