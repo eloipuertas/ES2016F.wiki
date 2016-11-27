@@ -30,6 +30,18 @@ Scrumm Master : X
 * _Lurtz  have to wear armor._
 * _Lurtz  have orc aspect._
 
+Description: 3.17 As a graphic designer, I want the texturization of Lurtz, so I want a realistic design. 
+Priority: [Medium priority]
+
+[issue 156](https://github.com/eloipuertas/ES2016F/issues/156) [A] Texturization of Lurtz (5h) @laizpablo
+
+> _Acceptance Criteria:_
+* _The armor is made of steel._
+* _Lurtz bow is made of wood._
+* _The hair of the Lurtz is dark._
+* _Lurtz have a white hand in his face._
+
+
 4.1 As a graphic designer, I want a model of the main tower (Orthanc), to have a tower to defend. [High Priority]
 
 [issue 7](https://github.com/eloipuertas/ES2016F/issues/7) [A] [A] Realistic model Orthanc (8h) @laizpablo
