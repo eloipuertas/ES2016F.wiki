@@ -84,7 +84,7 @@ By order of power:
     ------------------------------------------------------------------------------------------------------------------------------
     |defense1_Saruman_I	           |   A_Saruman_attack     |   A_Saruman_recharge   |   A_Saruman_idle    |
     |defense1_Trebuchet_MT	       |   A_Trebuchet_attack   |   A_Trebuchet_recharge |   A_Trebuchet_idle  | A_Trebuchet_rotation
-    |defense2_OrcArcher_I	       |   A_Orc_attack         |   A_Orc_recharge       |   A_Orc_idle        |
+    |defense2_OrcArcher_I	       |   A_OrcArcher_attack         |   A_Orc_recharge       |   A_Orc_idle        |
     |defense3_MercenaryHuman_I     |   A_Mercenary_attack   |   A_Mercenary_recharge |   A_Mercenary_idle  | 
     |defense2_RohanBarracks_MT     |   A_RBarracks_attack   |   A_Barracks_recharge  |   A_Barracks_idle   |
     |                              |                        |                        |                     |
