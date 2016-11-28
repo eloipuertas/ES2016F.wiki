@@ -144,7 +144,7 @@ Scrumm Master : ColtronRuso
 
 3.16. As a designer, I want a set of animations of the trebuchet, so I want to see how the trebuchet is damaged.[Low Priority]
 
-[issue 143](https://github.com/eloipuertas/ES2016F/issues/143) [B-C/D] [BUG] Animation IDLE Trebuchet(4h) @leandroizr
+[issue 143](https://github.com/eloipuertas/ES2016F/issues/143) [B-C/D] [BUG] Animation IDLE Trebuchet(2h) @leandroizr
 
 > _Acceptance Criteria:_
 > - _There is and IDLE animation._
