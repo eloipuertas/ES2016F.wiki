@@ -102,7 +102,7 @@ Priority: [Medium priority]
 
 3.1 As a graphic designer, I want the model of an orc warrior, to have characters who defend. [High priority] 
 
-[issue 119] (https://github.com/eloipuertas/ES2016F/issues/119) Model orc warrior(10h) @sbatllpa9
+[issue 169] (https://github.com/eloipuertas/ES2016F/issues/169) Model orc warrior (10h) @sbatllpa9
 
 > _Acceptance Criteria:_
 * _Orcs have to wear armor._
