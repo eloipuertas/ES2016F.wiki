@@ -82,13 +82,13 @@ By order of power:
 
     |Prefab                        |    Name for attack     |   Name for recharge    |    Name for idle    |  Name for rotation
     ------------------------------------------------------------------------------------------------------------------------------
-    |defense1_Saruman_I	           |   A_Saruman_attack     |   A_Saruman_recharge   |   A_Saruman_idle    |
-    |defense1_Trebuchet_MT	       |   A_Trebuchet_attack   |   A_Trebuchet_recharge |   A_Trebuchet_idle  | A_Trebuchet_rotation
-    |defense2_OrcArcher_I	       |   A_OrcArcher_attack   |           -            | A_OrcArcher_idle(0.25)|
-    |defense3_MercenaryHuman_I     |   A_Mercenary_attack   |   A_Mercenary_recharge |   A_Mercenary_idle  | 
-    |defense2_RohanBarracks_MT     |   A_RBarracks_attack   |   A_Barracks_recharge  |   A_Barracks_idle   |
-    |                              |                        |                        |                     |
-    |defense2P_RohanHorse_MT       |     A_RHorse_attack    |                        |     A_RHoser_run    |
+    |defense1_Saruman_I	           |   A_Saruman_attack     |   A_Saruman_recharge   |   A_Saruman_idle           |
+    |defense1_Trebuchet_MT	       |   A_Trebuchet_attack   |   A_Trebuchet_recharge |   A_Trebuchet_idle         | A_Trebuchet_rotation
+    |defense2_OrcArcher_I	       |   A_OrcArcher_attack   |           -            |   A_OrcArcher_idle (0.25)  |
+    |defense3_MercenaryHuman_I     |   A_Mercenary_attack   |   A_Mercenary_recharge |   A_Mercenary_idle         | 
+    |defense2_RohanBarracks_MT     |   A_RBarracks_attack   |   A_Barracks_recharge  |   A_Barracks_idle          |
+    |                              |                        |                        |                            |
+    |defense2P_RohanHorse_MT       |     A_RHorse_attack    |                        |     A_RHoser_run           |
 
 ### Attack Animations Name
 
