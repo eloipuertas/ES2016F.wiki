@@ -178,60 +178,78 @@ Scrumm Master : ColtronRuso
 > _Acceptance Criteria:_
 > - _There is an IDLE animation._
 
+3.12. As a designer, I want a set of animations of the riders of Rohan, so I want the characters can move. [Low priority]
+
 [issue 146](https://github.com/eloipuertas/ES2016F/issues/146)[B-C/D] Animation moving on RohanHorse (Optimized)(3h)@ColtronRuso (Bug)
 
 > _Acceptance Criteria:_
-> *_There is an animation of the horse moving forward (with the rider mounting it)._
-> *_All integrated in Unity._
+> - _There is an animation of the horse moving forward (with the rider mounting it)._
+> - _All integrated in Unity._
+
+3.25. As a designer, I want a set of animations of the elephants, so I want the character can move. [Low priority]
 
 [issue 147](https://github.com/eloipuertas/ES2016F/issues/147)[B-C/D] Animation of moving on Oliphant (Optimized)(3h)@ColtronRuso (Bug)
 
 > _Acceptance Criteria:_
-> *_There is an animation of the elephant moving forward._
-> *_All integrated in Unity_
+> - _There is an animation of the elephant moving forward._
+> - _All integrated in Unity._
+
+3.25. As a designer, I want a set of animations of the elephants, so I want the character can move. [Low priority]
 
 [issue 148](https://github.com/eloipuertas/ES2016F/issues/148)[B-C/D] Animation of attacking on Oliphant (Optimized)(4h)@ColtronRuso (Bug)
 
 > _Acceptance Criteria:_
-> *_There is an animation of the elephant attacking to enemy._
-> *_All integrated in Unity._
+> - _There is an animation of the elephant attacking to enemy._
+> - _All integrated in Unity._
+
+3.9. As a designer, I want a set of animations of the barracks, so I want to see how the barracks are damaged. [Low priority]
 
 [issue 149](https://github.com/eloipuertas/ES2016F/issues/149)[B-C/D] Animation IDLE on HorseBarrack (Optimized)(4h)@ColtronRuso (Bug)
 
 > _Acceptance Criteria:_
-> *_There is an IDLE animation._
-> *_All integrated in Unity._
+> - _There is an IDLE animation._
+> - _All integrated in Unity._
+
+3.12. As a designer, I want a set of animations of the riders of Rohan, so I want the characters can move. [Low priority]
 
 [issue 150](https://github.com/eloipuertas/ES2016F/issues/150)[B-C/D] Basic Attacking animation of RohanHorse (6h)@ColtronRuso
 
 > _Acceptance Criteria:_
-> *_There is an animation of the horse moving forward (with the rider mounting it)._
-> *_All integrated in Unity._
+> - _There is an animation of the horse moving forward (with the rider mounting it)._
+> - _All integrated in Unity._
+
+3.32. As a designer, I want a model of Gandalf, so I want epic character. [High priority]
 
 [issue 151](https://github.com/eloipuertas/ES2016F/issues/151)[B] Basic model of Gandalf in Minas Tirith (3h)@ColtronRuso
 
 > _Acceptance Criteria:_
-> *_Gandalf has to wear a cape._
-> *_Gandalf has to wear a tunic._
-> *_Gandalf has to look human aspect._
-> *_Gandalf has to use a cane to fight._
+> - _Gandalf has to wear a cape._
+> - _Gandalf has to wear a tunic._
+> - _Gandalf has to look human aspect._
+> - _Gandalf has to use a cane to fight._
+
+3.33. As a designer, I want the texturization of Gandalf, so I want an attractive design. [Medium priority]
 
 [issue 152](https://github.com/eloipuertas/ES2016F/issues/152)[B] Texturization of Gandalf in Minas Tirith (3h)@ColtronRuso
 
 > _Acceptance Criteria:_
-> *_The cape is made with white cloths._
-> *_The tunic is made with white cloths._
-> *_The cane is made with white wood._
+> - _The cape is made with white cloths._
+> - _The tunic is made with white cloths._
+> - _The cane is made with white wood._
+
+3.34. As a designer, I want an animation of Gandalf, so I want the characters can move. [Low priority]
 
 [issue 153](https://github.com/eloipuertas/ES2016F/issues/153)[B-C/D] Animation Attacking Gandalf (6h)@ColtronRuso
 
 > _Acceptance Criteria:_
-> *_There is an animation of Gandalf attacking with his cane._
+> - _There is an animation of Gandalf attacking with his cane._
+
+3.34. As a designer, I want an animation of Gandalf, so I want the characters can move. [Low priority]
 
 [issue 154](https://github.com/eloipuertas/ES2016F/issues/154)[B-C/D] Animation moving Gandalf (6h)@ColtronRuso
 
 > _Acceptance Criteria:_
-> *_There is an animation of Gandalf moving forward._
+> - _There is an animation of Gandalf moving forward._
 
 
 ================
