@@ -304,6 +304,30 @@ Scrumm Master : Pablo H.
 > _Acceptance Criteria:_
 * _It has no bugs._
 
+3.16. As a designer, I want a set of animations of the trebuchet, so I want to see how the trebuchet is damaged.[Low Priority]
+
+[issue 143](https://github.com/eloipuertas/ES2016F/issues/143) [B-C/D] [BUG] Animation IDLE Trebuchet(2h) @leandroizr + @albertGuzman
+
+> _Acceptance Criteria:_
+> - _There is and IDLE animation._
+> - _**The animation is optimized (there is a reduction of the frames)**._
+
+3.15. As a designer, I want an animation of the trebuchet, so I want it to be able to throw rocks.[Low Priority]
+
+[issue 144](https://github.com/eloipuertas/ES2016F/issues/144) [B-C/D] [BUG] Animation of Trebuchet throwing a rock(4h) @leandroizr + @albertGuzman
+
+> _Acceptance Criteria:_
+> - _There is an animation of the trebuchet throwing a rock._
+> - _**The animation is optimized (there is a reduction of the frames)**._
+
+3.15. As a designer, I want an animation of the trebuchet, so I want it to be able to throw rocks.[Low Priority]
+
+[issue 145](https://github.com/eloipuertas/ES2016F/issues/145) [B-C/D] [BUG] Animation of Trebuchet reloading a rock(4h) @leandroizr + @albertGuzman
+
+> _Acceptance Criteria:_
+> - _There is an animation of the trebuchet reloading a rock._
+> - _**The animation is optimized (there is a reduction of the frames)**._
+
 ================
 
 **TEAM D**
