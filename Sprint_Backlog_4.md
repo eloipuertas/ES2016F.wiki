@@ -328,6 +328,13 @@ Scrumm Master : Pablo H.
 > - _There is an animation of the trebuchet reloading a rock._
 > - _**The animation is optimized (there is a reduction of the frames)**._
 
+
+[issue 174](https://github.com/eloipuertas/ES2016F/issues/174) [C] Save&Load game status.(8h).
+
+> _Acceptance Criteria:_
+> - _It has no bugs._
+> - _It saves all the necessary information._
+> - _It loads all the necessary information._
 ================
 
 **TEAM D**
