@@ -366,6 +366,7 @@ Scrumm Master : X
 
 5.9 As a player I want to see clearly where can I drop units in the drag and drop system, also Slots should be of the same size of the object prefab.(6h)
 (@amoralca16)
+[issue 173] (https://github.com/eloipuertas/ES2016F/issues/173)
 > _Acceptance Criteria:
 * When the user crosses the map dragging an object a color slot appears down the object indicating red (if the object can't be drop there or green if it can be dropped)
 
@@ -373,7 +374,10 @@ Scrumm Master : X
 > _Acceptance Criteria
 * When the user selects the unit in the map or the object is being dragged a rounding circle indicating the damage zone of the object appears. As soon as the object is unselected the circle desapears
 
+[issue 170] (https://github.com/eloipuertas/ES2016F/issues/170)
+
 6.1 As a player a I would like to see the animations correctly running, when an action is done (2h) @amoralca16
 > _Acceptance Criteria
 * All runs ok.
+[issue 8] (https://github.com/eloipuertas/ES2016F/issues/8)
 
