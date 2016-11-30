@@ -3,7 +3,7 @@
 
 **TEAM A**
 
-Scrumm Master : X
+Scrumm Master : Adrián Dueñas (@aduenape7)
 
 [issue 92](https://github.com/eloipuertas/ES2016F/issues/92) [A] Mercenary base (5h) @laizpablo
 
@@ -108,6 +108,35 @@ Priority: [Medium priority]
 * _Orcs have to wear armor._
 * _Orcs have orc aspect._
 * _The orc warrior uses an orc scimitar to fight._
+
+
+3.18 As a graphic designer, I want a set of animations for the high ent, to give movement to the character. [Low priority]
+
+[issue 129](https://github.com/eloipuertas/ES2016F/issues/129) [A] Animations character Ent (5h) @aduenape7
+
+> _Acceptance Criteria:_
+* _There is an animation of the ent falling in the game map._
+* _There is an animation of the ent moving forward._
+* _There is an animation of the ent taking stones of the ground._
+* _There is an animation of the ent throwing stones._
+* _There is an animation of collapsing to the ground._
+
+
+3.22 As a graphic designer, I want the model of a tiny hobbit, to have characters who attack. [High priority] 
+
+[issue 175] (https://github.com/eloipuertas/ES2016F/issues/175) Model Hobbit (16h) @aduenape7
+
+> _Acceptance Criteria:_
+* _Hobbits are smaller than the other characters._
+* _Hobbits do not wear shoes._
+* _Hobbits have human aspect._
+
+
+3.23 As a graphic designer, I want the texturization of the hobit, so I want a realistic design. [Medium priority]
+
+[issue 176] (https://github.com/eloipuertas/ES2016F/issues/176) Texturization Hobbit character (8h) @aduenape7
+
+
 
 
 
