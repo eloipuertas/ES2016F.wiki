@@ -152,6 +152,14 @@ EXTRA:
 > _Acceptance Criteria:_
 * _It has no bugs._
 
+
+* 12.7 As a programmer I want to be able to save&load the status of the game [Medium Priority] 
+
+> _Acceptance Criteria:_
+* _It has no bugs._
+* _It saves all the necessary information._
+* _It loads all the necessary information._
+
 ================
 
 ### DESIGNERS
