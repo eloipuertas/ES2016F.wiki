@@ -88,10 +88,12 @@ By order of power:
     |defense3_MercenaryHuman_I     |   A_Mercenary_attack          |   A_Mercenary_recharge |   A_Mercenary_idle         | 
     |defense2_RohanBarracks_MT     |   A_RBarracks_attack          |   A_Barracks_recharge  |   A_Barracks_idle          |
     |                              |                               |                        |                            |
-    |defense2P_RohanHorse_MT       |     A_RHorse_attack           |                        |     A_RHoser_run           |
+    |defense2P_RohanHorse_MT       |     A_RHorse_attack           |        ------          |     A_RHoser_run           |
+    |defender5_Gandalf_MT          |     A_Gandalf_attack          |        ------          |     A_Gandalf_run          |
 
 ### Attack Animations Name
 
     |Prefab                        |    Name for attack     |   Name for moving    
     ------------------------------------------------------------------------------
     |attack4_BatteringRam_MT	   |   A_Battering_attack   |   A_Battering_moving   
+    |attack2_Oliphant_MT           |   A_Oliphant_attack    |   A_Oliphant_moving
