@@ -369,6 +369,7 @@ Scrumm Master : Pablo H.
 > _Acceptance Criteria:_
 * _There is an IDLE animation._
 * _There is an animation of the orc shooting with his bow._
+
 [issue 174](https://github.com/eloipuertas/ES2016F/issues/174) [C] Save&Load game status.(8h).
 
 > _Acceptance Criteria:_
