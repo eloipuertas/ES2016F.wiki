@@ -157,10 +157,17 @@ Scrumm Master : ColtronRuso
 
 3.28. As a designer, I want a set of animations of the battering ram, so I want the character can move. [Low priority]
 
-[issue 113](https://github.com/eloipuertas/ES2016F/issues/113) [B-C/D] Animation of the orcs pushing the battering ram @leandroizr
+[issue 113](https://github.com/eloipuertas/ES2016F/issues/113) [B-C/D] Animation of the orcs pushing the battering ram(4h) @leandroizr
 
 > _Acceptance Criteria:_
 > - _There is an animation of the orcs pushing the battering ram._
+
+3.28. As a designer, I want a set of animations of the battering ram, so I want the character can move. [Low priority]
+
+[issue 179](https://github.com/eloipuertas/ES2016F/issues/179) [B-C/D] Animation of the battering ram attacking(4h) @leandroizr
+
+> _Acceptance Criteria:_
+> - _There is an animation of the battering ram attacking._
 
 3.13 As a designer, I want a model of a trebuchet, so I want to have a static defense. [High Priority]
 
