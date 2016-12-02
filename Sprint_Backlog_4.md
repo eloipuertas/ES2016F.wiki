@@ -364,6 +364,8 @@ Scrumm Master : Pablo H.
 > - _There is an animation of the trebuchet reloading a rock._
 > - _**The animation is optimized (there is a reduction of the frames)**._
 
+3.9 As a graphic designer, I want a set of animations for the orc archer, to give movement to the character. [High priority]
+
 [issue 168] (https://github.com/eloipuertas/ES2016F/issues/168) BUG Animations character orc archer (4h) @sbatllpa9 + @amoralca16 + @albertGuzman
 
 > _Acceptance Criteria:_
