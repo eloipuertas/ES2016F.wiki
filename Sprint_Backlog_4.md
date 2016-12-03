@@ -13,7 +13,7 @@ Scrumm Master : Adrián Dueñas (@aduenape7)
 
 3.15 As a graphic designer, I want a set of animations for the mercenary human, to give movement to the character. [Low priority]
 
-[issue 102](https://github.com/eloipuertas/ES2016F/issues/102) [A] Animations character mercenary (8h) @laizpablo
+[issue 102](https://github.com/eloipuertas/ES2016F/issues/102) [A_D] Animations character mercenary (8h) @laizpablo
 
 > _Acceptance Criteria:_
 > - _There is an IDLE animation._
@@ -42,6 +42,17 @@ Priority: [Medium priority]
 * _Lurtz have a white hand in his face._
 
 
+Description: 3.18 As a graphic designer, I want a set of animations for Lurtz, to give movement to the character. [Low priority]
+
+[issue 180](https://github.com/eloipuertas/ES2016F/issues/180) [A_D] Animations chatacter Lurtz (8h) @laizpablo
+
+> _Acceptance Criteria:_
+* _There is an animation of Lurtz falling in the game map._
+* _There is an IDLE animation._
+* _There is an animation of Lurtz attacking with his sword._
+* _There is an animation of collapsing to the ground._
+
+
 4.1 As a graphic designer, I want a model of the main tower (Orthanc), to have a tower to defend. [High Priority]
 
 [issue 7](https://github.com/eloipuertas/ES2016F/issues/7) [A] Realistic model Orthanc (8h) @laizpablo
@@ -57,7 +68,7 @@ Priority: [Medium priority]
 
 4.3 AS a graphic designer, I want a set of animations of the main tower (Orthanc), to show how the tower is damaged. [Low priority]
 
-[issue 8](https://github.com/eloipuertas/ES2016F/issues/8) [A] Animation Orthanc tower (4h) @laizpablo
+[issue 8](https://github.com/eloipuertas/ES2016F/issues/8) [A_D] Animation Orthanc tower (4h) @laizpablo
 
 > _Acceptance Criteria:_
 > - _There is an animation of the tower falling in the game map._
