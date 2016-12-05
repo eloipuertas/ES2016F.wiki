@@ -23,6 +23,9 @@ By order of power:
 * Saruman the White
 > 1,96m
 
+* Lurtz (Uruk Hai)
+> Orc: 2.3 m
+
 * Barracks with orc warriors
 > Orc: 2.3 m
 Barrack: 3.5 x 3.5 x 2.5 m
