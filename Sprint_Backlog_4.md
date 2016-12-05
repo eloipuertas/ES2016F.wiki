@@ -474,5 +474,6 @@ Estimated effort:  2h
 [issue 171](https://github.com/eloipuertas/ES2016F/issues/171) Modifications of main menu #171 Estimated effort: 8h
 
 
-2.6. As a programmer I want shortcuts.[Low Priority]_ 
+2.6. As a programmer I want shortcuts.[Low Priority]
+
 [issue 172](https://github.com/eloipuertas/ES2016F/issues/172) Adding new shortcuts and functionallities to menus #172 6h
