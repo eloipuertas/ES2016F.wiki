@@ -470,8 +470,9 @@ Estimated effort:  2h
 2.7. As a player I want more menu animations.
 > _AC:_
 > - _New look for main menu_
+
 [issue 171] Modifications of main menu #171 Estimated effort: 8h
 
 
-2.6. As a programmer I want shortcuts. 
+2.6. As a programmer I want shortcuts.
 [issue 172] Adding new shortcuts and functionallities to menus #172 6h
