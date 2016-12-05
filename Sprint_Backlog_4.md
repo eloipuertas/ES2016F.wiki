@@ -471,8 +471,8 @@ Estimated effort:  2h
 > _AC:_
 > - _New look for main menu_
 
-[issue 171] Modifications of main menu #171 Estimated effort: 8h
+[issue 171](https://github.com/eloipuertas/ES2016F/issues/171) Modifications of main menu #171 Estimated effort: 8h
 
 
 2.6. As a programmer I want shortcuts.
-[issue 172] Adding new shortcuts and functionallities to menus #172 6h
+[issue 172](https://github.com/eloipuertas/ES2016F/issues/172) Adding new shortcuts and functionallities to menus #172 6h
