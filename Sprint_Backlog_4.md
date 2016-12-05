@@ -467,12 +467,12 @@ Estimated effort:  2h
 
 
 
-2.7. As a player I want more menu animations.
+2.7. As a player I want more menu animations.[Medium Priority] 
 > _AC:_
 > - _New look for main menu_
 
 [issue 171](https://github.com/eloipuertas/ES2016F/issues/171) Modifications of main menu #171 Estimated effort: 8h
 
 
-2.6. As a programmer I want shortcuts.
+2.6. As a programmer I want shortcuts.[Low Priority]_ 
 [issue 172](https://github.com/eloipuertas/ES2016F/issues/172) Adding new shortcuts and functionallities to menus #172 6h
