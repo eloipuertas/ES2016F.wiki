@@ -41,6 +41,7 @@ EXTRA:
 * 2.4 As a player I want to exit/back in each screen.
 * 2.5 As a designer I need to create the design of the menu to choose the options.
 * 2.6. As a programmer I want shortcuts.
+* 2.7. As a player I want more menu animations.
 
 * 5.0 As a designer, I want to create a HUD display.
 * 5.1 As a player, I want to know my amount.
