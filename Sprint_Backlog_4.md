@@ -339,6 +339,18 @@ Scrumm Master : ColtronRuso
 > - _The cape is made with elf clothing._
 > - _The sword is made with steel._
 
+3.22. As a designer, I want a set of animations of the winged beast with Nazgul, so I want the character can move. [Low priority]
+
+[issue 105](https://github.com/eloipuertas/ES2016F/issues/105) [B] Winged beast with Nazgul IDLE animation (6h) @NataliaConesa
+
+>Acceptance Criteria:
+> - _There is an IDLE animation._
+
+[issue 106](https://github.com/eloipuertas/ES2016F/issues/106) [B] Winged beast with Nazgul animation moving forward (6h) @NataliaConesa
+
+>Acceptance Criteria:
+> - _There is an animation of the winged beast with nazgul moving forward._
+
 
 ================
 
