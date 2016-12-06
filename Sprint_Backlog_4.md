@@ -321,6 +321,24 @@ Scrumm Master : ColtronRuso
 > _Acceptance Criteria:_
 > - _There is an animation of Gandalf moving forward._
 
+3.29. As a designer, I want a model of Aragorn, so I want epic character. [High priority]
+
+[issue 182](https://github.com/eloipuertas/ES2016F/issues/182) [B] Basic model of Aragorn in Minas Tirith (3h) @ColtronRuso
+
+> _Acceptance Criteria:_
+> - _Aragorn has to wear cape._
+> - _Aragorn has to look human aspect._
+> - _Aragorn has to use a sword to fight._
+> - _Aragorn has to wear an elf necklace._
+
+3.30. As a designer, I want the texturization of Aragorn, so I want an attractive design. [Medium priority]
+
+[issue 183](https://github.com/eloipuertas/ES2016F/issues/183) [B] Texturization of Aragorn in Minas Tirith (3h) @ColtronRuso
+
+> _Acceptance Criteria:_
+> - _The cape is made with elf clothing._
+> - _The sword is made with steel._
+
 
 ================
 
