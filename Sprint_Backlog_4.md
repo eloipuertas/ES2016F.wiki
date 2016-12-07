@@ -366,10 +366,20 @@ Scrumm Master : Pablo H.
 7.1 As a designer I want to make some levels and maps. [High Priority]
 
 [issue 141](https://github.com/eloipuertas/ES2016F/issues/141) [C] Define formula final score(3h) @mragelfe7
- 
+
 >_Acceptance Criteria_:
 * _Define the formula with sense._
 * _Calculate correctly the final score._ 
+
+[issue 160](https://github.com/eloipuertas/ES2016F/issues/160) [C][BUG] Increase Isengard way (8h) @deceiver91
+
+[issue 161](https://github.com/eloipuertas/ES2016F/issues/161) [C][BUG] Increase Tirith way (8h) @deceiver91
+
+[issue 181](https://github.com/eloipuertas/ES2016F/issues/181) [C][BUG] Water for Tirith (4h) @deceiver91
+ 
+> _Acceptance Criteria:_
+* - _Convert in C# Object._
+* - _It has no bugs._
 
 12.2 As a programmer I want to set lives for units and towers [Medium Priority] 
 
