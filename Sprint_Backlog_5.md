@@ -47,7 +47,11 @@ Scrumm Master : XXX
 
 
 
+[issue 188] (https://github.com/eloipuertas/ES2016F/issues/188) [C] Hotfix negative life in towers.(0'5h) @Pherresa
 
+>_Acceptance Criteria_:
+* _Fix the bug, so the tower doesn't have negative life_ 
+* _It has no bugs._
 ================
 
 **TEAM D**
