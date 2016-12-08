@@ -53,6 +53,13 @@ Scrumm Master : XXX
 * _Fix the bug, so the tower doesn't have negative life_ 
 * _It has no bugs._
 
+
+
+[issue 189](https://github.com/eloipuertas/ES2016F/issues/189) [A/B/C/D] Test Game (10h) @deceiver91
+
+> _Acceptance Criteria_:
+* _Detect all critical bugs and fix it._ 
+
 ================
 
 **TEAM D**
