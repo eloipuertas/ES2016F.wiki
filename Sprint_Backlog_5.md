@@ -52,6 +52,7 @@ Scrumm Master : XXX
 >_Acceptance Criteria_:
 * _Fix the bug, so the tower doesn't have negative life_ 
 * _It has no bugs._
+
 ================
 
 **TEAM D**
