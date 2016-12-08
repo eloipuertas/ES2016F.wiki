@@ -60,6 +60,13 @@ Scrumm Master : XXX
 > _Acceptance Criteria_:
 * _Detect all critical bugs and assign who fix it._ 
 
+[issue 190](https://github.com/eloipuertas/ES2016F/issues/190) [C] HotFix at selling defenses/showing its price (2h) @Pherresa
+
+> _Acceptance Criteria_:
+* _Fix the bug._
+* _Player can sell the defenses._
+* _Player can see how much each defense cost._ 
+
 ================
 
 **TEAM D**
