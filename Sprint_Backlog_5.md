@@ -51,9 +51,9 @@ Scrumm Master : XXX
 
 **TEAM D**
 
-Scrumm Master : X
+Scrumm Master : Alicia Morales
 
-X.XX. As a X, I want X, so X. [High priority]
+X.XX. As a Scrum Master, I want to see a fantastic user experience, so I can get a very high mark on this subject. [High priority]
 
 [issue X](https://google.com) [X] IssueX(Xh) @XXX
 
