@@ -3,7 +3,7 @@
 
 **TEAM A**
 
-Scrumm Master : X
+Scrumm Master : David García
 
 X.XX. As a X, I want X, so X. [High priority]
 
@@ -37,12 +37,13 @@ X.XX. As a X, I want X, so X. [High priority]
 
 Scrumm Master : XXX
 
-7.1 XXX. [High Priority]
+7.1 As a designer I want to make some levels and maps. [High Priority]
 
-[issue 141](https://github.com/eloipuertas/ES2016F/issues/141) [C] X (3h) @X
+[issue 173](https://github.com/eloipuertas/ES2016F/issues/173) [D/C] Slotation of the maps by scripting (6h) @deceiver91
  
 >_Acceptance Criteria_:
-* _XXX._ 
+* _Convert in C# Object._ 
+* _It has no bugs._
 
 
 
