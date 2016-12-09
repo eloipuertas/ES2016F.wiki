@@ -88,7 +88,13 @@ By order of power:
 **Name for idle: "Idle"**
 **If can rotate: "Rotate"**
 
+### Enemy Animations Name
 
+** Name for walk: "Walk"
+** Name for recharge : "Recharge"
+** Name for attack : "Attack"
+
+DEPRECATED:::
     |Prefab                        |    Name for attack            |   Name for recharge    |    Name for idle           |  Name for rotation
     ------------------------------------------------------------------------------------------------------------------------------
     |defense1_Saruman_I	           |   A_Saruman_attack            |   A_Saruman_recharge   |   A_Saruman_idle           |
