@@ -79,6 +79,12 @@ Scrumm Master : Toni Zamora
 * _There is an IDLE animation._
 * _There is an animation of the orc shooting with his bow._
 
+[issue 195] (https://github.com/eloipuertas/ES2016F/issues/195) [C] Fix bug aura to get correct value (2h) @albertGuzman
+
+> _Acceptance Criteria:_
+* _Get correct value._
+
+[C] Fix bug aura to get correct value
 ================
 
 **TEAM D**
