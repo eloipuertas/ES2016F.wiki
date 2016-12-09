@@ -81,7 +81,7 @@ Scrumm Master : Toni Zamora
 
 [issue 196] (https://github.com/eloipuertas/ES2016F/issues/196) [C] Fix bug aura to get correct value (2h) @albertGuzman
 > _Acceptance Criteria:_
-* _There is an IDLE animation._
+* _Get correct value._
 
 
 ================
