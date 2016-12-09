@@ -72,6 +72,7 @@ Scrumm Master : Toni Zamora
 > _Acceptance Criteria_:
 * _Fix the bug._
 * _Get correct values._
+
 ================
 
 **TEAM D**
