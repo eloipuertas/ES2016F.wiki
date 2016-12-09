@@ -81,8 +81,6 @@ Scrumm Master : Toni Zamora
 
 [issue 195] (https://github.com/eloipuertas/ES2016F/issues/195) [C] Fix bug aura to get correct value (2h) @albertGuzman
 
-> _Acceptance Criteria:_
-* _Get correct value._
 ================
 
 **TEAM D**
