@@ -83,6 +83,9 @@ Scrumm Master : Toni Zamora
 > _Acceptance Criteria:_
 * _Get correct value._
 
+[issue 193] (https://github.com/eloipuertas/ES2016F/issues/193) [B-C] Trebuchet throwing rocks only to far enemies (4h) @leandrozardain + @albertGuzman
+> _Acceptance Criteria:_
+* _Attack only far anemies._
 
 ================
 
