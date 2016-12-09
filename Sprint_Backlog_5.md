@@ -35,7 +35,7 @@ X.XX. As a X, I want X, so X. [High priority]
 
 **TEAM C**
 
-Scrumm Master : XXX
+Scrumm Master : Toni Zamora
 
 7.1 As a designer I want to make some levels and maps. [High Priority]
 
@@ -67,6 +67,11 @@ Scrumm Master : XXX
 * _Player can sell the defenses._
 * _Player can see how much each defense cost._ 
 
+ [C] Redo get values (4h)@Zamora2
+
+> _Acceptance Criteria_:
+* _Fix the bug._
+* _Get correct values._
 ================
 
 **TEAM D**
@@ -79,3 +84,4 @@ X.XX. As a Scrum Master, I want to see a fantastic user experience, so I can get
 
 > _Acceptance Criteria_:
 * _XXX._ 
+
