@@ -67,7 +67,7 @@ Scrumm Master : Toni Zamora
 * _Player can sell the defenses._
 * _Player can see how much each defense cost._ 
 
- [C] Redo get values (4h)@Zamora2
+[issue 194](https://github.com/eloipuertas/ES2016F/issues/194) [C] Redo get values (4h) @Zamora2
 
 > _Acceptance Criteria_:
 * _Fix the bug._
