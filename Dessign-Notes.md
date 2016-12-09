@@ -83,6 +83,12 @@ By order of power:
 
 ### Defense Animations Name
 
+**Name for attack : "Attack"**
+**Name for recharge : "Recharge"**
+**Name for idle: "Idle"**
+**If can rotate: "Rotate"**
+
+
     |Prefab                        |    Name for attack            |   Name for recharge    |    Name for idle           |  Name for rotation
     ------------------------------------------------------------------------------------------------------------------------------
     |defense1_Saruman_I	           |   A_Saruman_attack            |   A_Saruman_recharge   |   A_Saruman_idle           |
