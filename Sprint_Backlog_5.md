@@ -73,6 +73,12 @@ Scrumm Master : Toni Zamora
 * _Fix the bug._
 * _Get correct values._
 
+[issue 168] (https://github.com/eloipuertas/ES2016F/issues/168) BUG Animations character orc archer (4h) @sbatllpa9 + @amoralca16 + @albertGuzman
+
+> _Acceptance Criteria:_
+* _There is an IDLE animation._
+* _There is an animation of the orc shooting with his bow._
+
 ================
 
 **TEAM D**
