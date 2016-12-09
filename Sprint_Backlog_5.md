@@ -83,8 +83,6 @@ Scrumm Master : Toni Zamora
 
 > _Acceptance Criteria:_
 * _Get correct value._
-
-[C] Fix bug aura to get correct value
 ================
 
 **TEAM D**
