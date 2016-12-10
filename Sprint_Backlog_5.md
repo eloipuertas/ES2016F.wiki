@@ -85,6 +85,7 @@ Scrumm Master : NataliaConesa
 
 > _Acceptance Criteria:_
 > - _There is an animation of Aragorn attacking with his sword._
+> - _Integrated in Unity_
 
 ================
 
