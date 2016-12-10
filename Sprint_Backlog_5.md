@@ -38,6 +38,7 @@ Scrumm Master : NataliaConesa
 3.25. As a designer, I want a set of animations of the elephants, so I want the character can move. [Low priority]
 
 [issue 148](https://github.com/eloipuertas/ES2016F/issues/148) [B-C/D] [BUG] Animation of attacking on Oliphant (Optimized) (2h) @ColtronRuso
+ - _[issue 40](https://github.com/eloipuertas/ES2016F/issues/40)[B] Basic animation of Elephant (Oliphant)_
 
 > _Acceptance Criteria:_
 > - _There is an animation of the elephant attacking to enemy._
