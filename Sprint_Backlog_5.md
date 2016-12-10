@@ -143,6 +143,11 @@ Scrumm Master : Toni Zamora
 > _Acceptance Criteria:_
 * _Attack only far anemies._
 
+
+[issue 197](https://github.com/eloipuertas/ES2016F/issues/197) [A/B/C/D] Project web page (10h) @deceiver91
+
+
+
 ================
 
 **TEAM D**
