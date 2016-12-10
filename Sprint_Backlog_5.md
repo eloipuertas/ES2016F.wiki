@@ -37,7 +37,7 @@ Scrumm Master : NataliaConesa
 
 3.25. As a designer, I want a set of animations of the elephants, so I want the character can move. [Low priority]
 
-[issue 148](https://github.com/eloipuertas/ES2016F/issues/148) [B-C/D] [BUG] Animation of attacking on Oliphant (Optimized) (2h) @ColtronRuso +
+[issue 148](https://github.com/eloipuertas/ES2016F/issues/148) [B-C/D] [BUG] Animation of attacking on Oliphant (Optimized) (2h) @ColtronRuso + jespinlo10
  - _[issue 40](https://github.com/eloipuertas/ES2016F/issues/40)[B] Basic animation of Elephant (Oliphant)_
 
 > _Acceptance Criteria:_
@@ -46,7 +46,7 @@ Scrumm Master : NataliaConesa
 
 3.25. As a designer, I want a set of animations of the elephants, so I want the character can move. [Low priority]
 
-[issue 147](https://github.com/eloipuertas/ES2016F/issues/147) [B-C/D] [BUG] Animation of moving on Oliphant (Optimized) (2h) @ColtronRuso +
+[issue 147](https://github.com/eloipuertas/ES2016F/issues/147) [B-C/D] [BUG] Animation of moving on Oliphant (Optimized) (2h) @ColtronRuso + jespinlo10
  - _[issue 40](https://github.com/eloipuertas/ES2016F/issues/40)[B] Basic animation of Elephant (Oliphant)_
 
 > _Acceptance Criteria:_
@@ -55,8 +55,8 @@ Scrumm Master : NataliaConesa
 
 3.12. As a designer, I want a set of animations of the riders of Rohan, so I want the characters can move. [Low priority]
 
-[issue 185](https://github.com/eloipuertas/ES2016F/issues/185) [B-C/D] [BUG] Animation moving on RohanHorse (4h) @ColtronRuso +
- - _[issue 146](https://github.com/eloipuertas/ES2016F/issues/146) [B-C/D] [BUG] Animation moving on RohanHorse (Optimized) @ColtronRuso + _
+[issue 185](https://github.com/eloipuertas/ES2016F/issues/185) [B-C/D] [BUG] Animation moving on RohanHorse (4h) @ColtronRuso + @mragelfe7
+ - _[issue 146](https://github.com/eloipuertas/ES2016F/issues/146) [B-C/D] [BUG] Animation moving on RohanHorse (Optimized) @ColtronRuso + mragelfe7_
  - _[issue 98](https://github.com/eloipuertas/ES2016F/issues/98) [B] Basic move animation of RohanHorse @ColtronRuso_
 
 > _Acceptance Criteria:_
@@ -65,8 +65,8 @@ Scrumm Master : NataliaConesa
 
 3.12. As a designer, I want a set of animations of the riders of Rohan, so I want the characters can move. [Low priority]
 
-[issue 184](https://github.com/eloipuertas/ES2016F/issues/184) [B-C/D] [BUG] Basic Attacking animation of RohanHorse (4h) @ColtronRuso +
-  - _[issue 146](https://github.com/eloipuertas/ES2016F/issues/146) [B-C/D] Basic Attacking animation of RohanHorse @ColtronRuso + _
+[issue 184](https://github.com/eloipuertas/ES2016F/issues/184) [B-C/D] [BUG] Basic Attacking animation of RohanHorse (4h) @ColtronRuso + mragelfe7
+  - _[issue 146](https://github.com/eloipuertas/ES2016F/issues/146) [B-C/D] Basic Attacking animation of RohanHorse @ColtronRuso + mragelfe7_
 
 > _Acceptance Criteria:_
 > _There is an animation of the horse attacking._
