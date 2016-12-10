@@ -14,7 +14,6 @@ X.XX. As a X, I want X, so X. [High priority]
 
  
 
-
 ================
 
 **TEAM B**
@@ -72,7 +71,20 @@ Scrumm Master : NataliaConesa
 > _There is an animation of the horse attacking._
 > _All integrated in Unity_
 
+3.31. As a designer, I want an animation of Aragorn, so I want the characters can move. [Low priority]
 
+[issue 198](https://github.com/eloipuertas/ES2016F/issues/198) [B-C/D] Animation moving Aragon (6h) @ColtronRuso
+
+> _Acceptance Criteria:_
+> - _There is an animation of Aragorn moving forward._
+> - _Integrated in unity_
+
+3.31. As a designer, I want an animation of Aragorn, so I want the characters can move. [Low priority]
+
+[issue 199](https://github.com/eloipuertas/ES2016F/issues/199) [B-C/D] Animation attacking Aragon (6h) @ColtronRuso
+
+> _Acceptance Criteria:_
+> - _There is an animation of Aragorn attacking with his sword._
 
 ================
 
