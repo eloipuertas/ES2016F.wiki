@@ -19,16 +19,29 @@ X.XX. As a X, I want X, so X. [High priority]
 
 **TEAM B**
 
-Scrumm Master : X
+Scrumm Master : NataliaConesa
 
-X.XX. As a X, I want X, so X. [High priority]
+3.34. As a designer, I want an animation of Gandalf, so I want the characters can move. [Low priority]
 
-[issue X](https://google.com) [X] IssueX(Xh) @XXX
+[issue 154](https://github.com/eloipuertas/ES2016F/issues/154) [B-C/D] Animation moving Gandalf (2h) @ColtronRuso
 
-> _Acceptance Criteria_:
-* _XXX._ 
+> _Acceptance Criteria:_
+> - _There is an animation of Gandalf moving forward._
 
+3.34. As a designer, I want an animation of Gandalf, so I want the characters can move. [Low priority]
 
+[issue 153](https://github.com/eloipuertas/ES2016F/issues/153) [B-C/D] Animation Attacking Gandalf (2h) @ColtronRuso
+
+> _Acceptance Criteria:_
+> - _There is an animation of Gandalf attacking with his cane._
+
+3.25. As a designer, I want a set of animations of the elephants, so I want the character can move. [Low priority]
+
+[issue 148](https://github.com/eloipuertas/ES2016F/issues/148) [B-C/D] [BUG] Animation of attacking on Oliphant (Optimized) (2h) @ColtronRuso
+
+> _Acceptance Criteria:_
+> - _There is an animation of the elephant attacking to enemy._
+> - _All integrated in Unity_
 
 
 ================
