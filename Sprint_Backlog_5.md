@@ -44,6 +44,20 @@ Scrumm Master : NataliaConesa
 > - _There is an animation of the elephant attacking to enemy._
 > - _All integrated in Unity_
 
+3.25. As a designer, I want a set of animations of the elephants, so I want the character can move. [Low priority]
+
+[issue 147](https://github.com/eloipuertas/ES2016F/issues/147) [B-C/D] [BUG] Animation of moving on Oliphant (Optimized) (2h) @ColtronRuso
+ - _[issue 40](https://github.com/eloipuertas/ES2016F/issues/40)[B] Basic animation of Elephant (Oliphant)_
+
+> _Acceptance Criteria:_
+> - _There is an animation of the elephant moving forward._
+> - _All integrated in Unity_
+
+3.12. As a designer, I want a set of animations of the riders of Rohan, so I want the characters can move. [Low priority]
+
+[issue 185](https://github.com/eloipuertas/ES2016F/issues/185) [B-C/D] [BUG] Animation moving on RohanHorse (4h) @ColtronRuso
+ - _[issue 146](https://github.com/eloipuertas/ES2016F/issues/146) [B-C/D] [BUG] Animation moving on RohanHorse (Optimized)_
+ * _[issue 98](https://github.com/eloipuertas/ES2016F/issues/98) [B] Basic move animation of RohanHorse_
 
 ================
 
