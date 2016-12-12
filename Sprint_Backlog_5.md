@@ -218,6 +218,73 @@ Scrumm Master : Toni Zamora
 
 
 
+
+
+3.12. As a designer, I want a set of animations of the riders of Rohan, so I want the characters can move. [Low priority]
+
+[issue 185](https://github.com/eloipuertas/ES2016F/issues/185) [B-C/D] [BUG] Animation moving on RohanHorse (4h) @ColtronRuso + @mragelfe7
+ - _[issue 146](https://github.com/eloipuertas/ES2016F/issues/146) [B-C/D] [BUG] Animation moving on RohanHorse (Optimized) @ColtronRuso + mragelfe7_
+ - _[issue 98](https://github.com/eloipuertas/ES2016F/issues/98) [B] Basic move animation of RohanHorse @ColtronRuso_
+
+> _Acceptance Criteria:_
+> - _There is an animation of the horse moving forward (with the rider mounting it)._
+> - _All integrated in Unity_
+
+3.12. As a designer, I want a set of animations of the riders of Rohan, so I want the characters can move. [Low priority]
+
+[issue 184](https://github.com/eloipuertas/ES2016F/issues/184) [B-C/D] [BUG] Basic Attacking animation of RohanHorse (4h) @ColtronRuso + mragelfe7
+  - _[issue 146](https://github.com/eloipuertas/ES2016F/issues/146) [B-C/D] Basic Attacking animation of RohanHorse @ColtronRuso + mragelfe7_
+
+> _Acceptance Criteria:_
+> _There is an animation of the horse attacking._
+> _All integrated in Unity_
+
+
+[issue 201] (https://github.com/eloipuertas/ES2016F/issues/201) [B] Texturization of a ghost(3h) @leandrozardain
+
+> _Acceptance Criteria:_
+> - _The armor is made with steel._
+> - _The sword is made with steel._
+> - _All the ghost has green tonality._
+
+3.6. As a designer, I want a set of animations of the ghost, so I want the character can move. [Low Priority]
+
+[issue 202] (https://github.com/eloipuertas/ES2016F/issues/202) [B-C] Animation of a ghost moving forward(2h) @leandrozardain + @mragelfe7
+
+> _Acceptance Criteria:_
+> - _There is an animation of the ghost moving forward._
+
+3.6. As a designer, I want a set of animations of the ghost, so I want the character can move. [Low Priority]
+
+[issue 203] (https://github.com/eloipuertas/ES2016F/issues/203) [B-C/D] Animation of a ghost attacking(2h) @leandrozardain + @mragelfe7
+
+> _Acceptance Criteria:_
+> - _There is an animation of the ghost attacking with his sword._
+
+3.28. As a designer, I want a set of animations of the battering ram, so I want the character can move. [Low Priority]
+
+[issue 186] (https://github.com/eloipuertas/ES2016F/issues/186) [B-C/D] Animation of the battering ram attacking(4h) @leandrozardain + @mragelfe7
+
+> _Acceptance Criteria:_
+> - _There is an animation of the battering ram attacking._
+
+3.28. As a designer, I want a set of animations of the battering ram, so I want the character can move. [Low Priority]
+
+[issue 187] (https://github.com/eloipuertas/ES2016F/issues/187) [B-C/D] Animation of the orcs pushing the battering ram (4h) @leandrozardain + @mragelfe7
+
+> _Acceptance Criteria:_
+> - _There is an animation of the orcs pushing the battering ram._
+
+
+Fixing enemy's location for each scene. Every scene has different enemies.
+[issue 192] (https://github.com/eloipuertas/ES2016F/issues/192) [B-C/D] Fixing enemy's location for each scene. Every scene has different enemies. @mragelfe7
+> _Acceptance Criteria:_
+> - _There is an animation of the orcs pushing the battering ram._
+
+
+
+
+
 ================
 
 **TEAM D**
