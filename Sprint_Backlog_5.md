@@ -239,14 +239,6 @@ Scrumm Master : Toni Zamora
 > _There is an animation of the horse attacking._
 > _All integrated in Unity_
 
-
-[issue 201] (https://github.com/eloipuertas/ES2016F/issues/201) [B] Texturization of a ghost(3h) @leandrozardain
-
-> _Acceptance Criteria:_
-> - _The armor is made with steel._
-> - _The sword is made with steel._
-> - _All the ghost has green tonality._
-
 3.6. As a designer, I want a set of animations of the ghost, so I want the character can move. [Low Priority]
 
 [issue 202] (https://github.com/eloipuertas/ES2016F/issues/202) [B-C] Animation of a ghost moving forward(2h) @leandrozardain + @mragelfe7
