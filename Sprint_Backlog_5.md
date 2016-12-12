@@ -276,7 +276,7 @@ Scrumm Master : Toni Zamora
 > - _There is an animation of the orcs pushing the battering ram._
 
 
-Fixing enemy's location for each scene. Every scene has different enemies.
+
 [issue 192] (https://github.com/eloipuertas/ES2016F/issues/192) [B-C/D] Fixing enemy's location for each scene. Every scene has different enemies. @mragelfe7
 > _Acceptance Criteria:_
 > - _There is an animation of the orcs pushing the battering ram._
