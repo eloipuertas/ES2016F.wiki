@@ -199,6 +199,12 @@ Scrumm Master : Toni Zamora
 * _Fix the bug._
 * _Get correct values._
 
+[C] Enemies for each round (4h) @Zamora2
+
+> _Acceptance Criteria_:
+* _Fix the bug._
+* _In each round there will be more enemies._
+
 [issue 168] (https://github.com/eloipuertas/ES2016F/issues/168) BUG Animations character orc archer (4h) @sbatllpa9 + @amoralca16 + @albertGuzman
 
 > _Acceptance Criteria:_
