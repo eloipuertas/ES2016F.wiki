@@ -7,7 +7,7 @@ Scrumm Master : David García
 
 3.21 As a graphic designer, I want a set of animations for the elf, to give movement to the character. [Low priority] 
 
-[issue 178](https://github.com/eloipuertas/ES2016F/issues/178) [X] Issue 178(5h) @marccasillas
+[issue 178](https://github.com/eloipuertas/ES2016F/issues/178) [X] Issue 178(10h) @marccasillas
 
 Acceptance Criteria:
 
@@ -17,7 +17,19 @@ Acceptance Criteria:
     There is an animation of the elf attacking with his sword.
     There is an animation of collapsing to the ground.
 
- 
+3.21 As a graphic designer, I want a set of animations for Saruman, to give movement to the character. [Low priority]
+
+[issue 177](https://github.com/eloipuertas/ES2016F/issues/177) [X] Issue 177(12h) @marccasillas
+
+Acceptance Criteria:
+
+    There is an animation of the elf falling in the game map.
+    There is an IDLE animation.
+    There is an animation of the elf moving forward.
+    There is an animation of the elf attacking with his sword.
+    There is an animation of collapsing to the ground.
+
+
 
 ================
 
