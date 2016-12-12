@@ -199,7 +199,7 @@ Scrumm Master : Toni Zamora
 * _Fix the bug._
 * _Get correct values._
 
-[C] Enemies for each round (4h) @Zamora2
+[issue 204](https://github.com/eloipuertas/ES2016F/issues/204) [C] Enemies for each round (4h) @Zamora2
 
 > _Acceptance Criteria_:
 * _Fix the bug._
