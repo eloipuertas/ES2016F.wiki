@@ -7,7 +7,7 @@ Scrumm Master : David García
 
 3.21 As a graphic designer, I want a set of animations for the elf, to give movement to the character. [Low priority] 
 
-[issue 178](https://github.com/eloipuertas/ES2016F/issues/178) [X] Issue 178(10h) @marccasillas
+[issue 178](https://github.com/eloipuertas/ES2016F/issues/178) [A-C/D] BUG Animation Run and Attack character Elf (10h) @marccasillas
 
 Acceptance Criteria:
 
@@ -19,7 +19,7 @@ Acceptance Criteria:
 
 3.21 As a graphic designer, I want a set of animations for Saruman, to give movement to the character. [Low priority]
 
-[issue 177](https://github.com/eloipuertas/ES2016F/issues/177) [X] Issue 177(12h) @marccasillas
+[issue 177](https://github.com/eloipuertas/ES2016F/issues/177) [A-C/D] Basic animation (attack) of the Saruman (12h) @marccasillas
 
 Acceptance Criteria:
 
