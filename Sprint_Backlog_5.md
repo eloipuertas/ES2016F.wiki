@@ -5,12 +5,17 @@
 
 Scrumm Master : David García
 
-X.XX. As a X, I want X, so X. [High priority]
+3.21 As a graphic designer, I want a set of animations for the elf, to give movement to the character. [Low priority] 
 
-[issue X](https://google.com) [X] IssueX(Xh) @XXX
+[issue 178](https://github.com/eloipuertas/ES2016F/issues/178) [X] Issue 178(5h) @marccasillas
 
-> _Acceptance Criteria_:
-* _XXX._ 
+Acceptance Criteria:
+
+    There is an animation of the elf falling in the game map.
+    There is an IDLE animation.
+    There is an animation of the elf moving forward.
+    There is an animation of the elf attacking with his sword.
+    There is an animation of collapsing to the ground.
 
  
 
