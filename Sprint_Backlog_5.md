@@ -87,6 +87,59 @@ Scrumm Master : NataliaConesa
 > - _There is an animation of Aragorn attacking with his sword._
 > - _Integrated in Unity_
 
+3.15 Basic animation of the Trebuchet throwing a rock. [Low Priority]
+
+[issue 193] (https://github.com/eloipuertas/ES2016F/issues/193) [B-C] Trebuchet throwing rocks only to far enemies (4h) @leandrozardain + @albertGuzman
+
+> _Acceptance Criteria:_
+* _The trebuchet only throws rocks to far enemies._
+
+3.4. As a designer, I want a model of a ghost, so I want to have characters who defend. [High Priority]
+
+[issue 200] (https://github.com/eloipuertas/ES2016F/issues/200) [B] Model of a ghost (6h) @leandrozardain
+
+> _Acceptance Criteria:_
+> - _The ghosts have to wear armor._
+> - _The ghosts have to look with ghostly aspect._
+> - _The ghosts have to use a sword to fight._
+
+3.5. As a designer, I want the texturization of the ghost, so I want an attractive design. [Medium Priority]
+
+[issue 201] (https://github.com/eloipuertas/ES2016F/issues/201) [B] Texturization of a ghost(3h) @leandrozardain
+
+> _Acceptance Criteria:_
+> - _The armor is made with steel._
+> - _The sword is made with steel._
+> - _All the ghost has green tonality._
+
+3.6. As a designer, I want a set of animations of the ghost, so I want the character can move. [Low Priority]
+
+[issue 202] (https://github.com/eloipuertas/ES2016F/issues/202) [B-C] Animation of a ghost moving forward(2h) @leandrozardain + @mragelfe7
+
+> _Acceptance Criteria:_
+> - _There is an animation of the ghost moving forward._
+
+3.6. As a designer, I want a set of animations of the ghost, so I want the character can move. [Low Priority]
+
+[issue 203] (https://github.com/eloipuertas/ES2016F/issues/203) [B-C/D] Animation of a ghost attacking(2h) @leandrozardain + @mragelfe7
+
+> _Acceptance Criteria:_
+> - _There is an animation of the ghost attacking with his sword._
+
+3.28. As a designer, I want a set of animations of the battering ram, so I want the character can move. [Low Priority]
+
+[issue 186] (https://github.com/eloipuertas/ES2016F/issues/186) [B-C/D] Animation of the battering ram attacking(4h) @leandrozardain + @mragelfe7
+
+> _Acceptance Criteria:_
+> - _There is an animation of the battering ram attacking._
+
+3.28. As a designer, I want a set of animations of the battering ram, so I want the character can move. [Low Priority]
+
+[issue 187] (https://github.com/eloipuertas/ES2016F/issues/187) [B-C/D] Animation of the orcs pushing the battering ram (4h) @leandrozardain + @mragelfe7
+
+> _Acceptance Criteria:_
+> - _There is an animation of the orcs pushing the battering ram._
+
 ================
 
 **TEAM C**
