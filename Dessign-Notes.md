@@ -112,10 +112,10 @@ DEPRECATED:::
     |defense1_Saruman_I	           |   A_Saruman_attack            |   A_Saruman_recharge            |   A_Saruman_idle           
     |defense2_OrcArcher_I          |   A_OrcArcher_attack (1.25)   |   A_OrcArcher_recharge (0.75)   |   A_OrcArcher_idle(0.25)   
     |defense3_MercenaryHuman_I     |   A_Mercenary_attack          |   A_Mercenary_recharge          |   A_Mercenary_idle   
-    |defense4_OrcWarrior_I         |   A_OrcWarrior_attack (1.25)  |            ------               |   A_OrcWarrior_idle(0.25)   
+    |defense4_Lurtz_I              |   A_Lurtz_attack              |   A_Lurtz_recharge              |   A_Lurtz_idle
+    |defense5_OrcWarrior_I         |   A_OrcWarrior_attack (1.25)  |            ------               |   A_OrcWarrior_idle(0.25)   
           
     |defense2_RohanBarracks_MT     |   A_RBarracks_attack          |   A_Barracks_recharge           |   A_Barracks_idle          
-    |defense4_Lurtz_I              |   A_Lurtz_attack              |   A_Lurtz_recharge              |   A_Lurtz_idle
     |defense2P_RohanHorse_MT       |   A_RHorse_attack             |            ------               |   A_RHorse_run                                                 
     |defense3P_Ghost_MT            |   A_Ghost_attack              |            ------               |   A_Ghost_run           
     |defender5_Gandalf_MT          |   A_Gandalf_attack            |            ------               |   A_Gandalf_run          
