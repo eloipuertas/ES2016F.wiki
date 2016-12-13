@@ -34,7 +34,9 @@ Acceptance Criteria:
 
 [issue 168] (https://github.com/eloipuertas/ES2016F/issues/168) BUG Animations character orc archer (6h) @sbatllpa9
 
+3.3 As a graphic designer, I want a set of animations for the orc warrior, to give movement to the character. [Hight priority]
 
+[issue 205] (https://github.com/eloipuertas/ES2016F/issues/205) Animations character orc warrior (10h) @sbatllpa9
 
 ================
 
