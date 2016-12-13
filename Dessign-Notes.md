@@ -107,7 +107,7 @@ DEPRECATED:::
 
 ### Defense Animations Name
 
-    |Prefab                        |    Name for attack            |   Name for recharge    |    Name for idle             
+    |Prefab                        |    Name for attack            |   Name for recharge             |    Name for idle             
     ----------------------------------------------------------------------------------------------------------------------
     |defense1_Saruman_I	           |   A_Saruman_attack            |   A_Saruman_recharge            |   A_Saruman_idle           
     |defense2_OrcArcher_I          |   A_OrcArcher_attack (1.25)   |   A_OrcArcher_recharge (0.75)   |   A_OrcArcher_idle(0.25)   
