@@ -27,6 +27,9 @@ Scrumm Master : David García
  * _There is an animation of the elf attacking with his sword._
  * _There is an animation of collapsing to the ground._
 
+3.21 As a graphic designer, I want a set of animations for Saruman, to give movement to the character. [Low priority]
+[issue 208](https://github.com/eloipuertas/ES2016F/issues/208)[A] BUG Animations Proyectil Saruman #208 (1h)
+
 
 3.9 As a graphic designer, I want a set of animations for the orc archer, to give movement to the character. [High priority]
 
