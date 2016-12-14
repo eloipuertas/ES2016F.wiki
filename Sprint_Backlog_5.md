@@ -9,25 +9,23 @@ Scrumm Master : David García
 
 [issue 178](https://github.com/eloipuertas/ES2016F/issues/178) [A-C/D] BUG Animation Run and Attack character Elf (5h) @marccasillas
 
-Acceptance Criteria:
-
-    There is an animation of the elf falling in the game map.
-    There is an IDLE animation.
-    There is an animation of the elf moving forward.
-    There is an animation of the elf attacking with his sword.
-    There is an animation of collapsing to the ground.
+ > _Acceptance Criteria:_
+ * _There is an animation of the elf falling in the game map._
+ * _There is an IDLE animation._
+ * _There is an animation of the elf moving forward._
+ * _There is an animation of the elf attacking with his sword._
+ * _There is an animation of collapsing to the ground._
 
 3.21 As a graphic designer, I want a set of animations for Saruman, to give movement to the character. [Low priority]
 
 [issue 177](https://github.com/eloipuertas/ES2016F/issues/177) [A-C/D] Basic animation (attack) of the Saruman (5h) @marccasillas
 
-Acceptance Criteria:
-
-    There is an animation of the elf falling in the game map.
-    There is an IDLE animation.
-    There is an animation of the elf moving forward.
-    There is an animation of the elf attacking with his sword.
-    There is an animation of collapsing to the ground.
+ > _Acceptance Criteria:_
+ * _There is an animation of the elf falling in the game map._
+ * _There is an IDLE animation._
+ * _There is an animation of the elf moving forward._
+ * _There is an animation of the elf attacking with his sword._
+ * _There is an animation of collapsing to the ground._
 
 
 3.9 As a graphic designer, I want a set of animations for the orc archer, to give movement to the character. [High priority]
@@ -37,6 +35,37 @@ Acceptance Criteria:
 3.3 As a graphic designer, I want a set of animations for the orc warrior, to give movement to the character. [Hight priority]
 
 [issue 205] (https://github.com/eloipuertas/ES2016F/issues/205) Animations character orc warrior (10h) @sbatllpa9
+
+3.18 As a graphic designer, I want a set of animations for the high ent, to give movement to the character. [Low priority]
+
+[issue 129](https://github.com/eloipuertas/ES2016F/issues/129) [A-D] Animations character Ent (3h) @aduenape7
+
+ > _Acceptance Criteria:_
+ * _There is an animation of the ent moving forward._
+ * _There is an animation of the ent taking stones of the ground._
+ * _There is an animation of the ent throwing stones._
+ * _It's well integrated._
+
+3.18 As a graphic designer, I want a set of animations for the high ent, to give movement to the character. [High priority]
+
+BUG => Recreate animations without using the plugin rigify.
+
+[issue 207](https://github.com/eloipuertas/ES2016F/issues/207) [A-D] BUG Animations character Ent (5h) @aduenape7
+
+ > _Acceptance Criteria:_
+ * _There is an animation of the ent moving forward._
+ * _There is an animation of the ent taking stones of the ground._
+ * _There is an animation of the ent throwing stones._
+
+3.24 As a graphic designer, I want a set of animations for the tiny hobbit, to give movement to the character. [Low priority]
+
+[issue 206](https://github.com/eloipuertas/ES2016F/issues/206) [A-C/D] Animations character hobbit (10h) @aduenape7
+
+ > _Acceptance Criteria:_
+ * _There is an animation of the hobbit moving forward._
+ * _There is an animation of the hobbit taking stones of the ground._
+ * _There is an animation of the hobbit taking stones of the ground._
+ * _There is an animation of the hobbit throwing stones._
 
 ================
 
