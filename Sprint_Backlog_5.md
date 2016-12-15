@@ -197,6 +197,28 @@ Scrumm Master : NataliaConesa
 > _Acceptance Criteria:_
 > - _There is an animation of the orcs pushing the battering ram._
 
+* 3.1. As a designer, I want a model of a ship, so the ghosts could wait to attack.  [High priority]
+[issue 209] (https://github.com/eloipuertas/ES2016F/issues/209) [B] Model of a ship (4h) @NataliaConesa
+
+> _Acceptance Criteria:_
+* _The sailboat have three sails._
+* _The sailboat have some elements to decorate the base._
+
+* 3.2. As a designer, I want the texturization of the ship, so I want an attractive design. [Medium priority]
+[issue 210] (https://github.com/eloipuertas/ES2016F/issues/210) [B]Texturization of a ship (3h) @NataliaConesa
+> _Acceptance Criteria:_
+* _The base of the sailboat is made with wood._
+* _The sails are made with cloths._
+
+* 3.3. As a designer, I want a set of animations of the ship, so I want to see how the ship is damaged. [Low priority]
+
+[issue 211] (https://github.com/eloipuertas/ES2016F/issues/211) [B_C/D] IDLE Animation of a ship @NataliaConesa +  @mragelfe7
+
+> _Acceptance Criteria:_
+* _There is an animation of the sailboat falling in the game map._
+* _There is an IDLE animation._
+* _When the sailboat has several damages, there will come out flames._
+
 ================
 
 **TEAM C**
