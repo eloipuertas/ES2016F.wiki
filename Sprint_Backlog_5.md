@@ -358,3 +358,26 @@ X.XX. As a Scrum Master, I want to see a fantastic user experience, so I can get
 > _Acceptance Criteria_:
 * _XXX._ 
 
+5.10 As a player, I want to know my score [High priority]
+
+[issue 212](https://github.com/eloipuertas/ES2016F/issues/212) [D] Issue212(1h) @juliiaa28
+
+> _Acceptance Criteria_:
+* The score has to be visible when playing
+
+5.9 As a player, I want to know my profile info [Medium priority]
+
+[issue 140](https://github.com/eloipuertas/ES2016F/issues/140) [D] Design popup for the info of the user (3h) @juliiaa28
+
+> _Acceptance Criteria_:
+* It has to have the user experience points
+* It has to have the last level achieved
+* It has to have the profile of the user (if made) 
+
+5.7 As a player, I want to know my actual level [High Priority
+
+[issue 139] (https://github.com/eloipuertas/ES2016F/issues/139) [D] Add user level into HUD (1h) @juliiaa28
+
+> _Acceptance Criteria_:
+* Good position in the HUD
+
