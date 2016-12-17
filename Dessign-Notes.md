@@ -129,3 +129,4 @@ DEPRECATED:::
     ------------------------------------------------------------------------------
     |attack4_BatteringRam_MT	   |   A_Battering_attack   |   A_Battering_moving   
     |attack2_Oliphant_MT           |   A_Oliphant_attack    |   A_Oliphant_moving
+    |attack1_Orc_MT                |   A_Orc_attack         |   A_Orc_moving
