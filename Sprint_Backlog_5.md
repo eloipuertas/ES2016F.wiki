@@ -219,6 +219,46 @@ Scrumm Master : NataliaConesa
 * _There is an IDLE animation._
 * _When the sailboat has several damages, there will come out flames._
 
+* 3.19. As a designer, I want a set of animations of the orcs, so I want the character can move. [Low priority]
+
+[issue 214] (https://github.com/eloipuertas/ES2016F/issues/214) [B-C/D] Orc animation integration (moving) @apalasce7
+
+> _Acceptance Criteria:_
+* _There is an animation of the orc moving forward._
+* _The animation is integrated of unity._
+
+3.19. As a designer, I want a set of animations of the orcs, so I want the character can move. [Low priority]
+
+[issue 215] (https://github.com/eloipuertas/ES2016F/issues/215) [B-C/D] Orc animation integration (attack) @apalasce7
+
+> _Acceptance Criteria:_
+* _There is an animation of the orc moving forward._
+* _The animation is integrated of unity._
+
+3.17 The basic model of the orc
+
+[issue 218] (https://github.com/eloipuertas/ES2016F/issues/218) [B] The basic model of the new orc @apalasce7
+
+> _Acceptance Criteria:_
+* _Orcs are smaller than the other characters._
+* _The orcs have to look with orc aspect._
+
+3.18. As a designer, I want the texturization of the orcs, so I want an attractive design.
+
+[issue 217] (https://github.com/eloipuertas/ES2016F/issues/217) [B] The texturization of the new orc @apalasce7
+
+> _Acceptance Criteria:_
+* _The armor is made with steel._
+* _The orc scimitar made with steel._
+
+4.3. As a designer, I want a set of animations of the main tower (Minas Tirith), so I want to see how the tower is damaged. [Low priority]
+
+[issue 216] (https://github.com/eloipuertas/ES2016F/issues/216) [B-C/D] Integration basic animation (idle) of the tower (minas tirith) @apalasce7
+
+> _Acceptance Criteria:_
+*_There is an IDLE animation._
+*_Integration._
+
 ================
 
 **TEAM C**
