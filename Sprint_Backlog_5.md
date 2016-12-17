@@ -79,21 +79,21 @@ Scrumm Master : NataliaConesa
 
 3.34. As a designer, I want an animation of Gandalf, so I want the characters can move. [Low priority]
 
-[issue 154](https://github.com/eloipuertas/ES2016F/issues/154) [B-C/D] Animation moving Gandalf (2h) @ColtronRuso
+[issue 154](https://github.com/eloipuertas/ES2016F/issues/154) [B-C/D] Animation moving Gandalf (2h) @ColtronRuso + @jespinlo10
 
 > _Acceptance Criteria:_
 > - _There is an animation of Gandalf moving forward._
 
 3.34. As a designer, I want an animation of Gandalf, so I want the characters can move. [Low priority]
 
-[issue 153](https://github.com/eloipuertas/ES2016F/issues/153) [B-C/D] Animation Attacking Gandalf (2h) @ColtronRuso
+[issue 153](https://github.com/eloipuertas/ES2016F/issues/153) [B-C/D] Animation Attacking Gandalf (2h) @ColtronRuso + @jespinlo10
 
 > _Acceptance Criteria:_
 > - _There is an animation of Gandalf attacking with his cane._
 
 3.25. As a designer, I want a set of animations of the elephants, so I want the character can move. [Low priority]
 
-[issue 148](https://github.com/eloipuertas/ES2016F/issues/148) [B-C/D] [BUG] Animation of attacking on Oliphant (Optimized) (2h) @ColtronRuso + jespinlo10
+[issue 148](https://github.com/eloipuertas/ES2016F/issues/148) [B-C/D] [BUG] Animation of attacking on Oliphant (Optimized) (2h) @ColtronRuso + @jespinlo10
  - _[issue 40](https://github.com/eloipuertas/ES2016F/issues/40)[B] Basic animation of Elephant (Oliphant)_
 
 > _Acceptance Criteria:_
@@ -102,7 +102,7 @@ Scrumm Master : NataliaConesa
 
 3.25. As a designer, I want a set of animations of the elephants, so I want the character can move. [Low priority]
 
-[issue 147](https://github.com/eloipuertas/ES2016F/issues/147) [B-C/D] [BUG] Animation of moving on Oliphant (Optimized) (2h) @ColtronRuso + jespinlo10
+[issue 147](https://github.com/eloipuertas/ES2016F/issues/147) [B-C/D] [BUG] Animation of moving on Oliphant (Optimized) (2h) @ColtronRuso + @jespinlo10
  - _[issue 40](https://github.com/eloipuertas/ES2016F/issues/40)[B] Basic animation of Elephant (Oliphant)_
 
 > _Acceptance Criteria:_
@@ -112,7 +112,7 @@ Scrumm Master : NataliaConesa
 3.12. As a designer, I want a set of animations of the riders of Rohan, so I want the characters can move. [Low priority]
 
 [issue 185](https://github.com/eloipuertas/ES2016F/issues/185) [B-C/D] [BUG] Animation moving on RohanHorse (4h) @ColtronRuso + @mragelfe7
- - _[issue 146](https://github.com/eloipuertas/ES2016F/issues/146) [B-C/D] [BUG] Animation moving on RohanHorse (Optimized) @ColtronRuso + mragelfe7_
+ - _[issue 146](https://github.com/eloipuertas/ES2016F/issues/146) [B-C/D] [BUG] Animation moving on RohanHorse (Optimized) @ColtronRuso + @mragelfe7_
  - _[issue 98](https://github.com/eloipuertas/ES2016F/issues/98) [B] Basic move animation of RohanHorse @ColtronRuso_
 
 > _Acceptance Criteria:_
@@ -121,8 +121,8 @@ Scrumm Master : NataliaConesa
 
 3.12. As a designer, I want a set of animations of the riders of Rohan, so I want the characters can move. [Low priority]
 
-[issue 184](https://github.com/eloipuertas/ES2016F/issues/184) [B-C/D] [BUG] Basic Attacking animation of RohanHorse (4h) @ColtronRuso + mragelfe7
-  - _[issue 146](https://github.com/eloipuertas/ES2016F/issues/146) [B-C/D] Basic Attacking animation of RohanHorse @ColtronRuso + mragelfe7_
+[issue 184](https://github.com/eloipuertas/ES2016F/issues/184) [B-C/D] [BUG] Basic Attacking animation of RohanHorse (4h) @ColtronRuso + @mragelfe7
+  - _[issue 146](https://github.com/eloipuertas/ES2016F/issues/146) [B-C/D] Basic Attacking animation of RohanHorse @ColtronRuso + @mragelfe7_
 
 > _Acceptance Criteria:_
 > _There is an animation of the horse attacking._
@@ -130,7 +130,7 @@ Scrumm Master : NataliaConesa
 
 3.31. As a designer, I want an animation of Aragorn, so I want the characters can move. [Low priority]
 
-[issue 198](https://github.com/eloipuertas/ES2016F/issues/198) [B-C/D] Animation moving Aragon (6h) @ColtronRuso
+[issue 198](https://github.com/eloipuertas/ES2016F/issues/198) [B-C/D] Animation moving Aragon (6h) @ColtronRuso + @mragelfe7
 
 > _Acceptance Criteria:_
 > - _There is an animation of Aragorn moving forward._
@@ -138,7 +138,7 @@ Scrumm Master : NataliaConesa
 
 3.31. As a designer, I want an animation of Aragorn, so I want the characters can move. [Low priority]
 
-[issue 199](https://github.com/eloipuertas/ES2016F/issues/199) [B-C/D] Animation attacking Aragon (6h) @ColtronRuso
+[issue 199](https://github.com/eloipuertas/ES2016F/issues/199) [B-C/D] Animation attacking Aragon (6h) @ColtronRuso + @mragelfe7
 
 > _Acceptance Criteria:_
 > - _There is an animation of Aragorn attacking with his sword._
