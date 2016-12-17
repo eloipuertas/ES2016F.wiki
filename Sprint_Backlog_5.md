@@ -281,7 +281,7 @@ Scrumm Master : Toni Zamora
 > _Acceptance Criteria:_
 * _Attack only far anemies._
 
-[issue 213] (https://github.com/eloipuertas/ES2016F/issues/213) [C] Fix Slot Especific location (4h) @albertGuzman
+[issue 213] (https://github.com/eloipuertas/ES2016F/issues/213) [C] Fix Slot Especific location and bug ilumination slots (5 h) @albertGuzman
 
 [issue 197](https://github.com/eloipuertas/ES2016F/issues/197) [A/B/C/D] Project web page (10h) @deceiver91
 
