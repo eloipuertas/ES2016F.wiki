@@ -219,7 +219,7 @@ Scrumm Master : NataliaConesa
 * _There is an IDLE animation._
 * _When the sailboat has several damages, there will come out flames._
 
-* 3.19. As a designer, I want a set of animations of the orcs, so I want the character can move. [Low priority]
+3.19. As a designer, I want a set of animations of the orcs, so I want the character can move. [Low priority]
 
 [issue 214] (https://github.com/eloipuertas/ES2016F/issues/214) [B-C/D] Orc animation integration (moving) @apalasce7
 
