@@ -348,6 +348,40 @@ Scrumm Master : Toni Zamora
 > _There is an animation of the horse attacking._
 > _All integrated in Unity_
 
+3.21 As a graphic designer, I want a set of animations for Saruman, to give movement to the character. [Low priority]
+
+[issue 177](https://github.com/eloipuertas/ES2016F/issues/177) [A-C/D] Basic animation (attack) of the Saruman (5h) @marccasillas + @Zamora2
+
+> _Acceptance Criteria:_
+> _There is an animation of the elf falling in the game map._
+> _There is an IDLE animation._
+> _There is an animation of the elf moving forward._
+> _There is an animation of the elf attacking with his sword._
+> _There is an animation of collapsing to the ground._
+
+[issue 178](https://github.com/eloipuertas/ES2016F/issues/178) [A-C/D] BUG Animation Run and Attack character Elf (5h) @marccasillas + @Zamora2
+
+> _Acceptance Criteria:_
+> _There is an animation of the elf falling in the game map._
+> _There is an IDLE animation._
+> _There is an animation of the elf moving forward._
+> _There is an animation of the elf attacking with his sword._
+> _There is an animation of collapsing to the ground._
+
+3.22. As a designer, I want a set of animations of the winged beast with Nazgul, so I want the character can move. [Low priority]
+
+[issue 105](https://github.com/eloipuertas/ES2016F/issues/105) [B_C/D] Winged beast with Nazgul attack animation. (6h)
+@NataliaConesa + @Zamora2
+
+[issue 106](https://github.com/eloipuertas/ES2016F/issues/106) [B_C/D] Winged beast with Nazgul animation moving forward. (6h) @NataliaConesa + @Zamora2
+
+> _Acceptance Criteria:_
+> _There is an animation of the winged beast with nazgul falling in the game map._
+> _There is an IDLE animation._
+> _There is an animation of the winged beast with nazgul moving forward._
+> _There is an animation of the winged beast with nazgul attacking with its teeth and claws._
+> _There is an animation of the winged beast with nazgul collapsing to the ground._
+
 3.6. As a designer, I want a set of animations of the ghost, so I want the character can move. [Low Priority]
 
 [issue 202] (https://github.com/eloipuertas/ES2016F/issues/202) [B-C] Animation of a ghost moving forward(2h) @leandrozardain + @mragelfe7
