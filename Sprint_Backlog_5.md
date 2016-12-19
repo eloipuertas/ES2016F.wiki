@@ -206,6 +206,7 @@ Scrumm Master : NataliaConesa
 
 * 3.2. As a designer, I want the texturization of the ship, so I want an attractive design. [Medium priority]
 [issue 210] (https://github.com/eloipuertas/ES2016F/issues/210) [B]Texturization of a ship (3h) @NataliaConesa
+
 > _Acceptance Criteria:_
 * _The base of the sailboat is made with wood._
 * _The sails are made with cloths._
