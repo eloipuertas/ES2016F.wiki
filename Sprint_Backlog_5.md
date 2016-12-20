@@ -476,7 +476,24 @@ X.XX. As a Scrum Master, I want to see a fantastic user experience, so I can get
 * After clicking elsewhere the info disappears
 * Show the real power and selling price
 
-Change Delay Enemies
+Change Delay Enemies [High Priority]
+
+[issue 222] (https://github.com/eloipuertas/ES2016F/issues/222) Change Delay Enemies
+ (2h) @mpQuintana
+
+> _Acceptance Criteria_:
+* The enemies appear with 1 second of delay between each other
+* The enemies do not colapse
+
+Add Box Collider to Towers that don't have one yet [High priority]
+
+[issue 223] (https://github.com/eloipuertas/ES2016F/issues/223) Add Box Collider to Towers
+
+> _Acceptance Criteria_:
+* All defending towers have a box collider
+* The collider are the same size as the units
+* The colliders make the units clickable to display information or sell
+
 
 
 
