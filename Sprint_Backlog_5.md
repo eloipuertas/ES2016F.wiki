@@ -576,6 +576,12 @@ Update the Attack/Life of Enemies so that the game is more difficult and interes
 * The enemies do enough damage to make the game challenging and fun
 * The enemies can take enough damage to make the game challenging and fun
 
+2.7. As a player I want more menu animations.[Medium Priority] 
+> _AC:_
+> - _New terrains_
+> - _Principal game character apears_
+> - _All animations gone realistic_
 
+[issue 171](https://github.com/eloipuertas/ES2016F/issues/171) Modifications of main menu #171 Estimated effort: 14h
 
 
