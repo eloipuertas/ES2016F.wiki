@@ -450,10 +450,20 @@ X.XX. As a Scrum Master, I want to see a fantastic user experience, so I can get
 * It has to have the last level achieved
 * It has to have the profile of the user (if made) 
 
-5.7 As a player, I want to know my actual level [High Priority
+5.7 As a player, I want to know my actual level [High Priority]
 
 [issue 139] (https://github.com/eloipuertas/ES2016F/issues/139) [D] Add user level into HUD (1h) @juliiaa28
 
 > _Acceptance Criteria_:
 * Good position in the HUD
+
+1.5. As a player I want to sell/upgrade my placed units. [High Priority]
+
+[issue 220] (https://github.com/eloipuertas/ES2016F/issues/220) [D] Fix Bugs Sell (3h) @mpQuintana
+
+> _Acceptance Criteria_:
+* When selling the correct amount of money is added back
+* After selling the unit is destroyed
+* After selling the slot under the unit is set as unoccupied
+
 
