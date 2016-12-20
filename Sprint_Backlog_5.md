@@ -478,8 +478,7 @@ X.XX. As a Scrum Master, I want to see a fantastic user experience, so I can get
 
 Change Delay Enemies [High Priority]
 
-[issue 222] (https://github.com/eloipuertas/ES2016F/issues/222) Change Delay Enemies
- (2h) @mpQuintana
+[issue 222] (https://github.com/eloipuertas/ES2016F/issues/222) Change Delay Enemies (2h) @mpQuintana
 
 > _Acceptance Criteria_:
 * The enemies appear with 1 second of delay between each other
@@ -487,12 +486,20 @@ Change Delay Enemies [High Priority]
 
 Add Box Collider to Towers that don't have one yet [High priority]
 
-[issue 223] (https://github.com/eloipuertas/ES2016F/issues/223) Add Box Collider to Towers
+[issue 223] (https://github.com/eloipuertas/ES2016F/issues/223) Add Box Collider to Towers (2h) @mpQuintana
 
 > _Acceptance Criteria_:
 * All defending towers have a box collider
 * The collider are the same size as the units
 * The colliders make the units clickable to display information or sell
+
+Update the Attack/Life of Enemies so that the game is more difficult and interesting to play [High priority]
+
+[issue 224] (https://github.com/eloipuertas/ES2016F/issues/224) Update Attack/Life Enemies (1h) @mpQuintana
+
+> _Acceptance Criteria_:
+* The enemies do enough damage to make the game challenging and fun
+* The enemies can take enough damage to make the game challenging and fun
 
 
 
