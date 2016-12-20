@@ -391,13 +391,12 @@ Scrumm Master : Toni Zamora
 > _There is an animation of the horse attacking._
 > _All integrated in Unity_
 
-[issue 184](https://github.com/eloipuertas/ES2016F/issues/225) [C] [BUG] Fixing enemy not moving will be destroyed (2h)
+[issue 225](https://github.com/eloipuertas/ES2016F/issues/225) [C] [BUG] Fixing enemy not moving will be destroyed (2h)
 
 > _Acceptance Criteria_:
 * _Detect if an enemy is not moving in the scene and then destroy it._
 * _Avoid to destroy them in the start point of the path._ 
-
-Estimated effort: 2h
+ 
 
 
 3.21 As a graphic designer, I want a set of animations for Saruman, to give movement to the character. [Low priority]
