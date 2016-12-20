@@ -275,6 +275,11 @@ Scrumm Master : Toni Zamora
 * _It has no bugs._
 
 
+[issue 195] (https://github.com/eloipuertas/ES2016F/issues/195) [C] BugFix: the player cannot go back to the main menu when is choosing scenario to play.(2h) @jespinlo10
+
+>_Acceptance Criteria_:
+* _Player can go back to the main menu_ 
+* _It has no bugs._
 
 [issue 188] (https://github.com/eloipuertas/ES2016F/issues/188) [C] Hotfix negative life in towers.(0'5h) @Pherresa
 
