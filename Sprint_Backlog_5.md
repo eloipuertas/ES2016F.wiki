@@ -36,7 +36,7 @@ Scrumm Master : David García
 
 [issue 168] (https://github.com/eloipuertas/ES2016F/issues/168) BUG Animations character orc archer (6h) @sbatllpa9
 
-3.3 As a graphic designer, I want a set of animations for the orc warrior, to give movement to the character. [Hight priority]
+3.3 As a graphic designer, I want a set of animations for the orc warrior, to give movement to the character. [High priority]
 
 [issue 205] (https://github.com/eloipuertas/ES2016F/issues/205) Animations character orc warrior (10h) @sbatllpa9
 
@@ -274,47 +274,14 @@ Scrumm Master : Toni Zamora
 * _Convert in C# Object._ 
 * _It has no bugs._
 
-[issue 195](https://github.com/eloipuertas/ES2016F/issues/155) [C] Bug Fix the player cannot go back to the main menu when is choosing scenario to play. (2h) @jespinlo10
- 
+
+
+[issue 188] (https://github.com/eloipuertas/ES2016F/issues/188) [C] Hotfix negative life in towers.(0'5h) @Pherresa
+
 >_Acceptance Criteria_:
-* _Player can go back to the main menu._ 
+* _Fix the bug, so the tower doesn't have negative life_ 
 * _It has no bugs._
 
-[issue 191](https://github.com/eloipuertas/ES2016F/issues/191) [C] Bug fix in the esc Menu that makes dissapear the canvas when click on continue game Button. Exit button works fine but only when build and run has been done. (2h) @jespinlo10
- 
->_Acceptance Criteria_:
-* _Player can contiue game by clicking the continue game._ 
-* _It has no bugs._
-
-[issue 154](https://github.com/eloipuertas/ES2016F/issues/154) [B-C/D] Animation moving gandalf. (6h) @jespinlo10
- 
->_Acceptance Criteria_:
-* _Gandalf can move in the map._ 
-* _It has no bugs._
-
-[issue 153](https://github.com/eloipuertas/ES2016F/issues/153) [B-C/D] Animation attacking gandalf. (6h) @jespinlo10
- 
->_Acceptance Criteria_:
-* _Gandalf can attack the enemies and reduce speed of them._ 
-* _It has no bugs._
-
-[issue 148](https://github.com/eloipuertas/ES2016F/issues/148) [B-C/D] Animation of attacking oliphant. (4h) @jespinlo10
- 
->_Acceptance Criteria_:
-* _Oliphant can move in the map followin the path properly._ 
-* _It has no bugs._
-
-[issue 148](https://github.com/eloipuertas/ES2016F/issues/148) [B-C/D] Animation of attacking oliphant. (4h) @jespinlo10
- 
->_Acceptance Criteria_:
-* _Oliphant attacks the tower._ 
-* _It has no bugs._
-
-[issue 149] (https://github.com/eloipuertas/ES2016F/issues/188) [C] Animation of moving oliphant. (4h) @jespinlo10
- 
->_Acceptance Criteria_:
-* _Oliphant can move in the map following the path properly._ 
-* _It has no bugs._
 
 
 [issue 189](https://github.com/eloipuertas/ES2016F/issues/189) [A/B/C/D] Test Game (10h) @deceiver91
@@ -460,14 +427,39 @@ Scrumm Master : Toni Zamora
 
 Scrumm Master : Alicia Morales
 
-X.XX. As a Scrum Master, I want to see a fantastic user experience, so I can get a very high mark on this subject. [High priority]
+6.6.6. As a Scrum Master, I want to see a fantastic user experience, so I can get a very high mark on this subject. [High priority]
 
 [issue X](https://google.com) [X] IssueX(Xh) @XXX
 
+
 > _Acceptance Criteria_:
-* _XXX._ 
+* The game rocks. 
+
+[issue 168] (https://github.com/eloipuertas/ES2016F/issues/168) BUG Animations character orc archer (4h) @sbatllpa9 + @amoralca16 + @albertGuzman
+
+> _Acceptance Criteria:_
+* _There is an IDLE animation running._
+* _There is an animation of the orc shooting with his bow and it's played when an enemy approaches the harm zone._
+
+[issue 207](https://github.com/eloipuertas/ES2016F/issues/207) [A-D] BUG Animations character Ent (5h) @amoralca16 + @aduenape7
+
+ > _Acceptance Criteria:_
+ * _There is an animation of the ent moving forward and it's played when the ent walks throw the path._
+ * _There is an animation of the ent taking stones of the ground and it's played when the ent is near to the tower._
+ * _There is an animation of the ent throwing stones and it's played when the ent is near to the tower._
+
+3.24 As a programmer, I want a set of animations for the tiny hobbit, to give movement to the character. 
+
+[issue 206](https://github.com/eloipuertas/ES2016F/issues/206) [A-C/D] Animations character hobbit (10h) @amoralca16 + @aduenape7
+
+ > _Acceptance Criteria:_
+ * _There is an animation of the hobbit moving forward running when the hobbit walks throw the path._
+ * _There is an animation of the hobbit taking stones of the ground running when the hobbit is near to the tower._
+ * _There is an animation of the hobbit taking stones of the ground running when the hobbit is near to the tower._
+ * _There is an animation of the hobbit throwing stones running when the hobbit is near to the tower._
 
 5.10 As a player, I want to know my score [High priority]
+
 
 [issue 212](https://github.com/eloipuertas/ES2016F/issues/212) [D] Issue212(1h) @juliiaa28
 
