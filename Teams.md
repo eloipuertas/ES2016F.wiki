@@ -36,7 +36,7 @@
 | ------------- |:-------------:| :-----:|
 | Garriga Ferrer Júlia| juliiaa28| Designer|
 | Morales Carrasco Alicia| amoraca16|   Programmer |
-| Perez Quintana Marc | ¿¿?     |    Programmer |
+| Perez Quintana Marc | mpQuintana |    Programmer |
 | Soriano Juan Luis | jsoriaso7 |    Programmer |
 | Torné Alonso Raúl |  racu10 | Programmer|
 
