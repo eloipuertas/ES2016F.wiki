@@ -274,14 +274,47 @@ Scrumm Master : Toni Zamora
 * _Convert in C# Object._ 
 * _It has no bugs._
 
-
-
-[issue 188] (https://github.com/eloipuertas/ES2016F/issues/188) [C] Hotfix negative life in towers.(0'5h) @Pherresa
-
+[issue 195](https://github.com/eloipuertas/ES2016F/issues/155) [C] Bug Fix the player cannot go back to the main menu when is choosing scenario to play. (2h) @jespinlo10
+ 
 >_Acceptance Criteria_:
-* _Fix the bug, so the tower doesn't have negative life_ 
+* _Player can go back to the main menu._ 
 * _It has no bugs._
 
+[issue 191](https://github.com/eloipuertas/ES2016F/issues/191) [C] Bug fix in the esc Menu that makes dissapear the canvas when click on continue game Button. Exit button works fine but only when build and run has been done. (2h) @jespinlo10
+ 
+>_Acceptance Criteria_:
+* _Player can contiue game by clicking the continue game._ 
+* _It has no bugs._
+
+[issue 154](https://github.com/eloipuertas/ES2016F/issues/154) [B-C/D] Animation moving gandalf. (6h) @jespinlo10
+ 
+>_Acceptance Criteria_:
+* _Gandalf can move in the map._ 
+* _It has no bugs._
+
+[issue 153](https://github.com/eloipuertas/ES2016F/issues/153) [B-C/D] Animation attacking gandalf. (6h) @jespinlo10
+ 
+>_Acceptance Criteria_:
+* _Gandalf can attack the enemies and reduce speed of them._ 
+* _It has no bugs._
+
+[issue 148](https://github.com/eloipuertas/ES2016F/issues/148) [B-C/D] Animation of attacking oliphant. (4h) @jespinlo10
+ 
+>_Acceptance Criteria_:
+* _Oliphant can move in the map followin the path properly._ 
+* _It has no bugs._
+
+[issue 148](https://github.com/eloipuertas/ES2016F/issues/148) [B-C/D] Animation of attacking oliphant. (4h) @jespinlo10
+ 
+>_Acceptance Criteria_:
+* _Oliphant attacks the tower._ 
+* _It has no bugs._
+
+[issue 149] (https://github.com/eloipuertas/ES2016F/issues/188) [C] Animation of moving oliphant. (4h) @jespinlo10
+ 
+>_Acceptance Criteria_:
+* _Oliphant can move in the map following the path properly._ 
+* _It has no bugs._
 
 
 [issue 189](https://github.com/eloipuertas/ES2016F/issues/189) [A/B/C/D] Test Game (10h) @deceiver91
