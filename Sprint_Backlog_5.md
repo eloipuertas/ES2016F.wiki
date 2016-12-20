@@ -466,4 +466,17 @@ X.XX. As a Scrum Master, I want to see a fantastic user experience, so I can get
 * After selling the unit is destroyed
 * After selling the slot under the unit is set as unoccupied
 
+1.2. As a player I want to know how much costs every unit and how much power in order to know if I'm interested in to put it.
+(Select unit using the collider box of each tower not the slots.) [Medium Priority]
+
+[issue 221] (https://github.com/eloipuertas/ES2016F/issues/221) [D] Select Unit (4h) @mpQuintana
+
+> _Acceptance Criteria_:
+* Show info unit when clicking on the unit
+* After clicking elsewhere the info disappears
+* Show the real power and selling price
+
+Change Delay Enemies
+
+
 
