@@ -278,8 +278,45 @@ Scrumm Master : Toni Zamora
 [issue 195] (https://github.com/eloipuertas/ES2016F/issues/195) [C] BugFix: the player cannot go back to the main menu when is choosing scenario to play.(2h) @jespinlo10
 
 >_Acceptance Criteria_:
-* _Player can go back to the main menu_ 
+* _Player can go back to the main menu._ 
 * _It has no bugs._
+
+[issue 191] (https://github.com/eloipuertas/ES2016F/issues/191) [C] Bug fix in the esc Menu that makes dissapear the canvas when click on continue game Button. Exit button works fine but only when build and run has been done.(2h) @jespinlo10
+
+>_Acceptance Criteria_:
+* _Player can contiue game by clicking the continue game. In the build run version player can exit and finish the game._ 
+* _It has no bugs._
+
+[issue 226] (https://github.com/eloipuertas/ES2016F/issues/226) [C] Bug fix: There were no health bar neither in isengard's prefabs enemies nor orc of MT. (1h) @jespinlo10
+
+>_Acceptance Criteria_:
+* _All the enemies have the health bar._ 
+* _It has no bugs._
+
+[issue 147](https://github.com/eloipuertas/ES2016F/issues/147) [B-C/D] Animation of moving on Oliphant. (4h) @jespinlo10
+
+> _Acceptance Criteria:_
+* _Integrate the oliphant in MT so he can move on the map_
+* _Elephant moves fine and make the animation._
+
+
+[issue 148](https://github.com/eloipuertas/ES2016F/issues/148) [B-C/D] Animation of atacking on  Oliphant. (4h) @jespinlo10
+
+> _Acceptance Criteria:_
+* _Integrate the oliphant in MT so he can attack when reach the tower._
+* _Elephant attacks animation works fine._
+
+[issue 154](https://github.com/eloipuertas/ES2016F/issues/154) [B-C/D] Animation of attacking  Gandalf. (4h) @jespinlo10
+
+> _Acceptance Criteria:_
+* _Integrate the gandalf prefab in MT so he can slow enemies during x time._
+* _attacking animation of gandalf works fine._
+
+[issue 153](https://github.com/eloipuertas/ES2016F/issues/153) [B-C/D] Animation of moving Gandalf. (4h) @jespinlo10
+
+> _Acceptance Criteria:_
+* _Integrate the gandalf prefab in MT so he can move._
+* _moving animation of gandalf works fine._
 
 [issue 188] (https://github.com/eloipuertas/ES2016F/issues/188) [C] Hotfix negative life in towers.(0'5h) @Pherresa
 
